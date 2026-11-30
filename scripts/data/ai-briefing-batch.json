@@ -1,5 +1,239 @@
 [
   {
+    "id": "2026-11-30-china-telecom-xing4-1-preview-open-weights",
+    "date": "2026-11-30",
+    "category": "技术突破",
+    "title": "中国电信开源 2850 亿参数 Xing4.1-Preview",
+    "summary": "中电信人工智能科技以 Apache 2.0 开源 Xing4.1-Preview：总参数 2850 亿、每 token 激活 170 亿的稀疏 MoE，完全基于 8192 张华为昇腾 910C 与 MindSpore 框架训练。",
+    "source": "MLQ.ai",
+    "url": "https://af.net/zh/realtime/china-telecom-releases-open-weight-285b-model-xing4-1-preview/",
+    "tags": [
+      "开源模型",
+      "国产算力",
+      "稀疏MoE",
+      "中国电信"
+    ],
+    "body": [
+      "中电信人工智能科技正式开源 Xing4.1-Preview 基础模型权重，采用 Apache 2.0 许可证，已同步发布在 Hugging Face、魔搭社区与 GitHub。总参数 2850 亿、每 token 激活 170 亿，共 45 层网络，原生支持 100 万 token 上下文。",
+      "该模型完全在由 8192 张华为昇腾 910C 加速卡组成的集群上预训练，使用华为自研 MindSpore 深度学习框架并结合 DeepSeek 稀疏注意力机制，针对国产硬件做了软硬件协同优化，未依赖英伟达 CUDA 技术栈。",
+      "中国电信内部评测称，Xing4.1-Preview 在 SWE-Bench Pro V2（Hard51）上取得 74.5 分，高于 DeepSeek-V4-Flash-0731 的 60.8 分。官方尚未公布商业 API 定价、专属指令微调版时间表与预训练数据规模，该分数仍待第三方独立验证。",
+      "对学习者的建议：把这条当作「非 CUDA 技术栈能训出千亿级模型」的架构样本去读，重点看稀疏 MoE 与稀疏注意力如何在 100 万上下文下压低单 token 算力开销；若要在本地或国产集群微调，先评估从 MindSpore/昇腾算子迁回 PyTorch 的工程成本。"
+    ],
+    "highlights": [
+      "2850 亿总参数、170 亿激活、45 层、100 万 token 上下文，Apache 2.0 开源",
+      "全流程基于 8192 张华为昇腾 910C + MindSpore 训练，不依赖 CUDA",
+      "SWE-Bench Pro V2（Hard51）74.5 分，高于 DeepSeek-V4-Flash-0731 的 60.8 分"
+    ]
+  },
+  {
+    "id": "2026-11-30-ubtech-walker-s3-industrial-humanoid",
+    "date": "2026-11-30",
+    "category": "产品发布",
+    "title": "优必选发布工业人形机器人 Walker S3",
+    "summary": "优必选 11 月 29 日正式推出新一代工业人形机器人 Walker S3，定位制造业与物流的精密物料搬运，宣称是全球首个实现「速降」动作的人形机器人。",
+    "source": "Unite.AI",
+    "url": "https://af.net/zh/realtime/ubtech-introduces-walker-s3-industrial-humanoid-robot/",
+    "tags": [
+      "人形机器人",
+      "智能制造",
+      "优必选",
+      "具身智能"
+    ],
+    "body": [
+      "优必选科技于 2026 年 11 月 29 日通过微博等官方渠道正式发布 Walker S3，明确将其定位于制造业与物流场景的高精度物料搬运与复杂任务执行，官方强调结构轻量化、响应提速、作业稳定性增强与决策智能提升四个方向。",
+      "在正式发布前三天（11 月 26 日），公司已在 X 平台展示该机器人的全身动态能力视频，包含冲刺、爬行、跨越障碍、协调运动与速降，官方称 Walker S3 是全球首款实现速降动作的人形机器人；11 月 27 日进一步说明该机型依托现有工业人形机器人平台，重点强化灵巧度、稳定性与认知决策能力。",
+      "上一代 Walker S2 的公开参数可作参照：有效负载 15 公斤，腰部可正负 162 度旋转、125 度俯仰，工作空间覆盖地面至 1.8 米，支持双电池动态均衡与三分钟内自主换电，并搭载 BrainNet 2.0 与 Co-Agent 双环 AI 系统。S3 的具体自重、负载、续航、自由度与售价均未公布。",
+      "给学习者的判断框架：人形机器人演示视频证明的是电控与动态平衡能力，而制造业客户真正在意的是重复作业精度与集成效率——评估这类新品时，优先追问负载、续航与 SDK 生态在真实产线的实测表现，而不是被特技动作带跑。"
+    ],
+    "highlights": [
+      "定位工业物料搬运与复杂任务执行，宣称全球首个「速降」人形机器人",
+      "依托开放 SDK 生态与优必选 AI 架构，支持第三方集成商定制产线应用",
+      "官方未披露自重、负载、续航、售价与交付日期，量产参数仍待公布"
+    ]
+  },
+  {
+    "id": "2026-11-30-deep-robotics-x30-nestle-thailand-inspection",
+    "date": "2026-11-30",
+    "category": "行业动态",
+    "title": "云深处 X30 机器狗接管雀巢泰国工厂 200 个巡检点",
+    "summary": "杭州云深处 X30 四足机器狗入驻雀巢泰国罗勇府工厂，在三号灌装区实现 200 个安全与质量巡检点位的全自动化作业，巡检数据实时回传中央平台。",
+    "source": "ACCESS Newswire",
+    "url": "https://af.net/zh/realtime/deep-robotics-x30-automates-200-checkpoints-at-nestle-thailand-plant/",
+    "tags": [
+      "四足机器人",
+      "工业巡检",
+      "智能制造",
+      "东南亚"
+    ],
+    "body": [
+      "杭州云深处科技的 X30 四足机器狗已正式入驻雀巢位于泰国罗勇府的生产工厂，全面接管三号灌装区内 200 个日常安全与质量巡检点位，把巡检规程从人工纸质抄录转为标准化自动作业。",
+      "作业流程上，机器狗先对车间地面做三维激光建图以规划自主导航路线，再通过红外热成像扫描设备温度异常、用声学传感器识别压缩空气泄漏、借助光学系统自动读取机械模拟仪表数值；巡检数据与风险告警实时上传至中央数字监控平台。",
+      "通报未公开单次充电续航、有效负载、车载算力与部署成本，但称灌装区单班巡检耗时大幅减少，驻厂维保人员可从按路线抄录数据转向核实告警与针对性检修。这也标志着中国工业四足机器人正加速进入东南亚跨国制造企业的核心产线。",
+      "落地建议：这类「模块化传感器 + 移动平台」的组合是中小制造厂最容易复制的路径，不必改造整条产线就能拿到带时间戳的可追溯数据；但要提前算清传感器校准维护成本、动态障碍物适应性和与既有 PLC/工业控制系统的融合深度这三笔账。"
+    ],
+    "highlights": [
+      "接管雀巢泰国罗勇府工厂三号灌装区 200 个每日巡检点位",
+      "3D 建图导航 + 红外热成像 + 声学传感 + 仪表读数识别，数据实时回传中央平台",
+      "中国工业四足机器人加速落地东南亚跨国制造企业"
+    ]
+  },
+  {
+    "id": "2026-11-30-canada-parliament-ai-medical-bias-inquiry",
+    "date": "2026-11-30",
+    "category": "政策法规",
+    "title": "加拿大国会四周 AI 听证：医疗偏见与家暴风险",
+    "summary": "加拿大下议院妇女地位委员会完成为期四周的人工智能专项研究，多位专家作证称自动化系统正在加剧医疗性别偏见与家庭暴力风险，并建议六到十二个月内出台医疗 AI 公平性评估指引。",
+    "source": "CityNews Toronto",
+    "url": "https://af.net/zh/realtime/canadian-mps-hear-ai-fuels-medical-bias-and-domestic-abuse-in-four-week-study/",
+    "tags": [
+      "AI伦理",
+      "监管政策",
+      "算法偏见",
+      "加拿大"
+    ],
+    "body": [
+      "加拿大下议院妇女地位委员会结束了为期四周的人工智能专项研究听证会，多位专家作证，警告自动化与生成式 AI 系统正在放大医疗场景中的性别偏见，并在家庭暴力等敏感场景中强化对弱势一方的伤害。",
+      "听证的核心结论是：脱离代表性数据基础与前置民事保护框架的 AI 技术，不仅不会自动带来公平与效率，反而会以更高的技术精度固化历史偏见与权力不对称，责任不能寄托在科技巨头的道德自律或事后修补上。",
+      "委员们认为，在未来六到十二个月内，全球临床监管部门与医疗认证机构将面临越来越大的公众与专业压力，可能出台专门针对 AI 医疗辅助系统的公平性评估指引，要求模型提交分性别、分群体的交叉验证数据方能获批临床应用。",
+      "给学习者的建议：如果你在做医疗、法律、招聘等高风险场景的 AI 应用，把「分群体交叉验证数据」当成准入门槛而不是加分项，提前设计可审计的评测集；同时留意专家建议的治理方向——从刑事威慑转向低成本、免律师、响应迅速的民事与行政仲裁机制。"
+    ],
+    "highlights": [
+      "加拿大下议院四周 AI 专项听证结束，专家指自动化加剧医疗性别偏见与家庭暴力",
+      "建议六到十二个月内出台医疗 AI 公平性评估指引，要求分性别、分群体交叉验证数据",
+      "治理方向从刑事威慑转向低成本的民事与行政仲裁机制"
+    ]
+  },
+  {
+    "id": "2026-11-30-openai-counterclaims-apple-trade-secrets",
+    "date": "2026-11-30",
+    "category": "行业动态",
+    "title": "OpenAI 反诉 Apple：供应链施压与 100 余份机密文件",
+    "summary": "苹果 7 月就商业秘密起诉 OpenAI 后，OpenAI 及 io Products 与两名前苹果工程师于 11 月 27 日提起反诉，指控苹果供应链人员向共享供应商施压、离职员工带走逾 100 份机密文件，并质疑其雇佣条款。",
+    "source": "AIToolsRecap",
+    "url": "https://aitoolsrecap.com/Blog/openai-countersues-apple-trade-secrets",
+    "tags": [
+      "商业秘密",
+      "OpenAI",
+      "苹果",
+      "诉讼"
+    ],
+    "body": [
+      "苹果于 2026 年 7 月就商业秘密对 OpenAI 提起诉讼后，OpenAI、io Products 以及两名前苹果工程师在 11 月 27 日提交反诉，请求法院支持其主张。庭审时间定在 2027 年 7 月。",
+      "反诉提出三项指控：一是苹果供应链人员向双方共用的供应商施压，要求披露 OpenAI 的项目信息；二是一名离职员工带走了超过 100 份机密文件；三是苹果的雇佣条款在加州法律下不当限制了员工的职业流动。",
+      "报道认为其中最具新意的是「供应商施压」这一项——它把争议从单纯的挖角与文件流转，延伸到芯片、硬件代工等供应链环节的竞争行为，对后续行业内的商业秘密诉讼走向有示范意义。",
+      "值得关注的落点：这起互诉会持续影响 AI 硬件与代工厂的商务条款设计，尤其是「谁能向供应商问什么」这条边界；如果你关注 AI 硬件供应链，值得持续跟踪庭审进展与苹果的正式回应。"
+    ],
+    "highlights": [
+      "OpenAI 11 月 27 日提起反诉，庭审定于 2027 年 7 月",
+      "指控苹果供应链人员向共用供应商施压披露 OpenAI 项目信息",
+      "指一名离职员工带走逾 100 份机密文件，并质疑加州雇佣条款限制职业流动"
+    ]
+  },
+  {
+    "id": "2026-11-30-google-spacex-ai-compute-lease",
+    "date": "2026-11-30",
+    "category": "行业动态",
+    "title": "马斯克称 Google 加租 SpaceX 算力：11 万 GPU、月费 9.2 亿",
+    "summary": "马斯克 11 月 28 日表示 Google 打算在既有 SpaceX 算力协议之上继续加租算力。据报道该笔交易约涉及 11 万张英伟达 GPU，2026 年 10 月至 2029 年 6 月，月均费用约 9.2 亿美元。",
+    "source": "AIToolsRecap",
+    "url": "https://aitoolsrecap.com/Blog/spacex-google-ai-compute-lease-deal",
+    "tags": [
+      "算力",
+      "SpaceX",
+      "谷歌",
+      "数据中心"
+    ],
+    "body": [
+      "马斯克在 11 月 28 日发帖称 Google 打算额外租用更多算力，并表示自己不确定最终是 Google 还是 Anthropic 会买得更多。这一消息是在市场已流传的约 300 亿美元安排之上的新增量。",
+      "据报道，该笔增量交易的规模约为 11 万张英伟达 GPU，租期从 2026 年 10 月持续到 2029 年 6 月，折算月均约 9.2 亿美元，且任一方均可提前 90 天退出。同一批报道中，Anthropic 的相关合同金额被披露为最高约 1205 亿美元。",
+      "按公开数字粗算，11 万张 GPU 对应每张每月约 8400 美元的租金水平，这一价格包含了机房、电力与网络等全栈成本——它既体现了顶级算力的稀缺溢价，也解释了为什么大厂愿意直接锁定未来数年的轨道级供电资源。",
+      "对从业者的启示：算力供给正从「采购 GPU」转向「锁定电力与轨道」；当训练规模以万亿 token 计，边际效率的提升越来越多地取决于基础设施合约结构，而不只是模型架构与优化算法。"
+    ],
+    "highlights": [
+      "约 11 万张英伟达 GPU，租期 2026 年 10 月至 2029 年 6 月，月均约 9.2 亿美元",
+      "任一方可提前 90 天退出，属高弹性长约",
+      "同期披露 Anthropic 相关合同最高约 1205 亿美元"
+    ]
+  },
+  {
+    "id": "2026-11-30-kenya-ai-agents-money-approval-guidance",
+    "date": "2026-11-30",
+    "category": "政策法规",
+    "title": "肯尼亚规定：AI 智能体转账须有人类审批留痕",
+    "summary": "肯尼亚数据监管机构发布 56 页指引，要求 AI 智能体在执行金融交易、划转资金、向第三方共享个人数据或停用账户前，必须取得有据可查的人类批准，并附五项运营方义务。",
+    "source": "AIToolsRecap",
+    "url": "https://aitoolsrecap.com/Blog/kenya-ai-agents-cannot-move-money-rules",
+    "tags": [
+      "智能体治理",
+      "合规",
+      "金融AI",
+      "肯尼亚"
+    ],
+    "body": [
+      "肯尼亚数据监管机构发布了一份 56 页的指引文件（11 月 11 日签署），明确写出 AI 智能体在执行金融交易、转移资金、向第三方共享个人数据或暂停账户等操作前，应当取得有书面记录的人类批准。",
+      "文件针对的是运营方（operators），并配套给出五项运营方义务。虽然该文件属于指导性规范而非成文法，但它的边界划法清晰：涉及钱、身份与账号状态这三类动作，必须留痕并由人拍板。",
+      "值得注意的是，这份清单并非肯尼亚独有——欧盟《人工智能法案》对高风险系统的透明度义务、美国 FTC 对自动化决策的追责逻辑，都在往同一方向收敛。这更像是各国监管共性的早期切片，而非孤例。",
+      "学习者建议：把这五条义务当作「智能体产品合规自检表」的起点，逐条对照自己的产品——是否区分了读操作与写操作、是否强制关键动作二次确认、是否保存了审批人身份与时间戳、是否对第三方数据共享设了闸门、是否留有可回溯的审计日志。"
+    ],
+    "highlights": [
+      "56 页指引：执行交易、划转资金、共享个人数据、停用账户前需有记录的人类批准",
+      "附五项运营方义务，虽属指导性规范但边界清晰",
+      "与欧盟 AI 法案透明度义务、美国 FTC 自动化决策追责逻辑同向收敛"
+    ]
+  },
+  {
+    "id": "2026-11-30-college-board-css-profile-ai-breach",
+    "date": "2026-11-30",
+    "category": "行业动态",
+    "title": "College Board 因 AI 工具攻破注册页被拖下线",
+    "summary": "College Board 在遭入侵后下线 CSS Profile 助学金申请，泄露部分用户姓名与邮箱。校方称入侵源于 AI 工具被用于发现专业账号注册页的漏洞，而部分申请截止日在 12 月 1 日。",
+    "source": "AIToolsRecap",
+    "url": "https://aitoolsrecap.com/Blog/college-board-css-profile-hack-ai-tools",
+    "tags": [
+      "安全事件",
+      "AI滥用",
+      "数据泄露",
+      "教育"
+    ],
+    "body": [
+      "College Board 在一次安全入侵后停用了 CSS Profile 助学金申请表，泄露涉及一部分用户的姓名与邮箱地址。该表格背后每年解锁超过 140 亿美元的助学金，而部分申请截止日期落在 12 月 1 日。",
+      "College Board 将入侵归因于攻击者使用 AI 驱动的工具，在专业账号注册页面寻找可利用的缺陷。换句话说，这不是模型本身泄露了数据，而是 AI 加速了漏洞发现与利用的效率。",
+      "这起事件的影响面被时间放大了——在截止日前三天下线核心表单，等于把系统故障的成本直接转嫁给赶截止的学生家庭；而从安全角度看，「AI 让找漏洞更快」这一点对攻防两端是同时生效的。",
+      "给开发者的提醒：如果你的产品承接高价值、强时限的流程（申请、报税、就医、入学），务必准备降级方案与手动通道；安全侧则要假设攻击者也在用 AI 工具做侦察，注册页、找回密码、支付回调这类入口值得按「公开靶场」的标准加固。"
+    ],
+    "highlights": [
+      "CSS Profile 因入侵被下线，泄露部分用户姓名与邮箱",
+      "校方称入侵由 AI 工具发现注册页漏洞所致，每年助学金规模超 140 亿美元",
+      "部分申请截止日为 12 月 1 日，故障成本被转嫁给赶截止的学生家庭"
+    ]
+  },
+  {
+    "id": "2026-11-30-sebi-india-domestic-ai-model-securities",
+    "date": "2026-11-30",
+    "category": "政策法规",
+    "title": "印度证监会拟自建证券 AI 模型并接入数字基建",
+    "summary": "印度证券交易委员会（SEBI）计划为资本市场开发专用本土 AI 模型并纳入国家数字公共基础设施，以解决数据机密与系统可靠性问题；目前独立投资者已增至约 1.54 亿人，市值突破 500 万亿卢比。",
+    "source": "News On AIR",
+    "url": "https://af.net/zh/realtime/sebi-plans-indigenous-ai-model-for-capital-markets-to-protect-data-and-reliability/",
+    "tags": [
+      "监管科技",
+      "主权AI",
+      "金融",
+      "印度"
+    ],
+    "body": [
+      "印度证券交易委员会（SEBI）主席图欣·坎塔·潘迪在 CNBC-Awaaz 市场大会上表示，SEBI 正探索为证券市场开发专用的本土人工智能模型，并计划将其纳入印度的数字公共基础设施体系，以解决数据机密性与系统可靠性问题。",
+      "同期 SEBI 宣布与国家防务大学及国家证券市场学院合作开展网络安全 AI 培训。背景数据是：印度独立个人投资者已增至约 1.54 亿人，股市总市值突破 500 万亿卢比。",
+      "支持者认为这是金融主权与监管自主的范式转移——关键市场监控、反欺诈与异常交易检测不再外包给外部闭源平台；质疑者则指出监管机构自建模型可能迭代迟缓、算力投入产出比低。更务实的看法是：基于成熟开源模型做后训练与对齐，比从零训练通用大模型更现实。",
+      "对学习者的启示：这是「垂直领域 + 主权数据」路线的典型样本，与 BloombergGPT、FinGPT 的金融垂直化一脉相承。若你想进入金融 AI，重点不是训练更大的模型，而是熟悉如何做可解释、可举证、能通过行政诉讼审查的领域模型。"
+    ],
+    "highlights": [
+      "SEBI 计划开发资本市场专用本土 AI 模型并接入国家数字公共基础设施",
+      "独立投资者约 1.54 亿人，股市总市值突破 500 万亿卢比",
+      "同时与国家防务大学、国家证券市场学院合作开展网络安全 AI 培训"
+    ]
+  },
+  {
     "id": "2026-11-29-aschenbrenner-situational-awareness-letter",
     "date": "2026-11-29",
     "category": "行业动态",
@@ -10020,213 +10254,6 @@
     "highlights": [
       "AI Alliance Project Tapestry完成首个联合训练里程碑，验证\"不集中数据即可协作训练\"",
       "与越南、印度扩大主权AI合作；首个PoC由印度BharatGen与Monash大学跨印—澳完成"
-    ]
-  },
-  {
-    "id": "2026-09-29-china-nvidia-rtx-pro-5500-bytedance-alibaba",
-    "date": "2026-09-29",
-    "category": "行业动态",
-    "title": "中国为字节阿里放行Nvidia RTX Pro 5500，每季度50万颗",
-    "summary": "中国工信部向字节跳动、阿里巴巴等大型科技公司放行购买Nvidia RTX Pro 5500，ByteDance考虑订购约100万颗，单价约9万元，Nvidia计划12月起每季度供50万颗。",
-    "source": "The Dong-A Ilbo / The Information",
-    "url": "https://www.donga.com/en/article/all/20260929/6401092/1",
-    "tags": [
-      "Nvidia",
-      "中国",
-      "GPU",
-      "字节跳动",
-      "阿里巴巴"
-    ],
-    "body": [
-      "据The Dong-A Ilbo 9月29日报道，中国工信部已向字节跳动、阿里等大型科技公司放行购买Nvidia RTX Pro 5500图形处理器。The Information 9月27日首次披露：工信部要求企业提交采购数量及使用方案，并告知部分企业的采购申请将获批准。",
-      "字节跳动考虑订购约100万颗芯片，单颗在中国市场售价高达9万元人民币（约1.26万美元），按此计算订单总额最高约合18万亿元韩元（约129亿美元）。Nvidia计划从12月起每季度向中国供应50万颗芯片，意味着全年理论上限约200万颗。",
-      "此次政策松动距2025年9月中国限制采购Nvidia RTX Pro 6000D约一年，距2025年12月美国批准H200出口后中国进口冻结也接近一年。Nvidia CEO黄仁勋2025年10月曾公开表示，公司在华AI芯片市场份额从95%跌至零。这次重新开闸意味着Nvidia重返中国市场迈出实质步伐，但任何销售仍需逐案获美方批准。",
-      "对开发者：RTX Pro 5500采用GDDR7显存，将利好三星电子、SK海力士等存储供应商；同时国内昇腾、寒武纪等替代厂商面临的算力压力将部分缓解。建议关注后续真实采购量与定价博弈——百万元级别的单笔订单在中国云厂商历史上罕见，可能反映国内AI训练与推理需求结构性短缺。"
-    ],
-    "highlights": [
-      "中国为字节、阿里开绿灯采购Nvidia RTX Pro 5500，ByteDance拟订购约100万颗",
-      "单颗约9万元、Nvidia从12月起每季度供50万颗；三星、SK海力士因GDDR7显存受益"
-    ]
-  },
-  {
-    "id": "2026-09-29-llm-jacking-underground-economy-google-gtig",
-    "date": "2026-09-29",
-    "category": "政策法规",
-    "title": "LLM jacking黑产崛起：Google报告称AI账号黑市价格翻倍",
-    "summary": "Google威胁情报小组9月报告：AI账号黑市价格年内翻倍以上，主流厂商账号仍以官方价97%折扣出售，\"访问担保\"服务出现，企业AI基础设施正成为黑客隐身沃土。",
-    "source": "The Dong-A Ilbo / Google GTIG",
-    "url": "https://www.donga.com/en/article/all/20260929/6401128/1",
-    "tags": [
-      "AI安全",
-      "LLM jacking",
-      "网络犯罪",
-      "Google GTIG"
-    ],
-    "body": [
-      "据The Dong-A Ilbo 9月29日报道，Google威胁情报小组（GTIG）首席分析师John Hultquist披露：\"LLM jacking\"——一种窃取AI账号或云服务器以免费使用昂贵AI模型的网络犯罪——今年大幅增长，正在形成围绕AI访问的\"庞大地下经济\"。Financial Times 9月26日引用Hultquist观点首报此事。",
-      "GTIG本月报告披露了三个量化事实：黑市上AI账号的平均价格年内翻倍以上；尽管涨价，Anthropic、Google、OpenAI等主流厂商的账号仍能以官方价97%折扣购得；部分卖家还提供\"访问担保\"——账号被封后免费替换。报告还描述了黑客入侵企业云系统并秘密运行自己AI模型的案例，类似于早期的加密挖矿劫持。",
-      "对企业AI安全的冲击是结构性的：当企业大规模部署AI时，单纯算力使用量激增不再能可靠区分正常负载与恶意活动，黑客可以\"藏在噪声里\"。Hultquist直言，AI基础设施的快速扩张给了攻击者更多隐蔽空间，账单失控与品牌声誉风险都在累积。",
-      "对安全从业者：建议把AI账号访问管理与传统IAM体系对齐——启用MFA、最小权限原则、异常API调用告警、模型输出内容审查（CSPM + AI workload audit）。对采购AI API的企业而言，账号泄露造成的代币账单与品牌声誉损失可能远超想象，可考虑在CSP中加挂AI API专用异常行为基线。"
-    ],
-    "highlights": [
-      "GTIG报告：AI账号黑市价格翻倍，主流厂商账号仍以官方价97%折扣售卖",
-      "企业AI部署让黑客\"藏在噪声里\"，账号滥用正成为新型IT支出失控源"
-    ]
-  },
-  {
-    "id": "2026-09-29-trump-johnson-white-house-ai-ceos-meeting",
-    "date": "2026-09-29",
-    "category": "政策法规",
-    "title": "特朗普、约翰逊会见Altman/Amodei/Hassabis，白宫AI战略成焦点",
-    "summary": "特朗普与众议院议长约翰逊9月29日在白宫会见OpenAI Altman、Anthropic Amodei、Google Hassabis三大AI掌门人，议程涉及AI战略、监管 guardrails 和全球竞争力。",
-    "source": "AIToolsRecap",
-    "url": "https://aitoolsrecap.com/Blog/ai-news-september-29-2026",
-    "tags": [
-      "白宫",
-      "AI监管",
-      "Altman",
-      "Amodei",
-      "Hassabis"
-    ],
-    "body": [
-      "特朗普与约翰逊9月29日在白宫会见AI公司领袖，Sam Altman（OpenAI）、Dario Amodei（Anthropic）、Demis Hassabis（Google）均出席。议程被描述为AI战略、监管 guardrails 和全球竞争力，具体内容未公开完整议程。",
-      "业界普遍猜测真正的议题是联邦预埋州级AI立法、确保AI公司在美国监管框架内运营，但会议召开前尚无官方确认。任何关于达成了什么协议的报道均为猜测。",
-      "三大实验室掌门人在同一周内密集发布安全 guardrails——OpenAI Astra突破Critical网络安全阈值、Google发布Gemini 3.8 Flash Cyber、Anthropic Claude Sonnet 5.5内置网络限制——随后出现在白宫会议前几天，这种时序安排本身就是最值得关注的信息。",
-      "对政策观察者：此次会议是判断美国AI监管走向的关键节点。若联邦预埋州级AI法落地，当前各州分散的监管格局将发生根本性变化，中小型AI创业公司的合规成本将显著上升。"
-    ],
-    "highlights": [
-      "白宫会见三大AI掌门：Altman、Amodei、Hassabis同场，联邦AI立法预埋成为焦点",
-      "三大实验室同周密集发布安全 guardrails，W H会议前高调宣布，业界解读为自我监管展示"
-    ]
-  },
-  {
-    "id": "2026-09-29-nvidia-open-agent-safety-platform-openshell-sentry",
-    "date": "2026-09-29",
-    "category": "技术突破",
-    "title": "Nvidia推Open Agent Safety Platform：OpenShell+BlueField-4双组件把 kill switch 写入硬件",
-    "summary": "Nvidia于9月28日发布Open Agent Safety Platform，100+合作伙伴包括Anthropic、Salesforce、CrowdStrike等。OpenShell（Apache 2.0）事前验证策略并拒绝执行，Sentry运行于BlueField-4 DPUs作为外部 kill switch，从被攻陷的宿主机上无法触及。",
-    "source": "AIToolsRecap",
-    "url": "https://aitoolsrecap.com/Blog/nvidia-open-agent-safety-platform-openshell-sentry-2026",
-    "tags": [
-      "Nvidia",
-      "AI安全",
-      "Agent",
-      "OpenShell",
-      "BlueField-4"
-    ],
-    "body": [
-      "Nvidia 9月28日发布Open Agent Safety Platform，超100家伙伴包括Anthropic、SpaceXAI、Salesforce、SAP、CrowdStrike、Palo Alto Networks和Cisco。平台分两部分：OpenShell是Apache 2.0开源安全运行时，在工作负载运行前将管理参数转换为可验证策略，若形式化验证发现逃逸路径则拒绝执行；Sentry运行于Nvidia BlueField-4 DPUs，以线速检查网络流量和工具调用，作为外部 kill switch 在主机被攻陷后仍可持续工作。",
-      "核心安全逻辑：所有纯软件沙箱都有一个共同弱点——执行策略的组件与被约束对象在同一台机器上运行，一旦Agent逃逸进入宿主机，它就与自己的监督者处于同一信任边界内。Sentry将监控器放在独立处理器上并拥有独立网络路径，解决了这一共享命运问题。",
-      "OpenShell已通过Nvidia开发者资源和GitHub发布，Apache 2.0许可意味着可阅读、分叉和商业化发货，但版本0.1.0意味着这是首次公开发布。BlueField-4已集成到所有Nvidia Vera Rubin POD系统的计算节点中，已运行Vera和BlueField-4的企业可通过软件更新启用防护。",
-      "对开发者：如果你在生产环境中使用Agent处理真实凭证，OpenShell是值得现在评估的方案——执行前策略验证比运行时观察提供更强的安全保障。Nvidia基础设施用户若已部署Vera和BlueField-4，Sentry通过软件更新即可开启。"
-    ],
-    "highlights": [
-      "OpenShell（Apache 2.0）事前验证策略而非运行时观察，Sentry在BlueField-4上作为硬件级外部 kill switch",
-      "平台宣布为开放但实际上：OpenShell可在任何环境使用，Sentry的硬件级存活能力仅限Nvidia基础设施"
-    ]
-  },
-  {
-    "id": "2026-09-29-openai-astra-first-critical-cybersecurity-threshold",
-    "date": "2026-09-29",
-    "category": "技术突破",
-    "title": "OpenAI Astra全球首个达到Critical网络安全阈值：ExploitBench 100%，发现2个零日漏洞",
-    "summary": "OpenAI宣布Astra是首个达到 Preparedness Framework 中Critical网络安全阈值的模型：ExploitBench 100%满分，评估中发现并利用2个未知零日漏洞，网络 jailbreak 拒绝率91.5%。通过Alpha测试者+Daybreak Blue防御项目提供访问。",
-    "source": "AIToolsRecap",
-    "url": "https://aitoolsrecap.com/Blog/openai-astra-critical-cybersecurity-threshold-exploitbench-2026",
-    "tags": [
-      "OpenAI",
-      "Astra",
-      "网络安全",
-      "零日漏洞",
-      " Preparedness"
-    ],
-    "body": [
-      "OpenAI发表Astra是首个达到其 Preparedness Framework 中Critical网络安全阈值的模型。该阈值定义为：能自主识别并开发针对硬化系统的零日漏洞利用，或能针对硬化目标设计和执行新颖攻击策略。具体数字：ExploitBench 100%满分；评估期间发现并利用了2个此前未知漏洞；网络 jailbreak 评估中91.5%拒绝率；在内部ExploitBench端口测试中，Astra使用少得多的输出token实现了比GPT-5.6 Sol更高的代码执行率。",
-      "关于91.5%的诚实解读：约1/12的网络 jailbreak 尝试在评估中成功。对于一个ExploitBench 100%的模型来说，这个残余风险就是整个风险表面。该数字的可接受性完全取决于谁持有访问权限——这就是为何访问模式比基准数字更重要。",
-      "同月行业动向：Google通过Fairwind项目向政府、医疗提供商和电信等高优先级防御者提供Gemini 3.8 Flash Cyber早期访问；Anthropic推出Enterprise Frontier Safeguards，允许Claude Fable 5.1用于漏洞识别，同时将渗透测试和漏洞利用生成路由到其他模型。三大实验室在数周内各自发布网络安全能力披露和访问控制项目，且均在9月29日白宫AI会议前几天。",
-      "对安全团队：Astra本身暂无法访问，但真正值得规划的是它所暗示的东西——自主漏洞发现现已是已获证明的能力，从「能发现零日」到「广泛可用」之间的差距是访问策略问题，而非技术障碍。建立在「发现新漏洞既慢又贵」假设上的补丁节奏需要重新审视。"
-    ],
-    "highlights": [
-      "Astra：ExploitBench 100%，评估中发现并利用2个零日漏洞，91.5% jailbreak拒绝率",
-      "三大AI实验室同周发布网络安全门槛+访问分级项目，W H会议前密集展示自我监管能力"
-    ]
-  },
-  {
-    "id": "2026-09-29-instinct-1b-raise-10b-valuation-sms-agent",
-    "date": "2026-09-29",
-    "category": "行业动态",
-    "title": "Instinct融资10亿美元估值100亿美元：成立一个月估值翻4倍，无App纯SMS消费Agent",
-    "summary": "Instinct于9月28日完成10亿美元C轮融资，估值100亿美元，由Sequoia、Benchmark和Coatue领投。一个月前的8月估值仅25亿美元。无App，纯SMS（自有电话号码）操作，可代订旅行、缴费、购物。2026年8月上线以来邀请制运营，未披露任何运营数据。",
-    "source": "AIToolsRecap",
-    "url": "https://aitoolsrecap.com/Blog/instinct-1b-series-c-10b-valuation-personal-ai-agent-2026",
-    "tags": [
-      "Instinct",
-      "消费Agent",
-      "SMS",
-      "融资",
-      "Sequoia"
-    ],
-    "body": [
-      "Instinct于9月28日宣布完成10亿美元C轮融资，估值100亿美元，由Sequoia Capital、Benchmark和Coatue领投。一个月前的8月，该公司刚以2.5亿美元估值融资3.5亿美元——4周内估值上涨4倍。创始人Noah Shinn，产品2026年8月上线，一直采用邀请制。",
-      "产品核心特点：无需App，通过SMS和自有电话号码运作，自有计算机在开放网络上作为实体而非驱动用户设备来执行任务。可代订旅行和餐厅、购物、支付账单、取消订阅、运行研究、订购杂货。新增功能包括代打电话的礼宾服务和允许用户Agent互相协调的可信人员网络。",
-      "争议性：未披露用户数、增长指标或收入。乐观解读——三大投资方均在尽调中见过数字，invite-only产品增长如此之快有充分理由保密；质疑解读——消费AI Agent的估值倍数当前由竞争性交易动态而非收入决定，1个月内4倍上涨是历史上经常出现在回调前的模式。两种解读可能同时为真，但目前没有数据可以判定。",
-      "对产品设计者：SMS作为战略选择而非捷径——无App意味着无应用商店审核、无安装摩擦、无平台税，且能在任何手机上运行。但这也意味着Agent存在于会控制它的平台之外。Apple和Google可以节流App内的Agent，但无法以同样方式节流拥有自己电话号码的Agent。"
-    ],
-    "highlights": [
-      "10亿美元C轮融资、估值4周翻4倍至100亿美元，Sequoia/Benchmark/Coatue三家联投，无任何运营指标披露",
-      "无App纯SMS+自有电话号码Agent：绑定旅行、缴费、购物，已invite-only运营，Agent存在于平台管控之外"
-    ]
-  },
-  {
-    "id": "2026-09-29-claude-sonnet-5-5-same-price-30-percent-faster",
-    "date": "2026-09-29",
-    "category": "产品发布",
-    "title": "Anthropic发布Claude Sonnet 5.5：定价不变、速度提升30%、Terminal-Bench首超Opus",
-    "summary": "Anthropic发布Claude Sonnet 5.5，定价保持$2/$10每百万token不变，但输出速度提升超30%，每任务成本因token效率提升和工具调用批处理而降低达30%。Terminal-Bench 4.0得分70.6%超越Opus 5.5的66.4%，且首次在Sonnet上引入网络限制和反蒸馏保护。",
-    "source": "AIToolsRecap",
-    "url": "https://aitoolsrecap.com/Blog/claude-sonnet-5-5-benchmarks-pricing-speed-2026",
-    "tags": [
-      "Anthropic",
-      "Claude Sonnet 5.5",
-      "产品发布",
-      "性能提升",
-      "安全"
-    ],
-    "body": [
-      "Anthropic发布Claude Sonnet 5.5，定价不变：输入$2/百万token，输出$10/百万token，缓存读取$0.20/百万token，缓存写入$2.50/百万token。\"30%成本降低\"来自效率提升而非价格下调——Sonnet 5.5使用更少token完成任务且更多地进行工具调用批处理，减少了多步骤Agent工作负载所需的往返次数。",
-      "Terminal-Bench 4.0得分70.6%对比Opus 5.5的66.4%是本轮最大新闻，但需诚实解读：Sonnet 5在此基准上因超时和token限制得分极低（10.3%），所以差距的很大部分反映的是Sonnet 5.5能完成、Sonnet 5不能完成的差异，而非纯粹的能力差距。可信的对比是CursorBench的34.1%到55.5%（真实提升）和GDPval-AA的1,449到1,844（扎实进步）。",
-      "首次出现在Sonnet上的两项安全功能：网络限制——Sonnet 5.5的网络安全能力与Opus 5相当，因此上线时即带有此前仅为最强模型保留的限制，高风险网络请求可见地回退到Sonnet 5；反蒸馏——首个配备阻止推理提取分类器的Sonnet，将推理绑定到特定用户账户，背景是研究人员从公开痕迹中解码了超过31.5万个思考块。",
-      "对开发者：运行多工具调用Agent的工作负载是效率提升最大的场景，建议在实际工作流中测量token数量变化而非信任\"30%\"宣传。若使用任何读取或记录Claude推理输出的产品，升级前需检查反蒸馏分类器是否影响你的管道。"
-    ],
-    "highlights": [
-      "Claude Sonnet 5.5：定价不变、速度提升30%+、Terminal-Bench 70.6%首超Opus 5.5（66.4%）",
-      "首次在Sonnet上引入网络限制和反蒸馏保护（阻止推理提取），91.5%拒绝率网络 jailbreak 已在Astra上有差异体现"
-    ]
-  },
-  {
-    "id": "2026-09-29-meta-muse-agents-enterprise-api-platform",
-    "date": "2026-09-29",
-    "category": "产品发布",
-    "title": "Meta发布Muse多智能体系统及企业API平台，剑指消费和企业Agent市场",
-    "summary": "Meta于9月28日发布Muse多智能体系统及配套企业API平台，成为继OpenAI、Anthropic之后最新一家推出商业化Agent平台的巨头。该平台提供多Agent协作框架和API接入，旨在与Microsoft WorkIQ、OpenAI的o助手和Anthropic企业边界保护形成竞争。",
-    "source": "AIToolsRecap",
-    "url": "https://aitoolsrecap.com/Blog/ai-news-september-29-2026",
-    "tags": [
-      "Meta",
-      "Muse",
-      "Agent平台",
-      "企业API",
-      "多智能体"
-    ],
-    "body": [
-      "Meta于9月28日发布Muse多智能体系统（Agent）及其企业API平台，这是继OpenAI Astra、Anthropic Claude Sonnet 5.5、Nvidia Open Agent Safety Platform之后，同周内第四个重要AI Agent发布。Meta的Muse定位为多智能体协作框架，企业平台提供API接入，标志着Meta正式进入企业级Agent市场的竞争。",
-      "同日重要相关发布：Microsoft宣布Work IQ，为Agent提供来自现有应用程序的商业上下文，使Agent能够理解企业在Salesforce、Slack等工具中的业务语境；OpenAI在其开发者日发布持久助手\"o\"，针对长时间运行的任务设计；Synopsys发布Autopilot，使用长周期Agent进行半导体设计。这四连发显示9月最后一周是AI Agent基础设施的密集发布期。",
-      "这些发布的时序恰在白宫AI会议前夕，各公司同时展示Agent能力和安全 guardrails，监管压力下的密集自我展示意味深长。对比同周的Instinct融资案例——消费Agent通过SMS渗透市场、监管触角之外的领域——企业Agent市场的竞争格局和监管路径正在同步成形。",
-      "对开发者：企业Agent平台市场现在有至少4家主要竞争者（Meta、Microsoft、OpenAI、Anthropic），建议等待更完整的定价和能力数据后再做选型决策。多Agent协作（Muse）和长周期任务执行（OpenAI o）是当前企业Agent平台差异化最明显的两个方向。"
-    ],
-    "highlights": [
-      "Meta Muse企业API平台加入战局：同周OpenAI o、Microsoft Work IQ、Synopsys Autopilot密集发布",
-      "企业Agent市场9月最后一周四连发：监管压力下的密集自我展示，与Instinct无监管消费Agent路径形成对照"
     ]
   }
 ]
