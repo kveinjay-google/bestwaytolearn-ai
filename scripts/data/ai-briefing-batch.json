@@ -1,5 +1,180 @@
 [
   {
+    "id": "2026-12-07-clay-math-riemann-proof-prize-not-yet",
+    "date": "2026-12-07",
+    "category": "研究前沿",
+    "title": "Clay数学所认可黎曼猜想证明，但暂不发百万美元奖金",
+    "summary": "Clay数学研究所称Anthropic数学家Levent Alpöge经Lean与Mathlib形式化验证的黎曼猜想证明具有\"巨大历史意义\"，但仅靠形式化验证不足以获得100万美元千禧年大奖，仍需数学界真正理解并广泛接受。",
+    "source": "The Decoder",
+    "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+    "tags": [
+      "形式化验证",
+      "黎曼猜想",
+      "科研伦理"
+    ],
+    "body": [
+      "Clay数学研究所（CMI）在最新公告中把Anthropic数学家Levent Alpöge的黎曼猜想证明称为\"巨大历史意义的时刻\"，但明确表示不会就此发放100万美元的千禧年大奖。研究所的立场是：形式化验证只能证明证明在逻辑上成立，无法替代人类数学家对证明过程的理解与社区的广泛接受。",
+      "Alpöge的证明此前已由Lean与Mathlib社区正式确认正确。研究所提到，千禧年奖规则的制定年代远早于算力跃升与形式化验证成熟期，但即便如此，CMI表示仍坚持原有原则，理由是\"人工智能能力急剧增强\"这一现实改变不能成为降低评审标准的借口。",
+      "同一时期，CMI还在审查2026年9月出现的纳维-斯托克斯方程解法，并称看到数学家深化对它的理解是\"一件愉快的事\"。CMI预计彻底理解黎曼猜想证明将是\"艰苦\"的过程，但会进行\"不慌不忙的评审\"。",
+      "对学习者的提示：这条新闻把AI参与数学的两层标准讲得很清楚——形式化工具（Lean/Coq）能提供机器级可信度，但学术共同体仍保留人类理解与共识这一关。做AI+科研方向的同学，值得了解Lean与Mathlib这条\"可证明即交付\"的路线，它是当前AI辅助数学最硬的一条工程化路径。"
+    ],
+    "highlights": [
+      "CMI称形式化验证不足以拿奖，需人类理解 + 广泛接受",
+      "Anthropic数学家Alpöge的证明已通过Lean与Mathlib社区确认",
+      "纳维-斯托克斯证明同期仍在审，CMI称\"愉快地看到\"数学家深挖"
+    ]
+  },
+  {
+    "id": "2026-12-07-nsa-restricts-ai-cryptography-research",
+    "date": "2026-12-07",
+    "category": "政策法规",
+    "title": "NSA拟大范围限制AI密码学研究，三家实验室已暂停",
+    "summary": "路透社报道，美国国家安全局拟对AI企业密码学研究推出大范围限制，包括要求从业者持安全许可、限制商用AI搜寻加密漏洞、重大发现须先交NSA审阅。谷歌、OpenAI及Anthropic已暂停相关研究。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/037/798.htm",
+    "tags": [
+      "密码学",
+      "监管",
+      "国家安全"
+    ],
+    "body": [
+      "据路透社报道，美国国家安全局（NSA）拟对AI企业的密码学研究推出大范围限制措施，核心包括三条：从业者需持有安全许可、限制商用AI被用于搜寻加密漏洞、重大发现必须先交由NSA审阅。",
+      "在传闻发酵的同时，谷歌、OpenAI 与 Anthropic 已暂停相关的密码学研究工作。这三家的联合声明此前承认，两家在测试未发布模型时各自发现了保护互联网的部分密码学弱点，并因此把系统迁移到抗量子密码的时间表从数年之后提前到2027年上半年。",
+      "这一政策动向与两周前Anthropic、OpenAI的联合密码学声明形成呼应：模型自主发现密码学弱点正在从实验室能力变成国家安全议题。NSA的拟议限制如果落地，将影响前沿实验室在公开披露前与政府之间的协作边界，也可能影响外部研究者对模型漏洞能力的评测方式。",
+      "落地建议：如果你是安全研究员或在做模型红队测试，密码学漏洞类评测需要格外注意合规边界与披露流程；企业侧则应提前梳理漏洞发现的报告通道，避免因上报路径不清踩线。"
+    ],
+    "highlights": [
+      "三条限制：持证从业、禁商用AI搜漏洞、重大发现先审",
+      "谷歌、OpenAI、Anthropic 已暂停相关研究",
+      "与三方联合声明、抗量子迁移提前至2027上半年形成呼应"
+    ]
+  },
+  {
+    "id": "2026-12-07-chollet-ecc-256-bit-unsafe",
+    "date": "2026-12-07",
+    "category": "技术突破",
+    "title": "Chollet：ECC已被削弱，256 bit及以下应视为不安全",
+    "summary": "François Chollet转引Anthropic与OpenAI的联合声明称ECC已被破解或削弱，256 bit及以下强度应视为不安全，用相当有限的算力即可破解，且攻击不仅理论可行、已具备现实可操作性。",
+    "source": "François Chollet",
+    "url": "https://x.com/fchollet/status/2129285542634570186",
+    "tags": [
+      "密码学",
+      "ECC",
+      "后量子安全"
+    ],
+    "body": [
+      "Google 研究员、ARC-基准提出者 François Chollet 在社交平台转引 Anthropic 与 OpenAI 关于密码学近期进展的联合声明，称椭圆曲线密码（ECC）已被破解或削弱，256 bit 及以下的安全强度应直接视为不安全。",
+      "他的关键判断是\"可操作性\"：这不是理论上可行的边缘攻击，而是用相当有限的算力就能实施的攻击，且已具备现实操作性。按照这个判断，依赖 256 bit 及以下 ECC 密钥的系统（包括大量物联网设备、旧版 TLS 配置与部分签名体系）面临的不是理论风险而是工程风险。",
+      "这条判断与两家前沿实验室的联合声明互相印证——OpenAI 与 Anthropic 在测试未发布模型时各自发现了保护互联网的部分密码学弱点，并把自家系统迁往抗量子密码的时间从数年之后提前到 2027 年上半年。",
+      "学习者提示：可以把这条当作安全知识的查漏点。ECC 强度、格基后量子方案、以及\"模型自主发现密码弱点\"这条新变量，是当下密码学与 AI 交叉的三个关键词；做基础设施或安全方向的读者，值得系统梳理一遍 ECC 的适用边界与迁移路径。"
+    ],
+    "highlights": [
+      "256 bit 及以下 ECC 应视为不安全",
+      "重点在\"现实可操作\"，非理论风险",
+      "与 OpenAI/Anthropic 联合声明、抗量子迁移时间表一致"
+    ]
+  },
+  {
+    "id": "2026-12-07-youtube-stops-paying-royalty-pure-ai-tracks",
+    "date": "2026-12-07",
+    "category": "行业动态",
+    "title": "YouTube停止为纯AI生成曲目支付音乐订阅分成",
+    "summary": "YouTube宣布不再为100% AI生成的曲目支付音乐订阅分成，让收益流向真人创作者；同时推出查找并要求下架模仿艺人嗓音的AI歌曲、推荐优先真人音乐等措施。",
+    "source": "Mustafa Suleyman",
+    "url": "https://x.com/mustafasuleyman/status/2129628585657094295",
+    "tags": [
+      "AI音乐",
+      "版权",
+      "平台政策"
+    ],
+    "body": [
+      "据 YouTube CEO Neal Mohan 的公告，YouTube 将停止为100% AI生成的曲目支付音乐订阅分成，收益导向真人创作者。转述该公告的 Mustafa Suleyman 表示，这一调整是对纯AI内容冲击创作者收入结构的直接回应。",
+      "配套措施包括三条：为艺人提供查找并要求下架模仿其嗓音的AI歌曲的通道、在推荐排序中优先真人音乐、以及减少低质AI曲目在平台上的曝光。三条分别对应\"维权\"、\"分配\"和\"曝光\"三个层面。",
+      "这是主流平台对AI生成内容作出的少见的付费端调整。此前相关争议多集中在版权诉讼与下架（此前 Reservoir 起诉 Suno 与 Anthropic 索赔约3.4亿美元、猫王与Eminem遗产管理方起诉 AI 音乐公司 Suno），而分成规则调整意味着平台开始从经济分配层面介入。",
+      "对创作者的现实影响：做AI音乐的人要重新评估\"全AI曲目\"的商业模式，纯生成内容在YouTube上已无分成收入；做音乐工具的人则需要更清晰的授权与署名链路，才能进入有分成的目录。"
+    ],
+    "highlights": [
+      "100% AI 曲目不再参与音乐订阅分成",
+      "配套：AI模仿嗓音下架通道 + 推荐优先真人音乐",
+      "平台首次从付费分配层面对AI内容动刀"
+    ]
+  },
+  {
+    "id": "2026-12-07-anthropic-artifact-calls-claude-advent-day5",
+    "date": "2026-12-07",
+    "category": "产品发布",
+    "title": "Anthropic Advent第5天：Artifact可直接调用Claude",
+    "summary": "Anthropic开发者关系员工演示Advent of Claude 2026第5天：一个Artifact可以直接调用Claude本身，生成的页面可回应用户输入并动态调整，全程无需接触API key，也不需任何托管。",
+    "source": "Anthropic",
+    "url": "https://x.com/adocomplete/status/2129365260142551501",
+    "tags": [
+      "Artifact",
+      "Claude",
+      "零代码"
+    ],
+    "body": [
+      "在 Advent of Claude 2026 第5天的演示中，Anthropic 开发者关系团队展示了 Artifacts 直接调用 Claude 的能力：用户只要提出\"做一个游戏／导师／教练\"这类需求，生成的页面就能实时回应用户输入并动态调整。",
+      "最关键的一点是零门槛——整个过程用户全程不接触 API key，也不需要任何托管环境，模型调用被封装在 Artifact 内部。这让\"带AI的交互式小应用\"从工程任务变成一句话指令。",
+      "这与 Anthropic 同期在做的事一致：把交互式可视化搬进聊天界面（12月7日快讯提到Claude聊天内的交互式可视化用法），并把原独立版 Claude Design 的设计功能搬进Claude主应用，12月14日关闭独立版。整体方向是把创作与调用能力收拢进同一个对话上下文。",
+      "学习者提示：这大概是今年最容易上手的\"做个小工具\"路径——不需要写后端、不需要管理密钥，写清需求就能拿到一个会思考的可交互页面。想学提示工程或做教学demo的同学，可以拿\"教练/导师\"这类多轮角色当模板试。"
+    ],
+    "highlights": [
+      "Artifact 内部直接调用 Claude，无需 API key",
+      "无需任何托管，页面可实时响应并动态调整",
+      "与 Claude Design 并入主应用、聊天内可视化构成同一条路线"
+    ]
+  },
+  {
+    "id": "2026-12-07-claude-code-goal-stop-hook-demo",
+    "date": "2026-12-07",
+    "category": "技术突破",
+    "title": "Claude Code /goal原理：Stop hook驱动目标检查",
+    "summary": "Anthropic员工实测显示，Claude Code 的 /goal 底层是会话级 Stop prompt hook：检查器读取目标与对话记录，每次拒绝继续时都附带引导下一轮的理由。",
+    "source": "Anthropic",
+    "url": "https://x.com/adocomplete/status/2129653467438624817",
+    "tags": [
+      "Claude Code",
+      "智能体",
+      "工程实践"
+    ],
+    "body": [
+      "Anthropic 员工 Ado Kukic 演示了 Claude Code 中 /goal 命令的底层实现：它并不是一个特殊的模型能力，而是挂在会话级的 Stop prompt hook —— 在 Claude 认为要结束本轮时触发。",
+      "检查器会读取当前目标与对话历史，判断目标是否真的达成；如果没达成，就拒绝继续，并附带\"下一步该往哪走\"的引导理由，让下一轮带着更明确的方向继续推进。这是一个把\"目标不达成就不许停\"写进循环控制流的实现。",
+      "这套机制的价值在于把智能体常见的\"半途而废\"问题用工程手段解决：与其指望模型自己判断是否完成，不如用外部检查器持续做完成度判定，并把判定理由回灌给模型。类似思路在各类 agent 框架里都在收敛。",
+      "学习者提示：这是可以直接搬走的工程模式。想搭长任务智能体的同学，可以在自己的工具链里实现一个\"验收器 + 拒绝理由回灌\"的 hook，用小模型或规则做判定，比单纯加长系统提示有效得多。"
+    ],
+    "highlights": [
+      "/goal 本质是会话级 Stop prompt hook",
+      "检查器读取目标与对话，未达成即拒绝并给出下一步理由",
+      "可迁移的通用模式：外部验收器 + 理由回灌"
+    ]
+  },
+  {
+    "id": "2026-12-07-haru-122b-a10b-full-duplex-voice-model",
+    "date": "2026-12-07",
+    "category": "技术突破",
+    "title": "Haru-122B-A10B：最大开源全双工实时语音模型",
+    "summary": "Higurashi-AI发布Haru-122B-A10B，基于Qwen3.5-122B构建，支持9种语言的实时全双工语音交互，每133毫秒同步处理用户声音并生成语音与文字，支持3秒音频参考的零样本音色克隆。",
+    "source": "创营社",
+    "url": "https://www.chuangyingshe.com/index.php/2026/12/07/haru-122b-voice-model/",
+    "tags": [
+      "语音模型",
+      "开源",
+      "全双工"
+    ],
+    "body": [
+      "Higurashi-AI 发布开源全双工实时语音模型 Haru-122B-A10B，基于 Qwen3.5-122B 构建，总参数 122B、激活参数约 10B，主打开源全双工实时语音交互的规模纪录。",
+      "核心指标有两个：一是每 133 毫秒同步处理一次用户声音并生成自身语音与文字，支持自然插话与即时回应；二是零样本音色克隆只需 3 秒音频参考，覆盖 9 种语言的实时语音交互。",
+      "全双工语音是当前语音智能体的主要瓶颈方向——传统方案要么延迟高、要么只能轮次式对话。2026年内开源全双工路线已连续出现多次（此前 Block 发布过可在本地运行的全双工模型 Dessa），说明这一能力正在从封闭API走向可下载权重。",
+      "落地建议：想做实时语音陪伴、口语教学或客服语音机器人的开发者，可以关注其量化版本与推理框架适配情况；133毫秒的同步节奏是目前公开全双工模型中相当激进的一档，值得实测延迟与打断行为。"
+    ],
+    "highlights": [
+      "122B 总参 / 10B 激活，基于 Qwen3.5-122B",
+      "133 毫秒同步处理，支持插话",
+      "3 秒音频参考即可零样本克隆音色，支持 9 种语言"
+    ]
+  },
+  {
     "id": "2026-12-06-openai-anthropic-joint-cryptography-statement",
     "date": "2026-12-06",
     "category": "政策法规",
@@ -11312,84 +11487,6 @@
     "highlights": [
       "英伟达DGX Station for Windows：桌面级AI超算，可跑1万亿参数模型，Q4上市",
       "英伟达与微软宣布深度合作，AI智能体原生嵌入Windows PC平台"
-    ]
-  },
-  {
-    "id": "2026-10-06-aws-agentcore-prompt-injection-credential",
-    "date": "2026-10-06",
-    "category": "技术突破",
-    "title": "Unit 42：AWS AgentCore提示注入可突破Shell读取运行时凭证",
-    "summary": "Palo Alto Unit 42报告，AWS Bedrock AgentCore的默认shell工具在会话隔离外仍可读取运行时凭证，AWS将报告归类为\"仅信息\"不修复。LLM Rumors分析指出凭证保险库加密与会话内部组件隔离属不同安全边界。",
-    "source": "LLM Rumors / Unit 42",
-    "url": "https://www.llmrumors.com/news/agentcore-harness-credential-boundary",
-    "tags": [
-      "AWS",
-      "AgentCore",
-      "安全",
-      "提示注入"
-    ],
-    "body": [
-      "Palo Alto Unit 42于2026年9月18日发布报告（10月1日在X上被研究人员重新传播），描述了对AWS Bedrock AgentCore的概念验证攻击：提示词注入可导致Shell读取运行时凭证并访问模拟下游服务。AWS在6月10日将报告标记为\"Informative（仅信息）\"而不修复，理由是微VM隔离已保护会话间安全。",
-      "LLM Rumors的10月5日分析指出，凭证保险库加密（vault encryption at rest）与\"会话内部哪些组件可以互相读取\"是两个独立的安全控制。AWS文档显示默认不加allowedTools参数时允许所有工具，直接命令API则有独立IAM权限——限制前者并不等于拒绝后者。",
-      "关键数字：AgentCore Identity服务负责下游认证，但SigV4调用者当前不继承per-user权限传播。Gateway的确定性策略评估可作为执行点，但Gateway策略不等于Shell执行的全局控制。BF16权重约156GB，推荐配置为4张H100 SXM5 GPU。",
-      "学习者提示：企业采购Agent类平台时，不能只看\"微VM隔离\"和\"凭证加密\"这两个功能标签，必须搞清楚（1）会话内各组件之间的信任边界（2）工具权限与下游身份授权是分开的两件事（3）每次新增集成都要重新验证权限契约，而不是依赖初始配置。"
-    ],
-    "highlights": [
-      "Unit 62实测：提示注入可使Shell读取AgentCore运行时凭证；AWS定性为已知架构特性不修",
-      "会话隔离（microVM）与内部组件隔离属不同安全边界，前者保会话间，后者保会话内",
-      "推荐审查清单：allowedTools白名单、IAM直接命令权限、SigV4身份传播、Gateway策略覆盖范围"
-    ]
-  },
-  {
-    "id": "2026-10-06-grok-47-medium-effort-25-percent-cheaper",
-    "date": "2026-10-06",
-    "category": "技术突破",
-    "title": "Grok 4.7实测：medium努力档比high每任务便宜25%，但xAI API与Cursor计费阈值不同",
-    "summary": "Grok Build员工10月2日发帖披露CursorBench数据：medium努力档41.6%得分/$3.49 per task vs high 43.9%/$4.69，价差25.6%。LLM Rumors同时发现xAI直API在200k tokens触发长上下文计费，而Cursor在256k以上才触发——两者属不同计费合同。",
-    "source": "LLM Rumors / xAI",
-    "url": "https://www.llmrumors.com/news/grok-47-task-cost-context-routing",
-    "tags": [
-      "Grok",
-      "xAI",
-      "API定价",
-      "成本优化"
-    ],
-    "body": [
-      "Grok 4.7于9月21日发布。10月2日Grok Build员工@aksheyd在X发布CursorBench实测：medium effort设置下41.6%得分、$3.49/task；high effort下43.9%、$4.69/task，价差按该员工数据计算约25.6%。xAI的reasoning reference显示支持low/medium/high/xhigh四档，默认high，reasoning无法关闭。",
-      "关键计费发现：xAI直API在输入达到200k tokens时触发长上下文计费（$4 input/$1 cached/$12 output每百万tokens），而Cursor自己的文档将长上下文计费边界设在256k输入以上，最大窗口500k。这意味着在200k-256k之间，xAI直API收长上下文费，而Cursor用同一模型收普通费率——同一个模型名，两套不同计费合同。",
-      "Astra Ultrafast作为对比：OpenAI宣称在Codex中比Astra Standard快8倍（指token生成速度，非任务完成速度），API端$60/$300 per million（短上下文），Pro $500订阅含用量或按6x计费，WebSockets可减少连接开销。Batch API在Grok 4.7上标注为不支持。",
-      "学习者提示：选购AI模型时，\"模型名\"不足以做成本决策。必须为每个接入路由（直API/Cursor/Bedrock/GitHub Copilot）分别建立计费计算器，记录：努力档位选择、实际输入长度（含缓存重复计算）、长上下文触发阈值、推理token计费方式。同一任务在两个不同路由上可能产生截然不同的账单。"
-    ],
-    "highlights": [
-      "Grok 4.7 medium vs high：员工实测价差25.6%，但2.3个百分点的得分差距对高风险任务可能不值得",
-      "xAI直API在200k触发长上下文计费，Cursor在256k以上；两套路由不可混用计费假设",
-      "Grok 4.7 reasoning无法关闭，默认high；Astra Ultrafast 8x提速指token生成而非任务完成"
-    ]
-  },
-  {
-    "id": "2026-10-06-aleph-alpha-kolibri-open-weights-deployment",
-    "date": "2026-10-06",
-    "category": "产品发布",
-    "title": "Aleph Alpha发布Kolibri 1：781亿参数开源权重，推荐4×H100部署",
-    "summary": "Aleph Alpha于10月3日发布Kolibri 1，总参数781亿、激活参数34.6亿，FP8权重约78GB，Apache 2.0许可开源。模型卡推荐最大上下文262k（尽管验证上限1M），推荐配置4×H100 SXM5 GPU，但总参数不等于推理内存占用。",
-    "source": "LLM Rumors / Aleph Alpha",
-    "url": "https://www.llmrumors.com/news/kolibri-1-open-weights-memory-context",
-    "tags": [
-      "Aleph Alpha",
-      "开源模型",
-      "MoE",
-      "德语AI"
-    ],
-    "body": [
-      "Kolibri 1于10月3日通过Aleph Alpha官方X账号发布，technical report披露：总参数781亿（78,103,074,560），激活参数34.6亿（3,457,573,120），FP8权重约78GB。架构为40个滑动窗口注意力块+10个全注意力块的组合，目标是在总参数容量与KV缓存内存之间做取舍。",
-      "上下文长度关键数据：模型卡推荐上限262,144 tokens，但验证上限1,048,576 tokens——4倍差距。LLM Rumors建议将推荐值作为初始试点边界，将上限扩大至需要具体业务理由（如\"哪类必要证据在26万token内无法检索或摘要\"）。BF16权重约156GB，推荐4×H100 SXM5 GPU，vLLM插件要求vLLM 0.29（不支持0.30）、torch≥2.9.0、transformers≥5.5.3。",
-      "稀疏计算不等于小内存模型：总参数规模78GB不意味着可以装进小内存机器——FP8权重78GB需全加载，KV缓存和激活值另计。Apache 2.0许可允许商业使用，但模型权重可用不等于部署合规；欧盟数据监管场景下，运营方对模型输入输出承担最终合规责任。",
-      "学习者提示：开源权重≠零成本运营。采购Kolibri前需要分别列出（1）模型存储空间（2）工作内存（3）并发会话上限（4）输出延迟要求。主动参数数量不能替代以上四项分别测试。vLLM插件版本和容器digest应纳入部署记录的版本控制，防止依赖升级悄悄改变推理行为。"
-    ],
-    "highlights": [
-      "Kolibri 1总参数781亿/激活34.6亿，Apache 2.0许可；推荐4×H100 SXM5，FP8权重78GB、BF16权重156GB",
-      "推荐上下文262k vs 验证上限1M（4倍差距）；扩大上限需有具体业务理由，而非因为\"能\"",
-      "开源权重≠零成本：稀疏激活不等于小内存占用，需单独测试并发、会话数、延迟四项指标"
     ]
   }
 ]
