@@ -1,5 +1,262 @@
 [
   {
+    "id": "2026-12-08-nvidia-neurips-open-models-sigma-cascade",
+    "date": "2026-12-08",
+    "category": "技术突破",
+    "title": "英伟达 NeurIPS 首发 Nemotron-Labs-Sigma 智能体模型",
+    "summary": "英伟达在 NeurIPS 首发 Nemotron-Labs-Sigma 文本生成新方法，开放推理模型 Nemotron-Cascade 获最佳论文奖，模型与数据已在 Hugging Face 开源。",
+    "source": "NVIDIA Blog",
+    "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+    "tags": [
+      "英伟达",
+      "开源模型",
+      "智能体",
+      "NeurIPS"
+    ],
+    "body": [
+      "英伟达在正在悉尼举行的 NeurIPS 2026 上集中发布开放模型与研究工具。首次现场演示的 Nemotron-Labs-Sigma 探索了新的文本生成路径，目标是给智能体推理提速；开源推理模型家族 Nemotron-Cascade 则拿到了 NeurIPS 最佳论文奖。",
+      "配套的 NeMo User Sim 工作坊提供新的智能体测试方法。英伟达研究者还把 STRATA 开放模型带到大气的模拟中，用更高的能效做气候研究，并针对物理 AI 领域真实训练数据短缺的问题发布了工具与数据集。",
+      "Nemotron-Cascade 的 140 亿参数版本在编程基准上超过其教师模型 DeepSeek-R1-0528，模型与数据同步在 Hugging Face 开源。NeurIPS 大会持续到 12 月 12 日，卫星会场设在亚特兰大和巴黎。",
+      "对学习者的提示：这类开放权重模型可以直接拉下来跑评测，先用其编程基准结果验证本地推理栈的性能上限，再决定是否在业务里替换现有模型；配套的 User Sim 也是低成本复现智能体测试的现成工具。"
+    ],
+    "highlights": [
+      "Nemotron-Labs-Sigma 首次现场演示，主打智能体生成速度",
+      "Nemotron-Cascade 获 NeurIPS 最佳论文，权重与数据在 Hugging Face 开源",
+      "STRATA 开放模型用于大气模拟，强调能效提升"
+    ]
+  },
+  {
+    "id": "2026-12-08-nvidia-microsoft-openai-agent-data-alliance",
+    "date": "2026-12-08",
+    "category": "行业动态",
+    "title": "英伟达、微软、OpenAI 结盟推动智能体数据互通",
+    "summary": "英伟达与微软、OpenAI 组成新联盟，推动不同 AI 智能体之间交换数据，以便更容易部署和管理跨平台的智能体。",
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
+    "tags": [
+      "智能体",
+      "英伟达",
+      "微软",
+      "OpenAI"
+    ],
+    "body": [
+      "英伟达、微软和 OpenAI 组成了新的行业联盟，目标之一是让不同厂商的 AI 智能体之间能够交换数据，从而降低部署与管理难度。",
+      "这类互操作问题在过去半年反复出现：企业把工作流拆到多个智能体上，但各家协议的上下文传递、权限边界和状态同步方式都不一样，跨平台迁移成本高。联盟把「数据怎么在智能体之间流动」提到了协议层的层面。",
+      "值得注意的是三家公司的角色分工：英伟达提供算力与底层平台，微软掌握企业软件入口，OpenAI 则拥有最大的消费级智能体流量。三者此前更多是竞合关系，此次同时出现在同一框架内，说明企业侧对智能体互操作的需求已经压过了部分商业分歧。",
+      "对开发者的现实意义是短期内不会立刻有一套通用标准，但可以先在自家多智能体架构里把上下文协议、鉴权和日志标准化，减少以后切换供应商时的改造成本。"
+    ],
+    "highlights": [
+      "三方联盟目标为跨厂商智能体数据互通",
+      "英伟达算力、微软企业软件、OpenAI 流量三方合流",
+      "企业侧多智能体互操作成本成为核心诉求"
+    ]
+  },
+  {
+    "id": "2026-12-08-deepmind-formal-papers-28000-lean4",
+    "date": "2026-12-08",
+    "category": "研究前沿",
+    "title": "谷歌 DeepMind 开源近 2.8 万篇论文的 Lean 4 形式化代码",
+    "summary": "DeepMind 在 GitHub 上传 42 个仓库，收录横跨 2004 至 2026 年近 28000 篇数学与计算机科学论文的 Lean 4 形式化代码，规模约为 OpenAI 十月成果的 40 倍。",
+    "source": "AITNT",
+    "url": "https://www.aitntnews.com/newDetail.html?newId=31970",
+    "tags": [
+      "DeepMind",
+      "形式化验证",
+      "Lean4",
+      "数学"
+    ],
+    "body": [
+      "谷歌 DeepMind 在 GitHub 上传了整整 42 个仓库，组成名为 Formal Papers 的项目，时间标签从 pre-1500 排到 2026，收录近 28000 篇数学与计算机科学论文的 Lean 4 形式化代码，每篇论文的定义、引理、定理都被 AI 逐条翻译成 Lean 交给计算机验证。",
+      "项目由核心库 PaperLib 和 42 个按年代分组的子仓库组成，构建在社区维护的 Mathlib 之上并整合 TauCeti、cslib 等开源库，总计超过 85000 个 Lean 文件。编译时不使用 sorry 占位符，意味着每一步推导都经过 Lean 内核的机器检查。当某个定理无法通过验证时，AI 会构造具体反例证明原表述有问题，再给出修正版本。",
+      "时间分布高度偏向近年：超过 90% 的形式化工作覆盖 2021 年之后的论文，仅 2026 年一个仓库就收录近 5500 篇，最早可追溯到 2004 年。作为对比，OpenAI 十月发布的数学成果包含 722 篇论文，其中不到一半附带 Lean 代码，一次性量级接近前者的 40 倍。",
+      "值得关注的是形式化过程本身产生的副产品：在 2023 年仓库的 4127 篇论文中，超过 3800 篇带有 Formalization Notes，AI 会标出人类作者省略的隐含假设等「可修复的数学差异」。对学习者来说，这是目前最大的公开 Lean 语料库，可以直接用来做数学推理模型的训练与评测。"
+    ],
+    "highlights": [
+      "42 个仓库、85000+ 个 Lean 文件，近 28000 篇论文形式化",
+      "不使用 sorry 占位符，每步推导经 Lean 内核机器检查",
+      "AI 会构造反例并标出论文中「可修复的数学差异」"
+    ]
+  },
+  {
+    "id": "2026-12-08-iflytek-medical-xone-chest-xray-benchmark",
+    "date": "2026-12-08",
+    "category": "技术突破",
+    "title": "讯飞医疗 XONE 拿下胸片报告生成四项评测第一",
+    "summary": "讯飞医疗医学影像大模型 XONE 在哈佛 ReXrank 胸部 X 光「影像所见」任务四个评测集全部第一，私有盲测集 CRIMSON 得分 0.485，安徽临床报告采纳率超 75%。",
+    "source": "AITNT",
+    "url": "https://www.aitntnews.com/newDetail.html?newId=31993",
+    "tags": [
+      "讯飞医疗",
+      "医疗AI",
+      "评测榜单"
+    ],
+    "body": [
+      "在哈佛医学院 Rajpurkar Lab 主导的胸片公开评测榜 ReXrank 上，讯飞医疗研发的医学影像大模型 XONE 拿下「胸部 X 光影像所见生成（Findings）」任务四个评测集的第一。同场竞技中谷歌 MedGemma 大幅落后，通用大模型 GPT-4V 在多个测试集上甚至出现负分。",
+      "ReXrank 是胸片 AI 领域首个标准化公开排行榜，下设报告生成（RRG）与视觉问答（VQA）两条赛道，RRG 又细分 Findings 与 Findings+Impression 两类任务。所有参评模型使用同一套测试集和打分规则，避免「自选考题刷高分」。此前 CheXNet、CheXpert 等奠基性胸片模型同样出自该团队。",
+      "落地数据同样关键：XONE 在私有盲测集 CRIMSON 上得分 0.485，安徽地区的临床报告采纳率超过 75%，报告耗时缩短 20% 至 30%。背景是阅片压力的现实增长——《Academic Radiology》2015 年统计显示超 150 万次 CT 与 MRI 检查、5.39 亿张影像，11 年间医生人均阅片量增至 5.55 倍。",
+      "对做医疗 AI 的团队有参考价值：这类榜单的价值在于任务难度贴近真实临床——读全片并写出规范的放射科报告，而不是只找肺结节或骨折，选型时应同时看私有盲测集得分和一线医生采纳率。"
+    ],
+    "highlights": [
+      "ReXrank「影像所见」四个评测集全部第一，GPT-4V 多集负分",
+      "私有盲测集 CRIMSON 得分 0.485",
+      "安徽临床报告采纳率超 75%，报告耗时缩短 20%-30%"
+    ]
+  },
+  {
+    "id": "2026-12-08-deepseek-kv-cache-pool-110000tb",
+    "date": "2026-12-08",
+    "category": "技术突破",
+    "title": "DeepSeek 披露 11 万 TB 级 KV 缓存池，低价背后是存储堆量",
+    "summary": "DeepInfer 部署细节显示其 KV 缓存池约 100 PiB（超 11 万 TB），命中缓存的输入 Token 单价仅为未命中的 1/50，Agent 缓存保留 3 天、聊天 7 天。",
+    "source": "AITNT",
+    "url": "https://www.aitntnews.com/newDetail.html?newId=31996",
+    "tags": [
+      "DeepSeek",
+      "推理成本",
+      "KV缓存",
+      "DeepInfer"
+    ],
+    "body": [
+      "DeepSeek 官方披露的部署细节显示，其 DeepInfer 推理系统用约 100 PiB 的 SSD 构建 KV 缓存池，折合超过 11 万 TB，相当于一万多块 1TB 固态硬盘专门用于保存 KV 缓存。官方建议每台缓存存储服务器配 20 块 30.73TB SSD，单机容量超 600TB。",
+      "这笔投入直接反映在价格上：目前 DeepSeek V4.1 Flash 命中缓存的输入 Token 单价只有未命中的 1/50。为让隔一段时间的请求也能复用缓存，DeepSeek 给 Agent 缓存保留 3 天、聊天缓存保留 7 天，官方解释 Agent 的 72 小时窗口考虑到了跨周末复用，方便工作日继续使用。",
+      "缓存为什么值钱在智能体场景里特别明显：让 AI 改代码、改完测试、报错再改，前面的代码和对话记录会被反复送进模型，有缓存就能省下重复计算。DeepInfer 近期接连公开了华为昇腾 950DT 与英伟达 SM100 的芯片适配与性能优化进展。",
+      "对自建推理的团队可参考的成本账：KV Cache 是不是能被持久化复用，直接决定了长会话和循环式 Agent 任务的总成本。把缓存层独立成可跨实例共享的存储层，往往比单纯堆 GPU 更能压下单位 token 成本。"
+    ],
+    "highlights": [
+      "约 100 PiB、超 11 万 TB 的 SSD KV 缓存池，单机 20 块 30.73TB SSD",
+      "命中缓存输入 Token 单价为未命中的 1/50",
+      "Agent 缓存保留 3 天、聊天 7 天，适配跨周末复用"
+    ]
+  },
+  {
+    "id": "2026-12-08-openai-dismiss-school-shooting-lawsuits",
+    "date": "2026-12-08",
+    "category": "政策法规",
+    "title": "OpenAI 请求驳回校园枪击案诉讼并封存聊天记录",
+    "summary": "OpenAI 请求联邦法院驳回与 Tumbler Ridge 校园枪击案相关的诉讼，主张对用户行为不承担法律责任，此前封存 ChatGPT 对话记录的申请被法官驳回。",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+    "tags": [
+      "OpenAI",
+      "法律责任",
+      "诉讼",
+      "AI安全"
+    ],
+    "body": [
+      "OpenAI 正式请求联邦法院驳回与 Tumbler Ridge 校园枪击案相关的诉讼，核心主张是平台对用户行为不承担法律责任。此前法官驳回了 OpenAI 试图封存相关 ChatGPT 对话记录的请求，案件因此进入实体抗辩阶段。",
+      "这场诉讼把生成式 AI 的责任边界摆上了台面：平台究竟要对哪些用户生成的内容负责，以及在有现实伤害迹象出现时，平台是否有义务主动干预。这两个问题此前在立法层面一直没有明确答案。",
+      "拒绝封存聊天记录也意味着证据会进入公开程序。对模型服务方而言，用户对话记录的留存期限、可披露范围和危机场景下的升级流程，正在从工程细节变成必须前置设计的合规项。",
+      "做 AI 产品的团队可以借这件事复盘自己的内容安全流程：哪些高危对话模式会被主动标记、谁来复核、多久升级到人工处理、以及危机场景下日志的留存与调取规则是否写得清楚。"
+    ],
+    "highlights": [
+      "OpenAI 请求驳回诉讼，主张不对用户行为负责",
+      "法官此前驳回封存 ChatGPT 对话记录的申请",
+      "对话记录留存与危机升级流程成为合规必修项"
+    ]
+  },
+  {
+    "id": "2026-12-08-anthropic-bloomsbury-7-2m-payout",
+    "date": "2026-12-08",
+    "category": "政策法规",
+    "title": "Anthropic 向布鲁姆斯伯里支付 720 万英镑版权赔偿",
+    "summary": "Anthropic 因未经授权下载布鲁姆斯伯里图书用于训练 Claude，向该出版社支付 720 万英镑，后续赔偿方案仍在商谈。",
+    "source": "The Times",
+    "url": "https://www.thetimes.com/business/companies-markets/article/harry-potter-publisher-bloomsbury-first-payout-anthropic-claude-7n8rcz73d",
+    "tags": [
+      "Anthropic",
+      "版权",
+      "训练数据",
+      "合规"
+    ],
+    "body": [
+      "据《泰晤士报》报道，Anthropic 已因未经授权下载布鲁姆斯伯里出版社的图书用于训练 Claude，向该出版社支付 720 万英镑，后续的赔偿方案仍在商谈。这是英国出版业在 AI 训练数据版权争议中拿到的首笔实质性赔付。",
+      "布鲁姆斯伯里是《哈利·波特》系列出版方，此次涉及的是被扫描进训练语料的图书。案件的关键争点一直在于：为研究目的处理受版权保护文本是否属于合理使用，以及模型训练完成后原书副本是否应被删除——后者正是 Anthropic 在诉讼中主张并一度胜诉的立场。",
+      "在英国司法推翻相关判例、案件重启后，赔偿金额的出现说明争议正从「能不能用」转向「用了怎么赔」。这会直接影响其他出版社与模型公司的谈判基线。",
+      "对做模型训练与微调的团队，这是提醒：训练语料的来源证明和授权状态需要像代码依赖一样管理并留痕，未来的争议多半会从「是否有授权」直接问到「为什么没有留存授权证据」。"
+    ],
+    "highlights": [
+      "首笔实质赔付 720 万英镑，后续赔偿仍在商谈",
+      "争议焦点从合理使用转向赔偿定价",
+      "训练语料授权留痕成为模型公司的合规重点"
+    ]
+  },
+  {
+    "id": "2026-12-08-higgsfield-15-billion-valuation-round",
+    "date": "2026-12-08",
+    "category": "行业动态",
+    "title": "AI 视频公司 Higgsfield 逼近 150 亿美元估值融资",
+    "summary": "Higgsfield 接近以约 150 亿美元估值完成新一轮融资，四个月内估值近乎翻三倍，延续其 4 亿美元 B 轮的扩张节奏。",
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation",
+    "tags": [
+      "融资",
+      "AI视频",
+      "Higgsfield"
+    ],
+    "body": [
+      "AI 视频生成初创公司 Higgsfield 正在接近完成新一轮融资，投后估值约 150 亿美元。相比四个月前，其估值近乎翻三倍，公司上一轮 4 亿美元 B 轮的扩张节奏还在延续。",
+      "生成式视频是这一轮一级市场里少数还能支撑百亿美元估值的赛道，驱动力来自广告素材批量生产、影视与短剧预演、以及社媒内容工业化。相比纯模型公司，视频应用的付费方更接近广告主和内容工作室这类预算明确的买家，因此商业化验证相对靠前。",
+      "四个月三倍的估值增速也说明定价对未来收入预期的权重极高，这类交易通常伴随大额独家采购或多轮产品承诺。风险同样明显：视频模型的推理成本仍然高企，一旦生成质量与价格被开源方案追平，溢价会被快速压缩。",
+      "从使用侧看，AI 视频工具的落地节奏值得单独跟踪——目前真正跑通的是电商与广告素材的模板化生产，而不是长片叙事，评估这类产品时看「单位素材成本 + 人工修改时长」比看 demo 更靠谱。"
+    ],
+    "highlights": [
+      "估值约 150 亿美元，四个月近乎翻三倍",
+      "上一轮 4 亿美元 B 轮后延续扩张",
+      "AI 视频是当前少数支撑百亿美元估值的赛道"
+    ]
+  },
+  {
+    "id": "2026-12-08-legora-880m-valuation-pershing-square",
+    "date": "2026-12-08",
+    "category": "行业动态",
+    "title": "法律 AI 公司 Legora 获 5.5 亿美元融资，估值 88 亿美元",
+    "summary": "Perplexity 的法律 AI 公司 Legora 在约 5.5 亿美元融资轮中获得 Pershing Square 的 2000 万美元投资，投后估值达 88 亿美元。",
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/ackman-s-hedge-fund-invested-in-legora-after-legal-team-s-switch",
+    "tags": [
+      "融资",
+      "法律AI",
+      "Legora"
+    ],
+    "body": [
+      "法律 AI 公司 Legora 在约 5.5 亿美元的融资轮中获得 Pershing Square 投入的 2000 万美元，投后估值达到 88 亿美元。这笔投资发生在其法律团队从 Perplexity 切换到 Legora 之后。",
+      "垂直领域 AI 的定价逻辑正在被验证：律所和企业法务的付费能力远高于普通消费者，容错率也更低（错误代价高、需要可追溯引用），因此单客价值与留存都优于通用助手。这一轮融资把 Legora 的估值推到了 88 亿美元，说明投资人对「法律 + AI」的组合给出的溢价正在快速抬升。",
+      "风险同样清晰：律所采购周期长、迁移成本高，一旦大型律所选定供应商就很难撬动，因此头部集中度会来得很快；此外大模型厂商自己也在向法律场景下沉。",
+      "给从业者的提示是：如果在做法务类 AI 产品，可追溯引用与版本留痕不是加分项而是准入门槛——这恰恰是垂直 Agent 相对通用大模型的差异化空间。"
+    ],
+    "highlights": [
+      "约 5.5 亿美元融资轮，Pershing Square 投入 2000 万美元",
+      "投后估值 88 亿美元，法律 AI 溢价抬升",
+      "律所采购周期长、迁移成本高，头部集中度将加快"
+    ]
+  },
+  {
+    "id": "2026-12-08-tesla-spacex-merger-talks-terminated",
+    "date": "2026-12-08",
+    "category": "行业动态",
+    "title": "特斯拉与 SpaceX 合并谈判终止，估值分歧成主因",
+    "summary": "特斯拉在监管文件中披露，与 SpaceX 的合并谈判因估值等条款分歧而终止，专门设立的特别委员会已解散。",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+    "tags": [
+      "特斯拉",
+      "SpaceX",
+      "并购",
+      "AI算力"
+    ],
+    "body": [
+      "特斯拉在提交给监管机构的文件中披露，与 SpaceX 的合并谈判已经终止，理由是双方在估值等核心条款上未能达成一致。为推进该交易设立的特别委员会也一并解散。",
+      "这轮谈判自 10 月以来被外界广泛解读为一次横跨电动车、航天与 AI 算力的超级整合尝试，此前市场讨论的合并规模一度达到 3.5 万亿美元量级。破裂点仍在估值——同一家公司的资产在马斯克系的资本市场上从来是分开定价的。",
+      "从行业角度看，AI 与算力资产的跨公司整合需求客观存在：SpaceX 掌握星链与部分轨道算力叙事，特斯拉则需要 AI 叙事支撑其估值。双方谈崩意味着这种整合更可能以算力采购合同、商业合作等松耦合方式落地，而不是股权层面的合并。",
+      "对关注算力供应链的读者，接下来更值得盯的是星链与地面算力之间的商业合同进展，而不是合并传闻本身。"
+    ],
+    "highlights": [
+      "合并谈判因估值等条款分歧终止",
+      "特别委员会解散，合并路径关闭",
+      "算力整合更可能转向松耦合商业合作"
+    ]
+  },
+  {
     "id": "2026-12-07-clay-math-riemann-proof-prize-not-yet",
     "date": "2026-12-07",
     "category": "研究前沿",
