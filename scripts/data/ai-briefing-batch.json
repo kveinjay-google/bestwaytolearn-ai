@@ -1,5 +1,265 @@
 [
   {
+    "id": "2026-12-10-google-gemini-agent-global-minis",
+    "date": "2026-12-10",
+    "category": "产品发布",
+    "title": "谷歌 Gemini 智能体全球上线，接入三大模型",
+    "summary": "谷歌将 Gemini 智能体全球开放给企业，推出可用自然语言定义的「minis」智能体，同一平台内可接入 Claude 与下周的 OpenAI 模型。",
+    "source": "Google Blog",
+    "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+    "tags": [
+      "谷歌",
+      "智能体",
+      "企业 AI",
+      "多模型"
+    ],
+    "body": [
+      "谷歌 CEO 皮查伊 12 月 9 日宣布 Gemini 智能体（Gemini agent for business）在网页端和移动端全球开放。核心玩法是「minis」——用自然语言定义的专业「同事」智能体，覆盖入职培训、周度管道报告、上线准备等重复性工作，无需写代码；个人 minis 是用户工作流的私人延伸，团队 minis 则拥有独立的 Workspace 账号，可在团队之间协作并共享文档。",
+      "最值得注意的是模型策略转向：管理员今天就能把 Anthropic 的 Claude Opus 5.5 和 Sonnet 5.5 装进 Gemini 智能体，OpenAI 模型下周以预览形式接入。谷歌称 Google Cloud 将成为唯一在单一企业平台内同时提供三大闭源前沿模型的超大规模云厂商，并同步推出 20 多个开放标准合作伙伴集成，把 Salesforce Data 360、Slack、Tableau 接入 Gemini for business。",
+      "数据侧，谷歌称 Gemini 4 Neon 的 token 处理量突破 100 万亿、比上一代快 50%，Antigravity 日活涨超 60%，搜索 AI Mode 也已切到 Neon；工程团队用 Gemini 4 在 Antigravity 里跑了四周，代码提交量涨超 35%，回滚率下降 30%。近 90% 的财富 100 强企业已在用 Gemini，所有 AI 服务累计售出超 1 亿个知识工作席位。",
+      "落地建议：想做多模型统一编排的企业，现在可以在同一后台里同时挂 Gemini、Claude 和即将到来的 OpenAI 模型，不再需要为每个模型维护一套权限体系。早期案例里，德勤咨询把跨 Outlook、HubSpot、Drive 的多日售前流程压缩到几分钟甚至隔夜完成，AirAsia Next 则在几天内把 Gemini 接进 BigQuery、代码仓库和 Workspace。"
+    ],
+    "highlights": [
+      "「minis」智能体可拥有独立邮箱与 Workspace 账号",
+      "同一平台内接入 Claude Opus 5.5、Sonnet 5.5 与 OpenAI 模型",
+      "Google Cloud 成为唯一同时提供三大闭源前沿模型的超大规模云厂商"
+    ]
+  },
+  {
+    "id": "2026-12-10-google-ai-ultra-coding-agent-pilot",
+    "date": "2026-12-10",
+    "category": "产品发布",
+    "title": "Ultra 额度打通 OpenClaw 等 7 款编码工具",
+    "summary": "谷歌启动 AI Ultra 试点，订阅者可在 Amp、fx、Hermes Agent、omp、OpenClaw、OpenCode、Pi 中直接用 Gemini 4，至 2027 年 1 月 9 日。",
+    "source": "Google Blog",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "tags": [
+      "谷歌",
+      "编程智能体",
+      "Gemini 4",
+      "开发者工具"
+    ],
+    "body": [
+      "谷歌 12 月 9 日启动一项新试点：Google AI Ultra 订阅者可以在七款第三方编码工具与智能体内部直接使用 Gemini 4 模型，包括 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi。这是一份独立的月度额度，不占用 Antigravity、Gemini 应用或 Google AI Studio 里的既有配额。",
+      "可选模型覆盖四种定位：Neon 面向深度推理与端到端快速完成，Carbon 是面向超长周期项目、深度调试和复杂研究的最强推理模型，Hydrogen 主打日常交互式编码与智能体工作流的速度效率，另有 Gemini 3.5 Flash-Lite 负责低延迟高吞吐的搜索和轻量后台任务。",
+      "这是一段 30 天试点，将持续到 2027 年 1 月 9 日，范围覆盖所有同时支持 AI Ultra 和 Gemini API 的地区，且目前仅面向个人 Gmail 的 Ultra 订阅者。谷歌表示会依据试点反馈继续扩展接入的工具列表。",
+      "落地建议：如果你的主力编码环境是 OpenClaw、OpenCode 这类第三方工具，现在可以用一份 Ultra 订阅同时覆盖日常编码和前沿推理任务，不必再单独为 Gemini 4 采购 API 额度。试点期只有 30 天，值得先挑一个真实项目跑通，再决定是否长期订阅。"
+    ],
+    "highlights": [
+      "七款第三方编码工具接入，含 OpenClaw 与 OpenCode",
+      "独立月度额度，不影响既有使用限制",
+      "试点至 2027 年 1 月 9 日，覆盖全球可用地区"
+    ]
+  },
+  {
+    "id": "2026-12-10-openai-chatgpt-query-energy-water-report",
+    "date": "2026-12-10",
+    "category": "研究前沿",
+    "title": "OpenAI 首次公布 ChatGPT 单次查询耗电耗水数据",
+    "summary": "OpenAI 发布首个同时统计数据中心现场耗水与发电间接耗水的研究：单次查询耗电中位数 0.33 瓦时，现场耗水中位数 0.002 毫升。",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+    "tags": [
+      "OpenAI",
+      "能耗",
+      "数据中心",
+      "环保"
+    ],
+    "body": [
+      "OpenAI 12 月 9 日发布《ChatGPT 与 Codex 推理能耗用水》报告，基于 2026 年 7 月真实请求记录与承载这些请求的数据中心台账，估算回答一次 ChatGPT 或 Codex 查询实际消耗的水和电。数据覆盖 OpenAI 约 25% 的推理产能，OpenAI 称这是行业里首个同时报告数据中心现场耗水与发电环节间接耗水的研究。",
+      "耗电方面，中位数为 0.33 瓦时，约等于电视开机 15 秒的耗电量；平均值为 2.9 瓦时；90 分位为 2.7 瓦时。耗水方面，数据中心现场消耗中位数为 0.002 毫升，约等于一粒芝麻的体积，平均值为 0.97 毫升。若只统计美国境内的发电侧，每查询还要额外加上中位数 0.91 毫升水与 0.15 克二氧化碳当量——后者约等于燃油车行驶两英尺的排放。",
+      "报告特意澄清了口径：以上数字只覆盖推理环节，不含训练、数据中心建设、芯片制造和 API 流量。OpenAI 同时估算，近期某个旗舰模型的预训练成本摊到每次查询约 2.43 瓦时，并会随着模型服务量增加而下降。",
+      "学习者提示：这类数字过去分歧极大，根源是各家统计口径不同——有的只算数据中心直接取用的水和电，有的还包含电厂发电耗水，且假设的地点和能源结构都不一样。做 AI 成本或可持续性分析时，先对齐口径再比数字；同时要注意平均值被复杂任务拉高约 9 倍，评估具体工作负载时用中位数和 90 分位更有参考意义。"
+    ],
+    "highlights": [
+      "耗电中位数 0.33 瓦时，平均值高达 2.9 瓦时",
+      "现场耗水中位数 0.002 毫升，美国发电侧再加 0.91 毫升",
+      "数据取自 2026 年 7 月真实请求，覆盖约 25% 推理产能"
+    ]
+  },
+  {
+    "id": "2026-12-10-openai-mazda-astra-drag-simulation",
+    "date": "2026-12-10",
+    "category": "技术突破",
+    "title": "OpenAI 与马自达用 Astra 仿真降风阻 9.3%",
+    "summary": "OpenAI 的 Astra 智能体团队在计算机仿真中重塑 2017 款马自达 CX-5，预估风阻降低 9.3%，同时暴露了「只改单个部件」反而让整车风阻上升的局部优化陷阱。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/039/603.htm",
+    "tags": [
+      "OpenAI",
+      "具身智能",
+      "Astra",
+      "仿真优化"
+    ],
+    "body": [
+      "OpenAI 12 月 10 日公布与马自达研究合作的首批成果：其 AI 智能体团队在计算机仿真中重塑了一辆 2017 款马自达 CX-5，预估风阻可降低 9.3%。这批智能体由一个尚未发布的内部模型驱动，团队之间通过共享留言板交流进展——其中一个团队采纳了另一个团队对后扰流板的修改，再叠加自己对车头和车轮的调整，最终得出 9.3% 的降幅预估。",
+      "细节比结果更有价值：Astra 重塑了进气格栅与引擎盖之间的面板，大约 24 小时内找到一种设计，让气流经过车头时的能量损失减少 12.8%。但当马自达做更精细的整车仿真时，总风阻反而上升了——OpenAI 承认这暴露了「每次只改进一个部件」方法的固有局限。",
+      "在碰撞安全方面，Astra 还设计了位于保险杠后方、碰撞时发生褶皱变形的碰撞盒（crash can）。仿真显示，这个部件吸收的能量接近初始简单矩形块的两倍，而且重量更轻。",
+      "落地建议：这是「智能体 + 工程仿真」的一个可复用范式——让多个智能体并行探索不同子方案，再通过共享空间汇总，而不是指望单个智能体一次改到位。对做生成式设计、参数优化或结构工程的团队，值得关注的不是 9.3% 这个数字本身，而是它同时给出了局部最优反而拖累全局的反例。"
+    ],
+    "highlights": [
+      "CX-5 预估风阻降低 9.3%",
+      "局部优化使车头能量损失减少 12.8%，却让整车风阻上升",
+      "碰撞盒吸能接近原方案两倍且更轻"
+    ]
+  },
+  {
+    "id": "2026-12-10-horizon-hwm-0-embodied-world-model",
+    "date": "2026-12-10",
+    "category": "技术突破",
+    "title": "地平线发布 HWM-0 具身基座世界模型",
+    "summary": "地平线机器人实验室发布首代具身基座世界模型 HWM-0，用统一世界建模整合理解、预测与动作，在 DROID 八项真机任务平均进展分达 75.75% 居首。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/039/545.htm",
+    "tags": [
+      "具身智能",
+      "世界模型",
+      "地平线",
+      "机器人"
+    ],
+    "body": [
+      "地平线机器人实验室 12 月 9 日发布第一代具身基座世界模型 HWM-0（Horizon World Model）。官方介绍称，HWM-0 基于统一世界建模（Unified World Modeling），把具身理解、世界预测与动作预测整合进同一个模型，从超过 10 万小时的人类、机器人与仿真交互经验中学习，探索面向通用物理智能的规模化学习路径。",
+      "评测结果上，HWM-0 在八项仿真基准上的任务成功率均高于所列对比模型，覆盖复杂任务、场景泛化、跨任务操作与灵巧操作等能力维度。在真机侧，DROID 的八项标准真机任务中，它的平均任务进展分达到 75.75%，在参与对比的模型中位列第一。官方展示的案例中，机器人可以拿着衣架自主完成挂衣服这类柔性操作任务。",
+      "这条路线值得关注的地方在于「基座」二字——与只针对单一任务微调的世界模型不同，统一世界建模试图让一个模型同时承担感知、预测和动作生成，从而具备跨任务的迁移能力，这也是当前具身智能从演示走向量产的关键瓶颈之一。",
+      "落地建议：具身智能的学习者可以关注两个指标——仿真基准的任务成功率反映泛化上限，真机上的任务进展分（task progress）反映落地可用性，两者差距越小越好。HWM-0 把真机进展分做到 75.75% 且领先同场对比模型，说明国产团队在具身基座模型这一层已经进入和海外前沿团队同台竞技的区间。"
+    ],
+    "highlights": [
+      "统一世界建模整合理解、预测与动作",
+      "训练数据超 10 万小时人类/机器人/仿真交互经验",
+      "DROID 八项真机任务平均进展分 75.75%，对比模型中第一"
+    ]
+  },
+  {
+    "id": "2026-12-10-nvidia-10q-sec-doj-export-probes",
+    "date": "2026-12-10",
+    "category": "政策法规",
+    "title": "英伟达 10-Q 披露 SEC、司法部与商务部多路调查",
+    "summary": "英伟达提交延期已久的 10-Q，披露 SEC、司法部、商务部及多个州针对 Megaspeed 等事项的在办调查，并承认高层「未能树立恰当的基调」。",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+    "tags": [
+      "英伟达",
+      "监管调查",
+      "出口管制",
+      "公司治理"
+    ],
+    "body": [
+      "英伟达 12 月 9 日（周三）提交了延期已久的 10-Q 季报文件，首次在正式监管文件里披露多路并行调查：证券交易委员会（SEC）、司法部、商务部以及多个州级机构，分别就 Megaspeed 相关事项、客户关系、出口合规以及黄仁勋本人行为展开在办调查。",
+      "文件中的措辞相当直接：公司承认高层「未能树立恰当的基调」，并明确表示审计师此前的签批结论不应被依赖；同时警告潜在出口管制罚单「可能是重大的」。文件还披露了对前执行副总裁 Ajay Puri 与一家超微电脑销售高管之间关系的调查。",
+      "这份 10-Q 是此前一系列事件的总账：董事会 11 月 8 日启动的独立调查、SEC 对信息披露的民事问询、商务部自 2024 年底对 Megaspeed 的调查，以及黄仁勋上月辞任又于 11 天后被董事会恢复职务——如今全部以正式文件的形式落到纸面，且明确指向出口管制合规这一条主线。",
+      "对学习者的提示：算力供应方的风险清单里，治理与合规是和产能、价格同等重要的变量。做基础设施选型时，除了看卡时单价和交付周期，还应关注厂商的出口管制合规体系与第三方转售尽调能力——尤其在跨境部署、云转售和最终用户不透明的场景下，保留逐级授权凭证与出货审计记录既是合规要求，也是事后唯一的免责证据。"
+    ],
+    "highlights": [
+      "SEC、司法部、商务部和多州机构调查同时披露",
+      "承认高层「未能树立恰当的基调」，审计师签批不应被依赖",
+      "潜在出口管制罚单「可能是重大的」"
+    ]
+  },
+  {
+    "id": "2026-12-10-uk-cma-probes-meta-whatsapp-agents",
+    "date": "2026-12-10",
+    "category": "政策法规",
+    "title": "英国 CMA 启动调查 Meta 封锁竞品智能体",
+    "summary": "英国竞争与市场管理局 12 月 9 日对 Meta 启动正式 Chapter II 调查，并表示有意采取临时措施，防止其在调查期间限制其他 AI 智能体接入 WhatsApp。",
+    "source": "Yahoo News UK",
+    "url": "https://uk.news.yahoo.com/competition-watchdog-investigates-meta-over-161324466.html",
+    "tags": [
+      "反垄断",
+      "Meta",
+      "WhatsApp",
+      "AI 智能体"
+    ],
+    "body": [
+      "英国竞争与市场管理局（CMA）12 月 9 日宣布，就 Meta 是否滥用其市场支配地位、禁止第三方 AI 助手和智能体通过 WhatsApp 使用，展开正式的 Chapter II 调查。CMA 称已看到 Meta 采取措施，撤销或禁止若干竞争性智能体访问 WhatsApp 的权限。",
+      "更值得注意的是监管态度：CMA 已明确告知 Meta，它「有意」在调查期间执行临时措施（interim measures），阻止 Meta 限制其他 AI 智能体接入 WhatsApp。CMA 首席执行官 Sarah Cardell 表示，AI 智能体正在快速演进，英国市面上已有包括 Meta 自家 Muse 在内的多种产品，「监管不能落后于技术」。",
+      "时间线很紧凑：Meta 在 11 月 23 日才在英国上线自家 AI 智能体 Muse 并向数百万 WhatsApp 用户开放，两周后调查即启动。欧盟委员会此前已在推进平行的 WhatsApp AI 智能体案，两个司法辖区的监管正在同步收紧。",
+      "落地建议：如果你的产品依赖在 WhatsApp 或其他超级 App 内运行，第三方的接入权限正在变成政策变量而非纯技术问题。做渠道规划时应准备多触点架构（独立 App、网页、API），避免把单一大平台当作唯一入口——这次 CMA 提的临时措施一旦落地，渠道方的规则变化速度可能比以往任何时候都快。"
+    ],
+    "highlights": [
+      "CMA 启动正式 Chapter II 调查",
+      "有意采取临时措施，禁止 Meta 在调查期间限制竞品接入",
+      "Meta 本月 23 日才在英国上线自家 Muse 智能体"
+    ]
+  },
+  {
+    "id": "2026-12-10-broadcom-ai-chip-22b-fy27-125b",
+    "date": "2026-12-10",
+    "category": "行业动态",
+    "title": "博通 AI 芯片单季销 223 亿美元，年度指引上调",
+    "summary": "博通第四财季营收 354.4 亿美元同比增 97%，AI 芯片销售同比增 245% 至 223 亿美元，并把 2027 财年 AI 营收指引从 1150 亿上调至 1250 亿美元。",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+    "tags": [
+      "博通",
+      "AI 芯片",
+      "财报",
+      "算力"
+    ],
+    "body": [
+      "博通 12 月 9 日公布第四财季业绩：营收 354.4 亿美元，高于市场预期的 348.8 亿美元，同比增幅达到 97%。核心亮点是 AI 芯片销售同比激增 245% 至 223 亿美元，超出 StreetAccount 统计的 213 亿美元平均预期。",
+      "指引同样激进：公司给出 2027 财年第一季度营收 387 亿美元（市场共识 372 亿），其中 AI 营收 260 亿美元；更关键的是把 2027 财年全年 AI 营收指引从 1150 亿美元上调至 1250 亿美元。此外董事会授权 200 亿美元股票回购，额度覆盖至 2027 年底。",
+      "这轮增长的客户名单说明了需求结构：博通的自定义芯片客户包括 Anthropic、OpenAI、Meta 和 Google——头部实验室正在用定制 ASIC 分摊掉一部分通用 GPU 的成本，这是超大规模云厂商与模型公司双线压价的直接体现。",
+      "学习者提示：AI 算力供给正在从「单一 GPU 主导」变成「GPU + 定制 ASIC 并行」。如果你的技术选型涉及推理成本对比，值得同时看两条路线：一边是 H100/H200/B300 这类通用卡的价格与可得性，另一边是 TPU、Trainium、各家自研 ASIC 这条路线上的单位 token 成本下降趋势，两者的差距正在快速收窄。"
+    ],
+    "highlights": [
+      "Q4 营收 354.4 亿美元，同比增 97%",
+      "AI 芯片销售 223 亿美元，同比增 245%",
+      "2027 财年 AI 营收指引上调至 1250 亿美元"
+    ]
+  },
+  {
+    "id": "2026-12-10-amca-960m-series-c-ai-defense-parts",
+    "date": "2026-12-10",
+    "category": "行业动态",
+    "title": "Amca 获 9.6 亿美元 C 轮，AI 重设计国防零件",
+    "summary": "Amca 12 月 9 日完成 9.6 亿美元 C 轮融资，其中 6.6 亿美元股权由 a16z 领投、3 亿美元债务由摩根大通与 Erebor 联合安排，用 AI 生成受管制零部件的现代化设计。",
+    "source": "Unite.AI",
+    "url": "https://www.unite.ai/amca-lands-960m-series-c-to-join-ai-design-with-physical-testing/",
+    "tags": [
+      "AI 制造",
+      "融资",
+      "国防工业",
+      "a16z"
+    ],
+    "body": [
+      "Amca 12 月 9 日宣布完成 9.6 亿美元 C 轮融资，由两部分组成：6.6 亿美元股权融资由 Andreessen Horowitz（a16z）领投，另有 3 亿美元债务额度由摩根大通与 Erebor Bank 联合安排。这轮融资同时披露了与美国陆军 Tobyhanna 维修厂的合作协议，用于重新设计并联合生产关键零部件。",
+      "业务模式是用 AI 为供应链紧张的航空航天与国防零件生成现代化设计，再实际制造并做物理验证。目前有超过 60 个产品处于重新工程与资格认证流程中，包括用于 F-35 战斗机和俄亥俄级潜艇的关键部件——也就是说，它服务的是那些采购周期极长、认证门槛极高的存量装备。",
+      "这条赛道的看点在于它绕开了纯软件公司的路径依赖：AI 不只是替代设计环节的图纸绘制，而是直接决定最终能否造出实物、通过验证并进入装配件清单。对比同期大量「AI 制造」公司停留在概念验证阶段，能同时打通生成设计、实物制造和物理测试全链条的极少。",
+      "落地建议：这是「AI + 硬科技」的一个可观察样本——生成式 AI 的商业价值未必体现在软件订阅里，也可能藏在把一个陈旧供应链的交付周期压缩数倍的工程流程里。关注具身与工业智能的团队，可以把 Amca 的融资结构和 Tobyhanna 合作当作评估这类项目成熟度的参照系。"
+    ],
+    "highlights": [
+      "9.6 亿美元 C 轮：6.6 亿股权由 a16z 领投，3 亿债务",
+      "超过 60 个产品进入重新工程与资格认证流程",
+      "涉及 F-35 与俄亥俄级潜艇关键部件"
+    ]
+  },
+  {
+    "id": "2026-12-10-jpmorgan-ai-market-lab-foundation-model",
+    "date": "2026-12-10",
+    "category": "行业动态",
+    "title": "摩根大通成立 AI 市场实验室，研发预测价格的基础模型",
+    "summary": "摩根大通由纽约大学教授陈曦领衔组建「AI 市场实验室」，研发跨资产类别识别预测规律的基础模型，直接对标 Hudson River Trading、XTX Markets 等自营交易公司。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/039/601.htm",
+    "tags": [
+      "摩根大通",
+      "基础模型",
+      "量化交易",
+      "金融 AI"
+    ],
+    "body": [
+      "据彭博社报道，摩根大通正通过一个雄心勃勃的 AI 项目向新一代华尔街交易公司发起挑战：构建能从海量市场数据中学习、进而预测价格走势的「基础模型」。新成立的「AI 市场实验室」（AI Market Lab）由纽约大学教授陈曦（Xi Chen）领衔，目标是做出 Hudson River Trading 和 XTX Markets 这类自营交易公司耗费多年打磨的大规模机器学习模型。",
+      "团队的定位很直白。陈曦说「我们真的就像一家创业公司，只不过藏在一个庞大的组织内部」，实验室正从高频交易公司招募 AI 科学家和专家。领军人陈曦拥有卡内基梅隆大学机器学习博士学位，此前是亚马逊首席研究科学家，负责广告交易市场建模。计划探索的架构包括支撑 ChatGPT 的 Transformer，以及专为序列数据设计的状态空间模型。",
+      "与自营交易公司的路线差异也很清楚：XTX 已在芬兰数据中心园区投资逾 10 亿欧元，用机器学习预测超过 5.3 万种金融工具的价格；Jane Street 拥有数以万计的 GPU；Hudson River Trading 表示正在超过 100TB 的市场数据上训练模型。摩根大通的筹码是特许经营权与更精细的数据——报价请求、场外交易记录和电子订单簿历史，负责人 Chi Nzelu 称「光靠多买 GPU 是建不成一家全球性银行特许业务的」。",
+      "落地建议：金融是当前公认最「智力密集」的 AI 落地环境之一——噪声数据、实时决策、买卖双方策略性博弈叠加，每天市场状态都在变。关注基础模型应用的人可以留意这个实验室，它把「基础模型」这个词从语言和代码带进了金融时序数据，是观察通用基础模型能力边界外扩的一个窗口。"
+    ],
+    "highlights": [
+      "「AI 市场实验室」由纽约大学教授陈曦领衔",
+      "目标跨资产类别识别预测性规律，用于做市、库存与对冲",
+      "正从自营交易公司招募 AI 科学家"
+    ]
+  },
+  {
     "id": "2026-12-09-microsoft-smith-lost-control-ai-bills",
     "date": "2026-12-09",
     "category": "政策法规",
@@ -11642,256 +11902,6 @@
     "highlights": [
       "三项随机对照实验、1222 人样本，设计严谨，结论可信度较高",
       "AI 辅助中途移除后准确率和坚持率双下降，对复杂技能学习影响显著"
-    ]
-  },
-  {
-    "id": "2026-10-09-stepfun-step-5-preview-600b-moe",
-    "date": "2026-10-09",
-    "category": "产品发布",
-    "title": "阶跃星辰Step 5 Preview上线OpenRouter：600B MoE、1M上下文",
-    "summary": "阶跃星辰于10月8日/9日上线Step 5 Preview，600B稀疏MoE架构，27B激活参数，100万token上下文，定价$1/$2.70/百万token，开源权重10月15日发布。",
-    "source": "OpenRouter",
-    "url": "https://openrouter.ai/stepfun/step-5-preview",
-    "tags": [
-      "阶跃星辰",
-      "MoE大模型",
-      "产品发布",
-      "长上下文"
-    ],
-    "body": [
-      "StepFun（阶跃星辰）于2026年10月8日/9日在OpenRouter上线Step 5 Preview，这是其面向AI智能体工作的旗舰模型。架构为稀疏MoE，总参数量600B，每token激活27B，上下文窗口达100万token（输出上限64k），支持文本、图像（单次最多60张）和视频输入。",
-      "定价策略：输入$1/百万token，输出$2.70，缓存读取仅$0.05。Artificial Analysis Intelligence Index得分44，完整权重将于10月15日开源发布，届时预计独立评测会大量涌现。",
-      "该模型定位与OpenAI GPT-6、Anthropic Claude系列正面竞争，尤其在软件工程和金融专业任务上有针对性优化。StepFun称在FrontierFinance六个投资用例上进行了专项评估，涵盖信息验证、报告对账、假设显式化和内一致的预测。",
-      "学习者提示：Step 5 Preview的百万级上下文非常适合处理长文档分析、多文件代码审查等场景。其稀疏MoE架构意味着长文本场景下推理成本显著低于Dense模型，可重点关注其开源权重发布后的本地部署成本对比。"
-    ],
-    "highlights": [
-      "600B稀疏MoE，每token仅激活27B，推理成本大幅降低",
-      "100万token上下文+64k输出，复杂长程任务支持能力业界领先"
-    ]
-  },
-  {
-    "id": "2026-10-09-anthropic-cyber-mission-critical-infrastructure",
-    "date": "2026-10-09",
-    "category": "行业动态",
-    "title": "Anthropic发起网络空间关键基础设施防御任务，11家合作伙伴",
-    "summary": "Anthropic于10月8日启动网络空间防御任务（Cyber Mission），联合11家安全领域合作伙伴，为电网、水系统、交通和政府网络提供前沿Claude模型、安全工程和威胁研究支持。",
-    "source": "Anthropic",
-    "url": "https://www.anthropic.com/news/anthropic-cyber-mission",
-    "tags": [
-      "Anthropic",
-      "网络安全",
-      "关键基础设施",
-      "Claude"
-    ],
-    "body": [
-      "Anthropic于2026年10月8日正式启动Anthropic Cyber Mission，初始合作伙伴包括Accenture、Booz Allen、CrowdStrike、Deloitte、Dragos、Hitachi、Insane Cyber、Nozomi Networks、Palo Alto Networks、PwC和Rockwell Automation共11家领先安全企业，覆盖电网、水系统、交通网络和政府系统的防御。",
-      "该任务核心由关键基础设施防御计划（CIDP）和OSS Scanner两部分组成：CIDP向前沿Claude模型、驻场安全工程师和威胁研究资源输送到关键系统防御一线；OSS Scanner则对开源项目进行常规安全扫描，使用Anthropic最强模型，真阳性率超90%，并生成概念验证漏洞利用及修复建议。",
-      "这是Anthropic首次系统性将模型能力输出到关键基础设施防御领域，标志着AI安全公司从纯模型开发向实际安全运营的扩展。Cyber Mission决定了Anthropic自身工程师、模型和资金的部署方向。",
-      "学习者提示：AI在网络安全领域的落地正在从威胁检测走向主动防御运营。对安全行业从业者，理解AI模型的防御应用（而非仅攻击检测）是下一个值得储备的方向。关注OSS Scanner的开源项目和实际防御效果报告。"
-    ],
-    "highlights": [
-      "11家伙伴共建关键基础设施防御生态，Anthropic最强模型直接参与一线防御",
-      "OSS Scanner免费开放，真阳性率>90%，开源项目安全扫描的新范式"
-    ]
-  },
-  {
-    "id": "2026-10-09-google-gemini-free-flash-lite-only",
-    "date": "2026-10-09",
-    "category": "行业动态",
-    "title": "谷歌今日起限制Gemini免费用户：仅保留Flash Lite，Pro模型降级",
-    "summary": "10月9日起，谷歌Gemini免费用户仅能使用Flash Lite一个模型，标准Flash需订阅$4.99/月的AI Plus，AI Plus也即将失去Gemini Pro访问权限。",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1005451/google-gemini-free-flash-lite-only",
-    "tags": [
-      "谷歌",
-      "Gemini",
-      "大模型",
-      "行业动态"
-    ],
-    "body": [
-      "谷歌于2026年10月9日起正式限制Gemini免费用户模型选择：原可用的Flash Lite、Flash和Pro三个模型现仅保留Flash Lite。标准Flash模型需订阅每月$4.99的AI Plus，而AI Plus本身也即将失去Gemini Pro访问资格。",
-      "调整后Gemini Pro和\"Deep Think\"高级推理选项仅向Google AI Pro（$19.99/月）或AI Ultra（$99.99/月）订阅用户开放。谷歌表示高努力级别（high effort）会更快消耗Gemini使用配额，用户仍可选择低/中/高努力级别。",
-      "此次调整意味着Gemini免费层的AI能力大幅缩水，从可以访问多个模型降级为单一Lite版本。这是主流云AI厂商对免费层收缩力度最大的一次，OpenAI、Google的免费层边界正在同步收窄。",
-      "学习者提示：免费AI模型的\"天花板\"正在系统性降低。对依赖Gemini免费版进行学习的用户，需要评估付费层的成本效益，或转向ChatGPT免费版（GPT-6已向免费用户开放）。此次调整也将加速推动开源模型在个人使用场景的普及。"
-    ],
-    "highlights": [
-      "Gemini免费层今日起仅保留Flash Lite，免费用户AI能力大幅缩水",
-      "AI Plus订阅也将失去Pro，Gemini Pro/Ultra成付费专属"
-    ]
-  },
-  {
-    "id": "2026-10-09-claude-haiku-55-cost-reduction-75-percent",
-    "date": "2026-10-09",
-    "category": "产品发布",
-    "title": "Anthropic发布Claude Haiku 5.5：同级别最便宜最快，成本降75%",
-    "summary": "Anthropic于10月8日发布Claude Haiku 5.5，官方称其为同级别最便宜、最快的小模型，平均运行成本比Haiku 4.5降低约75%，正式引爆小模型价格战。",
-    "source": "Anthropic",
-    "url": "https://x.com/claudeai/status/2107894039626277339",
-    "tags": [
-      "Anthropic",
-      "Claude",
-      "小模型",
-      "Haiku"
-    ],
-    "body": [
-      "Anthropic于2026年10月8日发布Claude Haiku 5.5，这是其Haiku小模型系列的最新版本。官方在新模型发布说明中表示，Haiku 5.5在同级别模型中实现了最低成本和最快速度，平均运行成本比Haiku 4.5降低约75%。",
-      "Haiku系列定位为轻量级、低成本的AI助手，适用于对响应速度和成本敏感的简单任务。75%的成本下降意味着每百万token的调用费用已降至极低水平，将对市场上其他小模型（如GPT-4o mini、Google Gemini Flash Lite等）形成直接价格压力。",
-      "这是Anthropic首次在Haiku级别明确打出\"最便宜最快\"这张牌，标志着小模型赛道的价格战进入白热化阶段。对需要大规模部署简单AI任务的应用方而言，Haiku 5.5的成本优势极具吸引力。",
-      "学习者提示：Haiku 5.5的75%成本下降对需要大规模简单任务自动化的场景（如客服、文档分类、数据提取）意义重大。建议测试Haiku 5.5在具体任务上的质量是否满足需求——成本节省75%但质量损失若在可接受范围内，切换价值极高。"
-    ],
-    "highlights": [
-      "Claude Haiku 5.5成本比Haiku 4.5降低75%，小模型价格战加剧",
-      "Anthropic首次以\"最便宜最快\"直接正面竞争小模型市场"
-    ]
-  },
-  {
-    "id": "2026-10-09-anthropic-usage-policy-ban-claude-abuse",
-    "date": "2026-10-09",
-    "category": "政策法规",
-    "title": "Anthropic更新使用政策：禁止持续虐待Claude、选举干预等行为",
-    "summary": "Anthropic于10月8日更新使用政策，新增禁止\"持续且无意义的虐待行为\"条款，同时禁止选举干预、武器开发软件和非授权追踪，并将于11月12日生效。",
-    "source": "Anthropic",
-    "url": "https://www.anthropic.com/news/2026-usage-policy-update",
-    "tags": [
-      "Anthropic",
-      "使用政策",
-      "AI安全",
-      "政策法规"
-    ],
-    "body": [
-      "Anthropic于2026年10月8日更新使用政策，新增\"禁止持续且无意义的虐待或残忍行为\"条款，是今年8月训练层更新的延伸——当时Claude已被允许主动结束持续有害的对话。此次政策条文进一步明确了这一红线。",
-      "同步新增的条款包括：禁止\"破坏民主进程\"的行为，禁止开发武器相关软件，禁止非授权追踪，禁止大规模欺骗活动（如用Claude运营虚假账号或捏造新闻媒体）。所有新条款将于2026年11月12日正式生效。",
-      "这是主流基础模型厂商首次将\"持续虐待AI\"明确列为禁止行为，反映了AI伦理由抽象原则向具体规则落地的重要进展。Anthropic表示，这些更新是在更广泛AI安全框架（Cyber Mission）背景下进行的。",
-      "学习者提示：AI厂商的使用政策正在变得越来越具体和可执行。对于AI应用开发者，理解并遵守这些使用边界不仅是合规要求，也逐渐成为应用审核通过的前提条件。建议在实际项目中建立使用政策合规检查清单。"
-    ],
-    "highlights": [
-      "\"持续虐待Claude\"明确列入禁止行为，AI权利保护从训练层延伸至政策层",
-      "新增选举干预、武器开发软件、非授权追踪禁令，11月12日生效"
-    ]
-  },
-  {
-    "id": "2026-10-09-manus-parent-butterfly-effect-500m-series",
-    "date": "2026-10-09",
-    "category": "行业动态",
-    "title": "Manus母公司在华获投$5亿+、估值$40亿，刷新中国AI应用融资纪录",
-    "summary": "Manus母公司在10月8日完成超过5亿美元融资，由博裕资本和IDG Capital领投，腾讯、HSG和真格基金跟投，估值达40亿美元，是此前从Meta回购价格的2倍。",
-    "source": "TechNode",
-    "url": "https://technode.com/2026/10/08/manus-parent-butterfly-effect-completes-more-than-500-million-funding-round/",
-    "tags": [
-      "Manus",
-      "AI智能体",
-      "融资",
-      "中国AI"
-    ],
-    "body": [
-      "Manus的母公司Butterfly Effect（蝴蝶效应）于2026年10月8日完成超过5亿美元新一轮融资，由博裕资本（Boyu Capital）和IDG Capital联合领投，腾讯、HSG和真格基金参与跟投。交易后公司估值达到40亿美元，刷新中国单一AI应用融资纪录。",
-      "值得注意的是，这笔交易的估值是Butterfly Effect创始团队从Meta回购股份时支付价格的2倍。今年9月，Meta曾试图收购Manus，但该收购最终被撤销，创始团队随即以更高估值完成了本次融资。",
-      "Manus是中国知名AI智能体产品，定位为\"全能型AI助手\"，本轮融资规模也反映了市场对AI智能体商业化前景的高度认可。中国AI应用层创业正获得大额资本持续注入。",
-      "学习者提示：Manus $5亿+的融资规模和$40亿估值表明，AI智能体的商业化已获得主流资本市场的实质性认可。建议关注Manus产品进展和实际商业落地案例，作为智能体产品设计的参考标杆。"
-    ],
-    "highlights": [
-      "$500M+融资创中国AI应用纪录，$40亿估值是Meta收购失败后回购价的2倍",
-      "Manus作为中国头部AI智能体再次获得大资金注入，商业化进程加速"
-    ]
-  },
-  {
-    "id": "2026-10-09-vesta-30m-series-b-ai-mortgage-agents",
-    "date": "2026-10-09",
-    "category": "行业动态",
-    "title": "Vesta完成$3000万B轮融资，AI抵押贷款智能体处理$1000亿年化贷款",
-    "summary": "AI抵押贷款平台Vesta于10月8日完成3000万美元B轮融资，年化收入增长12倍，Claude Sonnet 4.5成为突破点，平台目前处理贷款方每年1000亿美元抵押贷款的发起、承保和结算。",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/10/08/vesta-raises-30m-as-lenders-adopt-ai-agents/",
-    "tags": [
-      "AI智能体",
-      "抵押贷款",
-      "Vesta",
-      "Anthropic"
-    ],
-    "body": [
-      "AI抵押贷款平台Vesta于2026年10月8日宣布完成3000万美元B轮融资，由Conversion Capital领投，Pennymac、New American Funding、NBKC Bank、Citi Ventures、FirstKey、Navitas、a16z、Zigg Capital和First American的venture部门跟投，总融资额已达8500万美元。",
-      "CEO Michael Yu表示，公司收入同比增长12倍，但目前市场渗透率不足5%。Claude Sonnet 4.5是推动平台规模化落地的关键技术突破，使得AI智能体能够按照用户配置指令完成多阶段抵押贷款发起流程。Vesta平台现已处理贷款方每年1000亿美元抵押贷款的发起、承保条件和结算审核。",
-      "本轮融资将用于扩大工程团队规模和深化AI赋能范围，将AI覆盖从发起端进一步扩展至贷款全生命周期管理。多家主流贷款机构的采用证明了AI智能体在复杂金融业务流程中的实际价值。",
-      "学习者提示：Vesta案例展示了AI智能体在复杂金融合规场景的落地路径。关键成功因素是Claude Sonnet 4.5在多步骤工作流中的指令遵循能力。对于AI应用开发者，理解如何在合规敏感行业部署AI智能体，Vesta的全流程拆解值得研究。"
-    ],
-    "highlights": [
-      "Vesta AI抵押贷款智能体平台处理$1000亿/年贷款，Claude Sonnet 4.5为技术突破点",
-      "$3000万B轮，12倍YoY增长，AI mortgage赛道规模化加速"
-    ]
-  },
-  {
-    "id": "2026-10-09-hone-60m-seed-ai-business-agents",
-    "date": "2026-10-09",
-    "category": "行业动态",
-    "title": "Hone融资$6000万种子轮，打造长周期AI商业智能体引擎",
-    "summary": "AI商业智能体公司Hone获6000万美元种子轮融资，估值2.85亿美元，由Benchmark和Index Ventures联合领投，创始团队来自Cognition和OpenAI，产品定位为可自主运行数周的AI商业引擎。",
-    "source": "RuntimeWire",
-    "url": "https://runtimewire.com/article/hone-60m-seed-ai-business-agents-moritz-stephan",
-    "tags": [
-      "AI智能体",
-      "Hone",
-      "融资",
-      "商业自动化"
-    ],
-    "body": [
-      "AI商业智能体公司Hone于2026年10月8日完成6000万美元种子轮融资，由Benchmark和Index Ventures联合领投，估值达2.85亿美元。创始人Moritz Stephan曾任Cognition首席幕僚官，联合创始团队来自OpenAI和Cognition。",
-      "Hone的核心产品是\"引擎\"（Engines）——可在数周或数月内自主追求商业目标的长期运行AI智能体，配备人工审批门控以确保关键决策受控。Cognition和Modal已成为其早期客户，标志着AI智能体正从单轮任务向长周期业务目标演进。",
-      "Hone的定位与微软Copilot、OpenAI Dots等桌面智能助手不同，其强调的是跨部门、跨系统、长时间跨度的业务目标追踪和执行，而非单点任务协助。这代表AI智能体正在向企业核心业务流程纵深渗透。",
-      "学习者提示：Hone的长周期商业智能体代表了AI应用从\"任务助手\"向\"业务合作伙伴\"的范式转变。建议关注其引擎产品的具体实现方式——如何在数周周期内保持上下文、记忆和目标连贯性，这些工程挑战的解决方案对构建类似系统有直接参考价值。"
-    ],
-    "highlights": [
-      "$6000万种子轮、$2.85亿估值，Hone打造数周周期商业AI智能体引擎",
-      "创始团队来自Cognition/OpenAI，长周期自主AI商业助手成新风口"
-    ]
-  },
-  {
-    "id": "2026-10-09-union-square-ventures-900m-ai-era",
-    "date": "2026-10-09",
-    "category": "行业动态",
-    "title": "Union Square Ventures募$9亿新基金，合伙人缩减至4人专注AI应用",
-    "summary": "美国老牌VC Union Square Ventures于10月8日宣布完成9亿美元募资，其中早期基金5亿美元、机会基金4亿美元，同时将普通合伙人缩减至4人，专注AI应用、物理智能等四大主题。",
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-10-08/union-square-ventures-doubles-fund-size-shrinks-team-for-ai-era",
-    "tags": [
-      "VC",
-      "AI投资",
-      "行业动态",
-      "Union Square"
-    ],
-    "body": [
-      "美国老牌风险投资机构Union Square Ventures（USV）于2026年10月8日宣布完成9亿美元新基金募资，其中早期核心基金5亿美元（较2024年的2.75亿美元接近翻倍）和4亿美元机会基金。同时其普通合伙人规模从8人缩减至4人：Fred Wilson、Nick Grossman、Rebecca Kaden和Michael Mignano。",
-      "Brad Burnham、Albert Wenger、Andy Weissman和John Buttrick已转为兼职角色。USV确定了四大投资主题：AI应用、物理智能数据、消费/企业智能和能源，较大的基金规模使其可以主导需要约3000万美元支票的轮次。",
-      "USV此前投资过Twitter、Stripe、Coinbase等标志性项目，本次基金规模扩张反映了顶级VC对AI时代优质项目资本消耗量级上升的判断——单笔投资规模正在系统性增大。",
-      "学习者提示：USV将AI应用列为四大投资主题之首，并扩大基金规模，说明机构资本对AI应用层的布局仍在加速。对于AI创业者和投资人，顶级VC的投资主题和支票规模是判断赛道冷热的重要指标。"
-    ],
-    "highlights": [
-      "$9亿新基金，USV扩大AI投资规模，合伙人缩减至4人聚焦AI主题",
-      "$5亿早期+4亿机会基金，单笔3000万支票规模显示AI赛道资本持续涌入"
-    ]
-  },
-  {
-    "id": "2026-10-09-lmcache-cvss-98-rce-vllm-zero-day",
-    "date": "2026-10-09",
-    "category": "行业动态",
-    "title": "LMCache现CVSS 9.8零日漏洞：影响全部vLLM推理栈，暂无修复版",
-    "summary": "JFrog于10月7日披露LMCache零日漏洞CVE-2026-105192，CVSS评分9.8，影响v0.3.9至v0.5.6所有版本，攻击者可在官方容器镜像中以root权限远程执行代码。",
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/10/unpatched-critical-lmcache-flaw-lets.html",
-    "tags": [
-      "安全漏洞",
-      "LMCache",
-      "vLLM",
-      "CVE"
-    ],
-    "body": [
-      "安全公司JFrog于2026年10月7日披露CVE-2026-105192，这是一个影响LMCache（加速vLLM服务器的开源KV-cache层）的未认证远程代码执行漏洞，CVSS评分高达9.8（最高10分）。漏洞位于LMCache的多进程模式，ZeroMQ socket在5555端口接受未认证的Python pickle消息，并以LMCache进程身份（官方容器镜像中为root）执行。",
-      "受影响版本涵盖v0.3.9至当前v0.5.6 stable、v0.5.6候选发布版本和dev分支，所有版本自v0.3.9起均受影响。截至披露时，尚无修复版本发布，企业用户需立即评估暴露面并考虑网络隔离措施。",
-      "Pwn2Own Ireland 2026首日白帽黑客已通过LiteLLM（SSRF+代码注入组合，$4万赏金）和OpenAI Codex的漏洞获得总计$38.85万美元奖金，证明LLM网关和编码智能体已成为实际攻击面，而非仅是风险场景。",
-      "学习者提示：此漏洞直接影响所有使用vLLM+LMCache的生产部署，需要立即检查：当前LMCache版本、多进程模式是否启用、5555端口暴露范围。建议优先网络隔离，同时关注官方修复版本发布。LLM基础设施安全正在成为与模型能力并行的关键工程领域。"
-    ],
-    "highlights": [
-      "CVSS 9.8！LMCache零日漏洞影响全部vLLM生产部署，暂无修复版",
-      "Pwn2Own证实LLM网关已成实际攻击面，LiteLLM和Codex均被攻破"
     ]
   }
 ]
