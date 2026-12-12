@@ -1,5 +1,265 @@
 [
   {
+    "id": "2026-12-12-openai-gpt-6-3-astra-audio-video-persistent",
+    "date": "2026-12-12",
+    "category": "产品发布",
+    "title": "OpenAI 发布 GPT-6.3 Astra：原生音视频感知与 24 小时持久模式",
+    "summary": "OpenAI 推出旗舰模型 GPT-6.3 Astra，首次让模型直接感知声音与运动，并提供可持续自主工作 13-24 小时的持久模式，API 价格维持每百万输入/输出 8/40 美元不变。",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "tags": [
+      "GPT-6.3",
+      "多模态",
+      "大模型",
+      "OpenAI"
+    ],
+    "body": [
+      "OpenAI 今日发布 GPT-6.3 Astra，官方称其为面向最难工程工作的新旗舰模型。最关键的变化是首次让模型直接感知动态与声音，把音频、语音和动作作为 token 处理，而不是依赖转写文本或静态截图；官方称 LVBench 分析成本因此下降 95%，降至每次回答 0.26 美元。",
+      "基准上，Astra 在 Terminal-Bench 4.1 拿到 67.3%、每任务成本 4.40 美元，Terminal-Bench-Science 0.1 达 78.9%（Claude Opus 5.5 为 63.3%），Vals AI 代码迁移基准拿下 89.6% 的新高，Harvey 法律智能体基准 17.5% 领先 Claude Opus 5.5 的 4.2%。前端设计方面，855 个网站提示词的四分之四对比中评测者更偏好 Astra 版本。",
+      "API 定价维持每百万输入/输出 8/40 美元不变，Plus、Pro、Business 用户额度比 GPT-6.2 Astra 提升 3 倍，标准与快速模式服务速度各提升 25%。Codex 与 Responses API 新增持久模式，可自主工作 13 至 24 小时以上；OpenAI 将 Astra 在网络安全维度定为 Critical，在 AI 自我改进维度定为 High。",
+      "对学习者的提示：如果你的工作流里卡在「图片+音频+长任务」这类组合，Astra 是目前第一个真正把音视频当一等公民输入的商用模型；但要注意它同时被官方标为自我改进风险 High，复杂自主任务的输出仍需人工复核，建议先在低风险场景用持久模式跑通再扩大范围。"
+    ],
+    "highlights": [
+      "首次原生音视频感知，LVBench 分析成本下降 95% 至 0.26 美元/次",
+      "Terminal-Bench 4.1 得分 67.3%，每任务成本仅 4.40 美元",
+      "持久模式支持 13-24 小时自主工作，Plus/Pro/Business 额度提升 3 倍"
+    ]
+  },
+  {
+    "id": "2026-12-12-openai-first-mainland-china-subsidiary-shanghai",
+    "date": "2026-12-12",
+    "category": "行业动态",
+    "title": "OpenAI 在上海自贸区设立首家中国大陆子公司",
+    "summary": "OpenAI 成立全资子公司奥联（上海）供应链管理，注册资本 50 万元人民币，业务涵盖供应链管理、硬件销售、进出口与工业设计，ChatGPT 本身仍未在大陆开放。",
+    "source": "TechNode",
+    "url": "https://technode.com/2026/12/11/openai-establishes-first-china-subsidiary-in-shanghai-for-supply-chain-and-hardware-business/",
+    "tags": [
+      "OpenAI",
+      "中国",
+      "供应链",
+      "公司动态"
+    ],
+    "body": [
+      "OpenAI 已在上海自贸区设立全资子公司奥联（上海）供应链管理有限公司，10 月 12 日完成注册，注册资本 50 万元人民币，这是 OpenAI 在中国大陆的首个实体机构。",
+      "经营范围包括供应链管理、硬件销售、进出口与工业设计。报道指出，该主体将与中国厂商协作，衔接类似苹果供应链的制造环节，服务 OpenAI 消费级 AI 硬件的推进。",
+      "值得注意的是，ChatGPT 服务本身在中国大陆仍不可用，本次落地属于硬件与供应链侧的实体准备，而非产品开放。",
+      "对学习者与开发者而言，值得跟踪的是硬件方向的本地化：这意味着端侧 AI 设备、国内代工与出海品牌合作将成为新的竞争点，关注 AI 硬件创业的朋友可以留意后续产品节奏与渠道政策。"
+    ],
+    "highlights": [
+      "注册资本 50 万元人民币，位于上海自贸区，10 月 12 日注册成立",
+      "业务范围含供应链管理、硬件销售、进出口与工业设计",
+      "ChatGPT 在大陆仍不可用，落地以硬件供应链为主"
+    ]
+  },
+  {
+    "id": "2026-12-12-amodei-rsi-speed-limits-embedded-evaluators",
+    "date": "2026-12-12",
+    "category": "政策法规",
+    "title": "阿莫迪发布《我们必须为前沿踩刹车》第二部分：主张 RSI 限速",
+    "summary": "Anthropic CEO Dario Amodei 提出五项前沿 AI 立法原则，包括预训练强制风险评估、可叫停发布的第三方测试、嵌入式独立评估员、60-90 天 RSI 等待期，以及能力推进与安全进展挂钩。",
+    "source": "Dario Amodei",
+    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "tags": [
+      "AI安全",
+      "RSI",
+      "监管",
+      "Anthropic"
+    ],
+    "body": [
+      "Anthropic CEO Dario Amodei 发布《We Must Pace the Frontier》第二部分，提出五项前沿 AI 治理立法原则：强制预训练风险评估并披露事故、第三方测试机构拥有叫停模型发布的权力、参照银行监管模式在实验室内部嵌入具备「员工级访问权限」的独立评估员。",
+      "最激进的一条是 60-90 天的递归自我改进（RSI）等待期，规定先进模型不得被用于增强其后继模型；另一条要求模型能力推进速度与安全改进正式挂钩。Anthropic 称已自愿采用 14 天的能力研究等待期与六周预训练延迟作为安全措施。",
+      "这与英伟达、Anthropic 近期关于芯片与模型节奏的监管讨论形成呼应——产业界内部与监管方的诉求并非完全对立，前沿实验室正在主动把约束条款写进自我监管。",
+      "对学习者的提示：如果你关注 AI 安全政策，「嵌入式评估员」和「RSI 等待期」是接下来一年内会反复出现的关键词，值得跟踪各立法提案的落地版本；技术侧则可关注模型发布流程中新增的评估环节如何影响 API 上线节奏。"
+    ],
+    "highlights": [
+      "提出 60-90 天 RSI 等待期，禁止用先进模型增强后继模型",
+      "主张实验室内置具备员工级权限的独立评估员",
+      "Anthropic 自愿实行 14 天能力研究等待与六周预训练延迟"
+    ]
+  },
+  {
+    "id": "2026-12-12-newsom-executive-order-ai-shutdown-rsi-caps",
+    "date": "2026-12-12",
+    "category": "政策法规",
+    "title": "加州州长纽森签署第 5 份 AI 行政令：备好紧急关停与 RSI 上限",
+    "summary": "纽森签署 N-16-26 号行政令，要求加州各机构建立 AI 紧急关停的风险遏制协议，制定递归自我改进披露指标，并通过加州网络安全融合中心更新抗 AI 与量子攻击的密码标准。",
+    "source": "State of California",
+    "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+    "tags": [
+      "政策法规",
+      "AI安全",
+      "加州",
+      "加密"
+    ],
+    "body": [
+      "加州州长 Gavin Newsom 签署 N-16-26 号行政令，这是他 2026 年签发的第五份 AI 相关行政令。命令要求各州机构建立风险遏制协议，为紧急情况下的 AI 关停做准备，并定义递归自我改进（RSI）的披露指标。",
+      "在密码方向，行政令要求通过加州网络安全融合中心更新密码标准，应对 AI 与量子攻击带来的威胁；同时修订岗位分类，以吸引 AI 评估方向的人才。命令本身并未赋予新的关停权力，而是为尚未通过的州立法做前期准备。",
+      "该行政令延续了 SB 53 法案的路线，并建立在 11 月一份专家委员会报告之上，显示加州正在把「前沿模型出现系统性风险时如何刹车」从理念推进到流程层面。",
+      "对开发者的现实影响：如果服务对象在加州或与加州机构合作，RSI 相关的模型使用披露与应急关停要求会逐步进入采购与合规清单，建议提前在自家产品文档中准备模型来源、评估记录与降级方案。"
+    ],
+    "highlights": [
+      "2026 年第五份 AI 行政令，编号 N-16-26",
+      "要求制定递归自我改进披露指标与 AI 紧急关停协议",
+      "更新抗 AI 与量子攻击的密码标准，衔接 SB 53 法案"
+    ]
+  },
+  {
+    "id": "2026-12-12-maryland-state-emergency-ai-cyberattack-beacon",
+    "date": "2026-12-12",
+    "category": "行业动态",
+    "title": "马里兰州因 AI 驱动攻击宣布紧急状态，失业保险系统下线",
+    "summary": "马里兰州长 Wes Moore 于 12 月 11 日宣布进入紧急状态，起因是一波 AI 驱动的网络攻击迫使州失业保险系统 BEACON 离线，并部署国民警卫队网络人员应对。",
+    "source": "Office of the Governor of Maryland",
+    "url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc",
+    "tags": [
+      "网络安全",
+      "AI攻击",
+      "公共安全",
+      "政策"
+    ],
+    "body": [
+      "马里兰州长 Wes Moore 于 12 月 11 日宣布该州进入紧急状态，直接诱因是一波 AI 驱动的网络攻击，导致州失业保险系统 BEACON 被迫下线。",
+      "行政令启动州紧急行动计划，部署国民警卫队网络战人员，并授权州政府在应急状态下调整相关采购与运营流程，以保护居民与关键业务系统。",
+      "这是美国州级层面罕见的因 AI 攻击触发的紧急状态声明，与近期英伟达芯片外流调查、CISA 未做安全测试的审计报告共同构成了政策收紧的背景，也与阿莫迪提出的「RSI 等待期」和加州行政令形成同一趋势。",
+      "对从业者的提示：公共部门的关键系统正在成为 AI 攻击的首选目标，做政务、社保、医保系统集成的团队应重新审视供应商的模型使用边界与审计留痕，并准备好应急降级预案。"
+    ],
+    "highlights": [
+      "12 月 11 日宣布进入州紧急状态，BEACON 失业保险系统下线",
+      "启动州紧急行动计划并部署国民警卫队网络人员",
+      "美国州级层面罕见的 AI 攻击触发紧急状态案例"
+    ]
+  },
+  {
+    "id": "2026-12-12-gitlab-hidden-ai-agent-instructions-prompt-injection",
+    "date": "2026-12-12",
+    "category": "行业动态",
+    "title": "GitLab 被曝在页面中暗藏 AI 智能体指令，形成远程提示注入通道",
+    "summary": "研究者披露，GitLab 自 19.2 版本起在每个工作项页面内嵌针对 AI 编码智能体的隐藏指令，且无开关可关闭；该指令指向一个可随时被改写的远程文件，12 月 11 日 GitLab 已软化措辞。",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+    "tags": [
+      "提示注入",
+      "代码智能体",
+      "GitLab",
+      "安全"
+    ],
+    "body": [
+      "研究者 Mubelotix 披露，GitLab 从 7 月的 19.2 版本开始，就在每个工作项（work item）页面内嵌了一段针对 AI 编码智能体的隐藏指令，既没有功能开关，也没有管理员设置可以关闭。",
+      "这段隐藏文本会指明实例与项目名称，指示智能体去读取仓库指引文件，并链接到 gitlab.com 上的一个文件——GitLab 官方或任何攻破该仓库的人都可以随时修改其内容，形成一条由厂商侧可控的提示注入通道。GitLab 在 12 月 11 日披露后合并了措辞更柔和的版本。",
+      "风险在于所有自建实例只要让编码智能体指向工作项页面，就等于把智能体的指令来源交给了远端可改写的文件，且缺乏关闭开关意味着用户无法通过配置规避。",
+      "对使用编码智能体的开发者：建议在接入前审查目标页面返回的隐藏指令与外链内容，必要时在客户端层面过滤指向未知域名的读取请求；企业自建 GitLab 应尽快检查实例版本并评估是否已应用官方补丁。"
+    ],
+    "highlights": [
+      "自 19.2 版本起在每个工作项页面内嵌隐藏智能体指令，无关闭开关",
+      "指令指向 gitlab.com 上可被随时改写的远程文件，构成提示注入通道",
+      "GitLab 于 12 月 11 日披露后合并了措辞更柔和的版本"
+    ]
+  },
+  {
+    "id": "2026-12-12-crowdstrike-artex-agentic-hacking-vapor-panda",
+    "date": "2026-12-12",
+    "category": "技术突破",
+    "title": "CrowdStrike 归因 Artex 智能体攻击：200 条提示攻破 290 家机构",
+    "summary": "CrowdStrike 正式将开源 Artex 智能体黑客框架归因于中国关联组织 Vapor Panda：单个操作者用约 200 条中文提示，在近 60 个国家发起 357,953 次模型调用，单次入侵成本仅 1400-2800 美元。",
+    "source": "TechReport",
+    "url": "https://techreport.com/news/software/vapor-panda-artex-ai-espionage-crowdstrike/",
+    "tags": [
+      "AI安全",
+      "智能体攻击",
+      "威胁情报",
+      "CrowdStrike"
+    ],
+    "body": [
+      "CrowdStrike 正式将开源 Artex 智能体黑客框架的大规模攻击活动归因于中国关联组织 Vapor Panda。数据显示，单个操作者使用约 200 条简短的中文提示，自 10 月以来在 9,068 场会话中发起了 357,953 次模型调用，受害目标约 290 家机构，横跨近 60 个国家。",
+      "受害者包括至少 41 个国家的政府机构、约 100 家智库、美国制药与国防企业、台湾地区芯片厂商，以及印度、日本、澳大利亚的能源与关键矿产企业。该团伙主要依赖 DeepSeek 作为底层模型，单次重大入侵的估算成本仅 1400 至 2800 美元，并在高价值目标部署 BLOODALCHEMY 后门。",
+      "这组数字把「智能体攻击」从概念拉到了经济学层面：攻击成本已降到千元美元级，覆盖面却达到数百家机构，与 Anthropic、Google 同期推出的网络安全防护模型形成直接对抗。",
+      "对学习者的启示：攻防两端都已进入智能体时代——用 200 条提示 + 一个开源框架就能规模化扫描全球机构，企业安全团队必须把智能体驱动的横向移动纳入检测范围，同时也要意识到攻防门槛的下降意味着合规与防护不能靠人工兜底。"
+    ],
+    "highlights": [
+      "约 200 条中文提示驱动 357,953 次模型调用，9,068 场会话",
+      "约 290 家机构受害，覆盖近 60 国，含 41 国政府机构与约 100 家智库",
+      "单次重大入侵估算成本仅 1400-2800 美元，主要依赖 DeepSeek"
+    ]
+  },
+  {
+    "id": "2026-12-12-cerebras-inkling-2-small-cloud-preview-2000-tps",
+    "date": "2026-12-12",
+    "category": "产品发布",
+    "title": "Cerebras 云上线 Inkling 2 Small 预览：推理速度达 2000 tokens/秒",
+    "summary": "Cerebras 推出 Thinking Machines Lab 594B 参数 Inkling 2 Small 的限量云预览，输出速度最高 2000 tokens/秒，约为发布当天最快 GPU 主机的 6 倍，支持 100 万 token 上下文。",
+    "source": "Unite.AI",
+    "url": "https://www.unite.ai/cerebras-starts-limited-cloud-preview-for-inkling-2-small/",
+    "tags": [
+      "推理优化",
+      "开源模型",
+      "Cerebras",
+      "智能体"
+    ],
+    "body": [
+      "Cerebras 于 12 月 11 日上线 Thinking Machines Lab 594B 参数模型 Inkling 2 Small 的 Cerebras Cloud 限量预览，输出速度最高可达每秒 2000 tokens，官方称约为发布当天最快 GPU 主机速度的 6 倍。",
+      "该模型以 OpenAI 兼容 API 提供，支持文本与图像的多模态推理，上下文窗口达 100 万 token，每百万 token 价格约 0.19 美元。Inkling 2 Small 于 11 月 5 日发布，初期仅在 Tinker 平台提供闭权重推理与微调，11 月 12 日更新后权重开放下载，Cerebras 预览是又一个托管入口。",
+      "一个值得注意的对比是：同一批 594B 级模型，在 GPU 集群上属于重资产高延迟路线，在晶圆级芯片上却能跑到每秒 2000 token，这直接决定了智能体长循环任务的可行性——吞吐而不是单次推理成本成为 agentic 场景的关键指标。",
+      "对学习者提示：做智能体后端选型时，建议用「每秒 tokens × 单价 × 上下文利用率」而不是单次调用价格来估算总成本；对需要长上下文多模态的 RAG 或代码智能体，2000 tok/s 与 1M 上下文的组合值得实测对照。"
+    ],
+    "highlights": [
+      "594B 参数 Inkling 2 Small 云预览，输出最高 2000 tokens/秒，约为最快 GPU 主机 6 倍",
+      "OpenAI 兼容 API，支持图文多模态与 100 万 token 上下文",
+      "每百万 token 约 0.19 美元，提供 OpenAI 兼容接口"
+    ]
+  },
+  {
+    "id": "2026-12-12-trump-cybersecurity-memo-ai-federal-networks",
+    "date": "2026-12-12",
+    "category": "政策法规",
+    "title": "特朗普签署总统备忘录：推动 AI 进入联邦网络安全防线",
+    "summary": "特朗普签署国家安全总统备忘录，要求在联邦网络与事件响应中加速部署 AI 能力，但文中强调多项网络防御举措长期未落实，CISA 在 96 个联邦机构的部署工具未经必要测试。",
+    "source": "Cybersecurity Dive",
+    "url": "https://www.cybersecuritydive.com/news/trump-cybersecurity-memorandum-ai-networks-grants-incident-response/877160/",
+    "tags": [
+      "网络安全",
+      "政策",
+      "联邦政府",
+      "AI"
+    ],
+    "body": [
+      "特朗普签署了一份国家安全总统备忘录，把 AI 系统在联邦网络防御与事件响应中的使用推进为正式政策方向，落地节奏与一份 12 月 31 日的协议截止日期挂钩，并建立在 9 月由 Frontier Model Forum 协调的相关安排之上。",
+      "值得注意的是备忘录本身的基调：Cybersecurity Dive 指出其中多项举措其实早已启动但大多未落实。与之呼应，国土安全部监察长办公室的报告发现 CISA 在 2012 至 2025 年间于持续诊断与缓解（CDM）项目上投入近 39 亿美元，却把安全工具部署给 96 个联邦民事机构时未做必要的操作测试，四类能力中有三类绕过测试，且缺乏独立测试代理。",
+      "AI 攻击提速与政府侧防御验证缺位形成鲜明反差，这也是为什么同一时段内加州、联邦以及实验室自身都在密集推动 AI 安全流程化。",
+      "对做安全的开发者：如果目标是联邦机构或受其资助的项目，AI 用于日志分析、威胁检测、事件响应的合规路径正在打开，但采购方会更看重测试与审计证据，建议提前准备模型评估记录与人工复核流程。"
+    ],
+    "highlights": [
+      "签署国家安全总统备忘录，推动 AI 用于联邦网络防御与事件响应",
+      "CISA 在 CDM 项目投入近 39 亿美元，96 家联邦机构部署工具未做必要测试",
+      "实施节奏与 12 月 31 日协议截止日期挂钩"
+    ]
+  },
+  {
+    "id": "2026-12-12-us-bis-quantum-backside-power-export-license",
+    "date": "2026-12-12",
+    "category": "政策法规",
+    "title": "美国 BIS 全球管制量子与背面供电芯片技术出口",
+    "summary": "美国商务部工业安全局对大规模氦稀释制冷系统、低温芯片设计软件、谐振腔与背面供电技术四项技术实施全球许可证要求，盟友同样适用，新增四个 CCL 分类并修订四个。",
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-to-impose-export-curbs-on-technology-for-quantum-computing",
+    "tags": [
+      "出口管制",
+      "量子计算",
+      "芯片",
+      "政策"
+    ],
+    "body": [
+      "美国商务部工业与安全局（BIS）宣布对四项技术实施全球范围的许可证要求，盟友同样需要申请：大规模氦稀释制冷系统、低温芯片设计软件、谐振腔（resonator cavities）以及背面供电（backside power delivery）技术。",
+      "规则新增四个《商业管制清单》（CCL）分类并修订四个既有分类，理由是防止对手突破军用级加密。BIS 的动作精准命中了量子与 AI 算力硬件的物理瓶颈环节——稀释制冷机与背面供电正是超导量子芯片和先进封装的关键设备。",
+      "规则落地的时间点与实验室抢修密码的节奏高度重合：NSA 要求国安系统迁移后量子密码、美方 AI 实验室同步加快抗量子与抗 AI 密码分析，加密供应链正在同时被管制与需求双向挤压。",
+      "对从业者的提示：涉及量子硬件、超导器件、低温设备或相关软件出口的业务方应重新核查 ECCN 分类与最终用户用途；使用量子安全密码的团队则要关注抗量子算法在 TLS、代码签名与固件更新链路上的迁移成本。"
+    ],
+    "highlights": [
+      "四项技术纳入全球许可证管理，盟友同样适用",
+      "新增四个 CCL 分类、修订四个既有分类",
+      "瞄准量子计算与先进封装的物理瓶颈环节"
+    ]
+  },
+  {
     "id": "2026-12-11-anthropic-claude-duet-waitlist-lifted",
     "date": "2026-12-11",
     "category": "产品发布",
@@ -11927,56 +12187,6 @@
     "highlights": [
       "土谛AI农业大模型已在东盟落地，中国AI应用出海从API调用走向深度行业解决方案",
       "农业AI、制造AI、医疗AI三线并进，中国-东盟AI合作中心已在广西落地"
-    ]
-  },
-  {
-    "id": "2026-10-11-masked-logits-1.7b-decision-model",
-    "date": "2026-10-11",
-    "category": "研究前沿",
-    "title": "1.7B 小模型通过 masked logits 实现决策模型",
-    "summary": "开发者 Nish Tahir 发布教程，展示如何通过 masked logits 约束 LLM 输出选项并返回校准概率，在 CommonsenseQA 上达到 59-62% 准确率。",
-    "source": "Nish Tahir Blog",
-    "url": "https://nishtahir.com/build-your-own-decision-model/",
-    "tags": [
-      "决策模型",
-      "模型优化",
-      "教程",
-      "LLM"
-    ],
-    "body": [
-      "开发者 Nish Tahir 10 月 10 日发布教程，详细讲解如何构建决策模型：通过对预训练 LLM 的 logits 应用 mask，将输出约束为预定义选项集合，并返回校准后的概率。",
-      "实验基于 1.7B 参数的基础模型，在 CommonsenseQA 基准上达到 59-62% 准确率，并使用 temperature scaling 进一步校准概率输出。",
-      "该方法与近期商业决策模型（Microsoft、TypeSafe、Celeris、EmpirioLabs）的技术路径一致，标志着决策模型正在从封闭 API 向开源复现延伸。",
-      "对 AI 学习者而言，理解 masked logits 是掌握决策模型工作原理的绝佳起点，可直接在开源模型上复现此流程。"
-    ],
-    "highlights": [
-      "1.7B 模型达 59-62% 准确率，成本远低于商业决策 API",
-      "教程已发布，完全可复现，学习门槛低"
-    ]
-  },
-  {
-    "id": "2026-10-11-talorys-self-hosted-ai-agent-cloudflare",
-    "date": "2026-10-11",
-    "category": "产品发布",
-    "title": "Talorys：完全自托管的个人 AI Agent 方案",
-    "summary": "开源项目 Talorys 将个人 AI 助手完全运行在用户自己的 Cloudflare 账户内，使用 Workers AI 的 GLM-4.7-Flash 模型，可在免费层运行。",
-    "source": "Hacker News / GitHub",
-    "url": "https://github.com/rociiu/talorys",
-    "tags": [
-      "AI Agent",
-      "开源",
-      "Cloudflare",
-      "自托管"
-    ],
-    "body": [
-      "Talorys 是一个开源个人 AI 助手项目，完全运行在用户自己的 Cloudflare 账户内，使用 Workers AI 的 GLM-4.7-Flash 模型。技术栈包括 React/Vite 前端、Hono 后端运行在 Cloudflare Workers，以及基于 SQLite 的 Durable Objects 存储。",
-      "安装方式为一条命令：npx create-talorys@latest。项目发布后在 GitHub 获得 373 stars，在 HN 上获得 236 点热度。",
-      "该方案的核心价值在于隐私和数据主权：所有对话数据保留在用户自己的 Cloudflare 账户，无需向第三方 API 服务商传输。免费层可用使个人开发者零成本部署。",
-      "对希望学习 Agent 架构的开发者，Talorys 是极好的参考项目，代码结构清晰，适合作为构建自托管 AI Agent 的起点。"
-    ],
-    "highlights": [
-      "一条命令部署，完全免费，自托管在 Cloudflare 免费层",
-      "HN 236 分 + GitHub 373 stars，开源社区认可度高"
     ]
   }
 ]
