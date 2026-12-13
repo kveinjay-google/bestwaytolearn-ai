@@ -1099,6 +1099,15 @@ const AI_SKILLS_NAV_ITEMS = [
     github: "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
     install: "npx skills add brycewang-stanford/Auto-Empirical-Research-Skills -g -y",
   },
+  {
+    name: "claude-code-skills",
+    category: "Skill 安装与合集",
+    agents: ["Cursor", "Claude Code", "Codex", "Gemini CLI"],
+    stars: 38055,
+    desc: "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
+    github: "https://github.com/VoltAgent/claude-code-skills",
+    install: "npx skills add VoltAgent/claude-code-skills -g -y",
+  },
 ];
 
 function getAiSkillsNavCategorySlug(category) {

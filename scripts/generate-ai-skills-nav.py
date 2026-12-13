@@ -742,6 +742,9 @@ RAW: list[tuple] = [
     ('Auto-Empirical-Research-Skills', 'Skill 安装与合集', ['Cursor', 'Claude Code', 'Codex', 'Gemini CLI'], 5008,
      '🔬 A curated collection of 23,000+ agent skills for empirical research across 8 social science disciplines. | 精选 23,000+ AI Agent 技能库，覆盖8大社会科学学科的实证研究。CoPaper.AI 20分钟完成一篇可复现的规范实证论文，并',
      'https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills', 'npx skills add brycewang-stanford/Auto-Empirical-Research-Skills -g -y', None),
+    ('claude-code-skills', 'Skill 安装与合集', ['Cursor', 'Claude Code', 'Codex', 'Gemini CLI'], 38055,
+     'Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.',
+     'https://github.com/VoltAgent/claude-code-skills', 'npx skills add VoltAgent/claude-code-skills -g -y', None),
 ]      
 
 

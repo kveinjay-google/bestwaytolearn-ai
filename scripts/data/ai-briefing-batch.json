@@ -1,5 +1,259 @@
 [
   {
+    "id": "2026-12-13-openai-revenue-miss-42-percent",
+    "date": "2026-12-13",
+    "category": "行业动态",
+    "title": "OpenAI 产品营收目标缺口 42%",
+    "summary": "《华尔街日报》报道称，OpenAI 11 月产品营收目标仅完成约 58%，几乎所有月度指标未达标，但公司仍在推进 2027 年上市计划。",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "tags": [
+      "OpenAI",
+      "营收",
+      "IPO"
+    ],
+    "body": [
+      "《华尔街日报》12 月 11 日报道，OpenAI 产品营收目标完成率约 58%，缺口 42%，且 11 月几乎所有内部指标均未达成。Bloomberg、TechCrunch、The Next Web、The Decoder 在一天内跟进转载。",
+      "报道称公司仍在推进 2027 年上市计划。这一消息的落地时间敏感：就在同周 OpenAI 发布 GPT-6.3 Astra，多家媒体将其解读为对四周前 GPT-6.2 Astra 所受批评的回应。",
+      "与此同时，OpenAI 保持 API 价格不变、却把 Plus/Pro/Business 的用量上限提升三倍——这消耗的是算力容量而不是价格，形态上更像在守份额而非收割利润。",
+      "需要提醒的是，42% 的分母是内部目标本身，目标怎么定同样决定缺口大小。对学习者而言，这条更值得对照 2027 年上市时间线跟踪，而不是当成定论；OpenAI 至今未公开反驳该数字。"
+    ],
+    "highlights": [
+      "产品营收目标完成率约 58%，缺口 42%",
+      "11 月几乎所有内部指标未达成",
+      "2027 年上市计划仍在推进"
+    ]
+  },
+  {
+    "id": "2026-12-13-anthropic-nasdaq-100-coreweave-out",
+    "date": "2026-12-13",
+    "category": "行业动态",
+    "title": "Anthropic 纳入纳斯达克 100 指数",
+    "summary": "彭博社报道，Anthropic 在纳斯达克 100 年度成分调整中入选，CoreWeave 被剔除，被动基金随之调整持仓。",
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-12/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle",
+    "tags": [
+      "Anthropic",
+      "纳斯达克",
+      "资本市场"
+    ],
+    "body": [
+      "彭博社报道，Anthropic 在纳斯达克 100 年度成分调整中入选，CoreWeave 被剔除，The Next Web 转载了同一报道。",
+      "指数纳入是机械规则而非编辑判断：跟踪该指数的被动基金必须持有成分股，因此入选会带来与任何投资观点无关的机械买盘，股东结构也随之改变。",
+      "这一次换位值得琢磨：CoreWeave 卖的是 Anthropic 这类实验室消耗的算力，Anthropic 卖的是链条另一端的产出。一个出、一个进，标记出市场当前认为价值在哪一段积累——当然指数方法论本身由市值规则驱动，并非对商业模式的判断。",
+      "对学习者的提示：Anthropic 此前已披露 IPO 定价区间 70–78 美元、募资最高约 643.5 亿美元。成分股身份意味着季度数字会被大量被动持有人翻阅，而不是只被关注 AI 的人阅读。"
+    ],
+    "highlights": [
+      "Anthropic 入选、CoreWeave 退出",
+      "被动基金被动持有带来机械买盘",
+      "算力卖方与模型卖方的价值位置互换"
+    ]
+  },
+  {
+    "id": "2026-12-13-ai2-molmo-3-spatial-vision",
+    "date": "2026-12-13",
+    "category": "产品发布",
+    "title": "Ai2 发布 Molmo 3：4B/8B 开源 3D 空间理解",
+    "summary": "艾伦人工智能研究所发布 Molmo 3，提供 40 亿与 80 亿参数两个版本，把开源 3D 空间理解能力带进紧凑视觉模型。",
+    "source": "The Decoder",
+    "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+    "tags": [
+      "多模态",
+      "开源",
+      "3D空间理解",
+      "端侧"
+    ],
+    "body": [
+      "艾伦人工智能研究所（Ai2）发布 Molmo 3，提供 40 亿与 80 亿参数两个版本，把开源 3D 空间理解能力带进紧凑视觉模型。",
+      "小模型做 3D 空间推理是真正的短板：识别画面里有什么在小尺寸上已基本解决，但判断物体彼此之间以及与相机的相对位置并非如此——前者能写图片说明，后者才敢指导机器人伸手取货，或判断裂纹在管道前还是后。",
+      "关键在 4B 与 8B 这个尺寸：它们能跑在手机、头显、工业相机这类真实存在的硬件上，而往返调用前沿模型要么太慢要么根本做不到；叠加开放许可证，不能把图片传给第三方的场景（多数工业与医疗影像）也在覆盖范围内。",
+      "学习提示：首轮报道未给出基准分数与许可证条款，Ai2 的惯例是随模型卡和权重一并发布，用前先看这两份。4B/8B 更适合作为本地空间理解前处理，把推理留给云端。"
+    ],
+    "highlights": [
+      "4B 与 8B 两个尺寸，提供开源 3D 空间理解",
+      "可跑在手机、头显、工业相机等端侧硬件",
+      "开源许可覆盖工业与医疗影像场景"
+    ]
+  },
+  {
+    "id": "2026-12-13-fireworks-forge-cyber-1-open-source",
+    "date": "2026-12-13",
+    "category": "产品发布",
+    "title": "Fireworks AI 发布开源安全模型 Forge-Cyber-1",
+    "summary": "Fireworks AI 发布开源网络安全模型 Forge-Cyber-1，据其 CEO 公布的说法，达到前沿模型水平而成本约为 4%。",
+    "source": "X（Gavin Baker）",
+    "url": "https://x.com/GavinSBaker/status/2131751414070419816",
+    "tags": [
+      "网络安全",
+      "开源模型",
+      "推理成本"
+    ],
+    "body": [
+      "Fireworks AI 发布开源安全模型 Forge-Cyber-1，据 CEO Gavin Baker 在 X 上的说法，该模型达到前沿水平的表现而成本只有 4%。",
+      "定位是网络安全专用的开源模型。核心卖点在于把安全任务的单位成本压到前沿模型的零头，使防守方在告警分诊、检测规则生成、样本分析这类高频调用上能够规模化投入，而不是被 token 账单卡住。",
+      "开源发布也意味着社区可以审计它在真实攻防场景中的失败模式，而不是只能通过 API 以黑盒方式使用。",
+      "学习提示：目前公开信息主要来自高管的一条 X 帖子，模型卡、评测细节与权重许可尚需以 Fireworks 官方发布为准。对做安全自动化的团队，值得先在小规模数据集上验证误报率再决定是否接入。"
+    ],
+    "highlights": [
+      "开源的网络安全专用模型",
+      "达到前沿水平表现，成本约为 4%",
+      "当前信息源为高管公告，细节待官方确认"
+    ]
+  },
+  {
+    "id": "2026-12-13-baidu-paddleocr-vl-1-8",
+    "date": "2026-12-13",
+    "category": "产品发布",
+    "title": "百度开源 PaddleOCR-VL-1.8：0.9B 文档理解模型",
+    "summary": "百度开源 PaddleOCR-VL-1.8，模型规模 0.9B，主打文档图像理解，被描述为在文档阅读任务上明显超过同尺寸对手。",
+    "source": "X（Vaibhav Sisinty）",
+    "url": "https://x.com/VaibhavSisinty/status/2131788713151926443",
+    "tags": [
+      "百度",
+      "文档解析",
+      "开源",
+      "小模型"
+    ],
+    "body": [
+      "百度开源 PaddleOCR-VL-1.8，模型规模 0.9B，主打文档图像理解，被描述为在文档阅读任务上表现明显超过同尺寸对手。",
+      "0.9B 的意义在于部署成本：单卡甚至高显存边缘设备即可完成推理，不必把含身份证、发票、合同的图片上传到云端 API。",
+      "文档解析是 OCR 之后更长的链路——版面还原、表格结构、阅读顺序、多语言混排。参数极小的模型能做到什么程度，取决于它在这几个环节上如何取舍。",
+      "学习提示：PaddleOCR-VL 系列此前版本已在开源社区积累不少工程实践，新版可直接替换管线中的版面理解环节。建议先拿自己业务里最难的样本集（双栏、跨页表格、手写批注）做一次回归对比，再决定是否替换现网方案。"
+    ],
+    "highlights": [
+      "0.9B 参数，适合边缘部署与隐私敏感场景",
+      "面向文档图像理解，可替换 OCR 后半段管线",
+      "建议用业务真实难样本做回归对比"
+    ]
+  },
+  {
+    "id": "2026-12-13-ace-music-v1-flash-open-source",
+    "date": "2026-12-13",
+    "category": "产品发布",
+    "title": "ACE-Music 开源 V1-Flash 音乐模型",
+    "summary": "ACE-Music 开源 V1-Flash，这是 ACE Music v1 的开源版本，后者一个月前曾登顶 Artificial Analysis 音乐榜单。",
+    "source": "Hugging Face",
+    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+    "tags": [
+      "音乐生成",
+      "开源模型",
+      "本地部署"
+    ],
+    "body": [
+      "ACE-Music 开源 V1-Flash，这是 ACE Music v1 的开源版本，而后者在一个月前曾登顶 Artificial Analysis 音乐榜单第一。",
+      "Flash 版把门槛压到 8GB 显存即可本地运行，意味着文本生成音乐不再必须走付费云 API。",
+      "音乐模型开源此前相当少见：版权方与训练数据来源的顾虑让这一品类长期封闭，开源版本实际上把风格模仿与生成质量一并放到了社区监督之下。",
+      "学习提示：8GB 显存的本地运行意味着消费级显卡即可试玩，不必等 API 额度。上手时先固定种子与提示词做 A/B，评估重点应放在结构稳定性和人声可用性，而不是单次听感惊艳。"
+    ],
+    "highlights": [
+      "开源音乐模型，可在本地运行",
+      "8GB 显存门槛，消费级显卡即可试",
+      "源自曾登顶 Artificial Analysis 榜首的 v1"
+    ]
+  },
+  {
+    "id": "2026-12-13-openai-math-12-manuscripts-abc-riemann",
+    "date": "2026-12-13",
+    "category": "研究前沿",
+    "title": "OpenAI 发布 12 篇数学手稿：宣称证明 abc 猜想",
+    "summary": "OpenAI 在 openai/math 仓库新增 12 篇手稿及 Lean 形式化代码，宣称给出扩展黎曼猜想、abc 猜想与 Schanuel 猜想的证明。",
+    "source": "GitHub（openai/math）",
+    "url": "https://github.com/openai/math",
+    "tags": [
+      "数学证明",
+      "形式化验证",
+      "Lean",
+      "OpenAI"
+    ],
+    "body": [
+      "OpenAI 在其 openai/math 仓库中新增 12 篇数学手稿及配套的 Lean 形式化代码，宣称给出扩展黎曼猜想、abc 猜想与 Schanuel 猜想的证明。",
+      "OpenAI Frontiers 负责人 Dan Roberts 将这次更新形容为一次「transcendent update」。仓库里同时放出了论文与形式化证明，MIT 的数学页面也已挂出扩展黎曼猜想通过 Lean 检查的说明。",
+      "需要保持清醒：这些论文尚未经过同行评审，也没有被独立验证。形式化检查通过只能说明证明在 Lean 的逻辑里成立，并不等于数学界已经接受它。",
+      "学习提示：想跟进这条，直接看 openai/math 仓库里的原始手稿与 Lean 文件，比看二手报道更有价值。形式化验证正在成为数学 AI 的新门槛，读不懂 Lean 也没关系，先看它给出的定理陈述与归纳结构。"
+    ],
+    "highlights": [
+      "12 篇手稿加 Lean 形式化，宣称覆盖三大猜想",
+      "MIT 数学页面已挂出扩展黎曼猜想的形式化说明",
+      "未经同行评审，需按未验证结论对待"
+    ]
+  },
+  {
+    "id": "2026-12-13-perplexity-multiagent-parallel-agents",
+    "date": "2026-12-13",
+    "category": "产品发布",
+    "title": "Perplexity 上线 Multiagent 模式：并行专职智能体",
+    "summary": "Perplexity 创始人确认推出 Multiagent 模式，可把一次复杂请求拆分给并行的专职智能体分头处理后再汇总。",
+    "source": "X（Aravind Srinivas）",
+    "url": "https://x.com/AravSrinivas/status/2131877805571092747",
+    "tags": [
+      "智能体",
+      "多智能体",
+      "Perplexity"
+    ],
+    "body": [
+      "Perplexity 创始人 Aravind Srinivas 在 X 上确认，Perplexity 推出 Multiagent 模式，可把一次复杂请求拆分给并行的专职智能体分头处理。",
+      "与常见的多智能体框架不同，这类产品级集成把并行分工做成了默认开箱能力：用户提一次问题，系统内部按任务性质分派给若干专门角色，再把结果汇总回来。",
+      "真正的收益在于上下文不必全量复制到每个环节——拆分意味着每个子任务只携带自己需要的片段，也把失败隔离在单个分支内，不会拖垮整体。",
+      "学习提示：这类模式对提示设计的要求是「先拆得对，再并得齐」。评估时不要只看最终答案质量，要看拆分工件是否稳定、单个分支失败时系统如何降级，这两点决定它能否进生产。"
+    ],
+    "highlights": [
+      "Perplexity 产品级多智能体模式开箱可用",
+      "并行专职智能体拆分单次复杂请求",
+      "评估重点在拆分稳定性与分支失败降级"
+    ]
+  },
+  {
+    "id": "2026-12-13-china-126k-blackwell-gpu-estimate",
+    "date": "2026-12-13",
+    "category": "行业动态",
+    "title": "估算：中国可调用约 12.6 万张 Blackwell GPU",
+    "summary": "独立研究者估算中国运营商目前可访问约 12.6 万张混合数据中心 Blackwell GPU，与英伟达停止对华销售 H200 的口径形成张力。",
+    "source": "X（Deedy Das）",
+    "url": "https://x.com/deedydas/status/2131873029315825947",
+    "tags": [
+      "英伟达",
+      "芯片管制",
+      "算力",
+      "国产模型"
+    ],
+    "body": [
+      "独立研究者 Deedy Das 在 X 上估算，中国运营商目前可访问约 12.6 万张混合数据中心 Blackwell GPU，Reddit 社区随即展开「中国究竟怎么拿到先进 AI 芯片」的讨论。",
+      "该数字与此前公开报道存在张力：多家渠道称英伟达已停止向中国销售 H200，并强化整机所有权与定期抽检措施以防转售流失。",
+      "估算与官方口径的差距，正是出口管制效果评估的核心争议点——它影响后续管制强度，也影响国产模型训练所面临的真实算力约束。",
+      "学习提示：这类估算来自公开产能、走私查获与电力机房规模的反推，误差可能很大，引用时务必标注「估算」而非事实。做算力分析时，应把它当作区间上限而不是精确值。"
+    ],
+    "highlights": [
+      "估算中国可访问约 12.6 万张 Blackwell GPU",
+      "与英伟达停售 H200 的官方口径存在张力",
+      "属反推估算，误差可能很大"
+    ]
+  },
+  {
+    "id": "2026-12-13-expedia-langsmith-agent-evaluation",
+    "date": "2026-12-13",
+    "category": "行业动态",
+    "title": "Expedia 用 LangSmith 统一智能体评估流程",
+    "summary": "Expedia Group 介绍其智能体评估体系：以 LangSmith 承载数据集、实验与反馈，评估器只写一次即可本地、CI 与线上复用。",
+    "source": "LangChain Blog",
+    "url": "https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group",
+    "tags": [
+      "智能体评估",
+      "LangSmith",
+      "工程实践"
+    ],
+    "body": [
+      "Expedia Group 在 LangChain 博客中介绍其智能体产品评估体系：以 LangSmith 承载数据集、实验与反馈，贯穿从产品需求到线上监控的完整生命周期。",
+      "关键设计是评估器只写一次，就写成普通函数，既能在开发者本地运行，也能在每次 pull request 的 CI 里执行，还能对线上抽样流量跑同一套逻辑。",
+      "这解决的是智能体团队的老问题：离线指标与线上表现长期脱节，而且每次改提示词或换模型都要重写一遍评估逻辑，评估成本高到没人愿意做。",
+      "学习提示：值得借鉴的是「评估器即普通函数」这个抽象——先在本地跑通，再挂 CI，最后接线上采样，三步顺序比一上来就搭平台更现实。做智能体项目时，评估集最好在写第一版提示时就同步建起来。"
+    ],
+    "highlights": [
+      "评估器写成普通函数，本地、CI、线上复用",
+      "LangSmith 承载数据集、实验与反馈全链路",
+      "先本地、再 CI、最后线上采样的三步顺序"
+    ]
+  },
+  {
     "id": "2026-12-12-openai-gpt-6-3-astra-audio-video-persistent",
     "date": "2026-12-12",
     "category": "产品发布",
