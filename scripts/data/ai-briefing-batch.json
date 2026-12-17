@@ -1,5 +1,265 @@
 [
   {
+    "id": "2026-12-17-google-gemini-titanium-cyber-model",
+    "date": "2026-12-17",
+    "category": "产品发布",
+    "title": "谷歌发布 Gemini Titanium 前沿网络安全模型",
+    "summary": "谷歌 DeepMind 推出首个前沿网络安全专用模型，覆盖漏洞发现、利用验证、渗透测试与修复；48 小时内五支研究团队用它报告了 100 多个零日漏洞。",
+    "source": "Google DeepMind 官方博客",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "tags": [
+      "网络安全",
+      "谷歌DeepMind",
+      "零日漏洞",
+      "前沿模型"
+    ],
+    "body": [
+      "谷歌 DeepMind 发布 Gemini Titanium，这是首个面向前沿网络防御的专用模型，覆盖漏洞发现、利用验证、渗透测试、补丁生成、恶意软件逆向、安全运营与 AI 红队测试。它不面向普通用户开放，而是通过全新推出的 Fairwind Beacon 层级提供给通过审核的合作方，该层级要求额外审查并配备 Fairwind 计划中最严格的安全控制。输入 token 定价每百万 6 美元，输出 token 每百万 30 美元。",
+      "Chrome 安全团队用自动漏洞发现与修复智能体 CodeMender 在 Chromium 的多进程 C++ 代码库上测试 Titanium：它发现的已验证漏洞数量是同级竞品模型的 5 倍，并跨组件发现了 140 个此前未知的漏洞；在超过 97% 的测试用例中，其生成的补丁质量优于其他主流模型。Chrome 团队 2026 年的漏洞修补流水线已落地 2000 多项安全修复。",
+      "Wiz 把 Titanium 放进自家 AI 渗透测试工具 Red Agent，在授权环境中它从一条 JavaScript 文件里的隐藏路径出发，经内部代理白名单绕过拿到未授权云访问，单次运行 15 分钟完成，而此前 370 多个智能体小时颗粒无收。Mandiant 咨询团队在含 37 个漏洞的 9 台电脑多域测试网中不到两小时跑通全部已知提权路径，字节级重建程序准确率 99.05%，此前模型不足 1%。",
+      "更惊人的是早期测试计划：谷歌把模型交给五支顶尖安全研究团队 48 小时，结果它们用 Titanium 报告了 100 多个互联网关键系统零日漏洞，全部进入负责任披露流程。对学习者的启示是，模型能力评测正从「答题」转向「真实攻防」，而双用途能力的准入门槛正被 Fairwind Beacon 这类分级机制重新定义——想在安全领域用前沿模型，绕不开审核通道。"
+    ],
+    "highlights": [
+      "48 小时内五支研究团队报告 100+ 零日漏洞",
+      "在 Chromium 代码库中发现 140 个未知漏洞，验证漏洞数是同级 5 倍",
+      "定价每百万输入 6 美元 / 输出 30 美元，仅对审核合作方开放"
+    ]
+  },
+  {
+    "id": "2026-12-17-google-gemini-live-1-duplex-1",
+    "date": "2026-12-17",
+    "category": "产品发布",
+    "title": "谷歌发布 Gemini Live 1 与全双工模型",
+    "summary": "Gemini Live Duplex 1 是谷歌首个全双工模型，可同时看、听、说；Live 1 面向全球规模生产环境，支持 70 多种语言与 2000 多个音色。",
+    "source": "Google DeepMind 官方博客",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "tags": [
+      "谷歌DeepMind",
+      "语音模型",
+      "全双工",
+      "实时多模态"
+    ],
+    "body": [
+      "谷歌发布 Gemini Live 1 与 Gemini Live Duplex 1，两者共用一套升级后的低延迟音视频对话底座，均继承自 Gemini 4 Live，强化了实时视频与屏幕理解，语音表现力也更自然。命名沿用 Gemini Transcribe 1 开启的新体系，标志谷歌音频模型进入新阶段。两款模型均已在 Google AI Studio 上线，可通过 Live Interactions API 调用。",
+      "Gemini Live Duplex 1 是谷歌首个全双工模型，能同时看、听、说，不再受「你说完我再答」的轮次限制：它会主动倾听、发出「嗯哼」「对」这类简短回应，在合适的空档插话，也能在对方说错时中途打断或提出反对意见。目前主要针对英语优化，同时支持 2000 多个音色。",
+      "Gemini Live 1 则是生产级实时对话模型的下一代，服务于全球规模的语音智能体，支持 70 多种语言与 2000 多个音色，多语言任务完成能力与思考时多步工具调用的连贯性都有提升。在 Artificial Analysis 语音到语音指数上，Duplex 1 总榜第一，Live 1 升至第三；两者同时登顶 Hume Real World VoiceEQ 榜首，并刷新「对话质量 vs 任务完成度」帕累托前沿。",
+      "两个模型均支持隐式上下文缓存，缓存输入 token 享受 95% 折扣，适合长轮次语音智能体会话降低成本。给开发者的提示是：实时语音智能体的竞争点正从「能不能说话」转向「能否被自然打断」，打断策略与延迟对真实体验的影响，已经超过音色本身。"
+    ],
+    "highlights": [
+      "Artificial Analysis 语音到语音指数总榜第一，Live 1 第三",
+      "支持 70+ 语言、2000+ 音色，Duplex 1 可同时看听说",
+      "隐式上下文缓存输入 token 折扣 95%"
+    ]
+  },
+  {
+    "id": "2026-12-17-meta-muse-video-2-image-2",
+    "date": "2026-12-17",
+    "category": "产品发布",
+    "title": "Meta 发布新一代 Muse 视频与图像模型",
+    "summary": "Muse Video 2 与 Muse Image 2 进入 Meta Model API，支持 4 到 30 秒音视频同步生成并可续写，前者定价每秒 0.08 美元。",
+    "source": "Meta AI 官方博客",
+    "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+    "tags": [
+      "Meta",
+      "视频生成",
+      "图像生成",
+      "多模态"
+    ],
+    "body": [
+      "Meta 推出下一代视频生成模型 Muse Video 2 与图像生成模型 Muse Image 2，并同步接入 Meta Model API，开发者可直接调用。Muse Video 2 支持生成 4 到 30 秒的音视频同步片段，并可基于已有视频续写后续段落，保持角色动作、场景风格与音频的连续性。",
+      "Muse Image 2 强化了图像生成与编辑能力，既可用文本与参考图生成肖像、商品图与海报，也能在视频特定时间戳上修改关键帧。Meta 表示这两个模型的能力还会陆续进入 Instagram、Edits 与 WhatsApp。",
+      "定价方面，Muse Video 2 为每秒 0.08 美元（输入与输出视频合并计费），Muse Image 2 为每张 0.01 美元。官方同时强调，Muse 与 Meta AI 生成的图片和视频都会嵌入 Content Seal 隐形水印，用于标识 AI 生成内容。",
+      "值得注意的是官方给出的接入姿势：鼓励把生成能力当成「创作智能体」的技能来用，可以直接下发「读取 muse-video-2-guide.md 并为我做一部 45 秒黑色电影短片，逐镜头延展」这类自然语言指令。对学习者而言，这意味着视频生成正从「一次性出片」转向「可被智能体编排的连续产线」，续写与关键帧编辑能力比单次画质更值得练。"
+    ],
+    "highlights": [
+      "4-30 秒音视频同步生成，可续写保持角色与风格连续",
+      "Muse Video 2 定价每秒 0.08 美元，Muse Image 2 每张 0.01 美元",
+      "全部生成内容嵌入 Content Seal 隐形水印"
+    ]
+  },
+  {
+    "id": "2026-12-17-perplexity-hydra-1-flash-open-weight",
+    "date": "2026-12-17",
+    "category": "技术突破",
+    "title": "Perplexity 开源 321B 多智能体研究模型",
+    "summary": "321B 参数 MoE 开放权重模型，基于 GLM-5.3-Flash 用 12000 个沙箱、1000 张 GB300 做了约 2120 亿 token 的异步多智能体强化学习。",
+    "source": "Perplexity / Hugging Face",
+    "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+    "tags": [
+      "开放权重",
+      "多智能体",
+      "强化学习",
+      "Perplexity"
+    ],
+    "body": [
+      "Perplexity 发布开放权重研究模型 Hydra 1 Flash：总参数 321B 的 MoE 架构，每层 288 个专家、每 token 激活 8 个，基座是智谱 GLM-5.3-Flash，以 MIT 许可发布合并后的 FP8-GPTQ 量化权重。它专为「单智能体或多智能体协同做网络研究」设计，同伴共享同一套策略权重，在 JavaScript 沙箱里执行搜索与代码，并通过共享留言板异步协调。",
+      "训练方式是纯强化学习后训练，没有对智能体之间的消息做监督：使用 rank-32 LoRA、CISPO（top-k 分数居中）、混合思考预算训练，以及关键路径延迟与工具成本整形。规模上共消耗约 2120 亿训练 token，跑在 12000 个沙箱与 1000 张英伟达 GB300 上，耗时约 5 天。",
+      "效果的关键是「多智能体可扩展」。在 WANDR 基准上，单智能体 Hydra 相比同思考强度的 GLM-5.3-Flash 提升超过 35 个百分点，超过 Claude Sonnet 5.5，并在更低单任务成本下追平 Claude Opus 5.5；把队伍从 K=1 扩到 K=4，high 档平均奖励从 65.5% 升到 80.6%，而建模延迟从 97 分钟降到 69.3 分钟，并可零样本外推到 K=8 与 K=16。",
+      "Vals AI 在外部框架下独立评测：Legal Research Bench v2 上 Hydra 是开放权重模型第一名（截至 2026 年 12 月 16 日），以 0.09 美元成本达到 55.77% 准确率，而基座模型要花 0.23 美元才到 47.60%；Finance Agent v2.1 上为 63.52%（0.06 美元），同样接近前沿。工程上它提供 Rust harness 与 CLI，也可用 vLLM、SGLang 加载本地权重。"
+    ],
+    "highlights": [
+      "WANDR 上 K=1→K=4 平均奖励 65.5%→80.6%，延迟反降至 69.3 分钟",
+      "Legal Research Bench v2 开放权重模型第一，0.09 美元达 55.77%",
+      "2120 亿 token / 12000 沙箱 / 1000 张 GB300 训约 5 天"
+    ]
+  },
+  {
+    "id": "2026-12-17-langchain-raven-1-trajectory-model",
+    "date": "2026-12-17",
+    "category": "技术突破",
+    "title": "LangChain 发布智能体轨迹评估模型 raven-1",
+    "summary": "raven-1 可评估百万 token 级智能体会话轨迹，每请求 0.00075 美元，准确率约为 Opus 5.5 的 90% 而成本低约 450 倍。",
+    "source": "LangChain 官方博客",
+    "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+    "tags": [
+      "智能体评估",
+      "LangChain",
+      "可观测性",
+      "轨迹模型"
+    ],
+    "body": [
+      "LangChain 发布一种新型模型 raven-1，专门用于评估智能体轨迹（trajectory），而不是单轮问答。智能体是非确定性的，生产环境里数百万次运行的轨迹才是真实行为记录；长任务轨迹动辄几十万 token，用前沿大模型逐条评估成本和时延都吃不消，多数团队只能抽样，其余线上流量无人检查。",
+      "raven-1 把轨迹评测的成本压到可以「全量跑」的程度：每次请求 0.00075 美元，外加每百万输入 token 0.0025 美元，超出 20 万 token 的部分按标准价 2 折计费。官方称其准确率约等于 Opus 5.5 的 90%，而成本低约 450 倍，与最新决策类模型相比在同等价格下准确率更优。",
+      "相比通用决策模型把轨迹当成扁平文本、截断后丢掉关键信息，raven-1 支持跨越数百万 token 的轨迹分析，能一次回答多个评估问题，并返回证据片段（evidence spans），可直接跳转到支撑结论的具体消息与工具调用。",
+      "落地建议很直接：可以用它持续回答「用户是否已经不耐烦」「智能体是否陷入死循环」「工具失败后是否成功恢复」这类问题，而不必担心抽样偏差。发布初期在 LangSmith Online Evaluators 与 OpenRouter（System One API）上免费可用，适合想给多智能体系统装上回归测试与线上监控的团队。"
+    ],
+    "highlights": [
+      "每请求 0.00075 美元 + 每百万输入 token 0.0025 美元",
+      "准确率约为 Opus 5.5 的 90%，成本低约 450 倍",
+      "返回证据片段，可直接定位到具体消息与工具调用"
+    ]
+  },
+  {
+    "id": "2026-12-17-google-ftc-1-billion-coppa-settlement",
+    "date": "2026-12-17",
+    "category": "政策法规",
+    "title": "谷歌与 FTC 达成 10 亿美元儿童隐私和解",
+    "summary": "FTC 指控谷歌未经家长同意默认向 13 岁以下儿童开启 Gemini，这是 COPPA 规则下史上最高金额和解；学校与家长将可关闭搜索 AI 功能。",
+    "source": "美国联邦贸易委员会 FTC",
+    "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+    "tags": [
+      "政策监管",
+      "FTC",
+      "COPPA",
+      "谷歌"
+    ],
+    "body": [
+      "美国联邦贸易委员会宣布谷歌将支付 10 亿美元，以了结针对其违反《儿童在线隐私保护法》（COPPA）的指控。指控核心是谷歌在未充分告知家长、未取得可验证家长同意的情况下，默认向 13 岁以下儿童开启 Gemini 聊天机器人，并把 Gemini 能力嵌入 Google 搜索。这笔罚金是 COPPA 规则项下迄今金额最高的和解。",
+      "FTC 消费者保护局局长 Christopher Mufarrige 表示：「家长而不是科技公司，才有权决定孩子何时、如何与强大的新技术互动。」起诉书称，谷歌在争夺尚未被同行覆盖的儿童用户市场时，于 2025 年 5 月把与青少年版本相同的 Gemini 聊天机器人直接推给 13 岁以下儿童，没有加入额外防护措施，且无视内部员工警告，一度背离了自己「等开发出适合 13 岁以下儿童的版本并取得家长同意后再上线」的计划。",
+      "和解同时改变了产品形态：谷歌将允许学校管理员选择不含 AI Overviews、AI Mode 与 Lens 的搜索版本，家长也将获得类似选项。据多家媒体报道，该选项面向所有学校免费提供。",
+      "对行业的影响有两点：其一，「默认开启」成为合规红线——把高敏感度的 AI 能力默认推给儿童却不给家长退出口，已被认定为欺骗性做法；其二，10 亿美元的量级意味着大型平台在儿童数据上的合规成本正在被重新定价，做面向未成年人产品或进入教育场景的团队，需要提前把家长同意机制与开关功能设计进产品。"
+    ],
+    "highlights": [
+      "COPPA 规则项下史上最高金额和解",
+      "学校管理员与家长可选择不含 AI Overviews 的搜索版本",
+      "指控核心：未经家长同意默认向 13 岁以下儿童开启 Gemini"
+    ]
+  },
+  {
+    "id": "2026-12-17-openai-credit-line-banks-resistance",
+    "date": "2026-12-17",
+    "category": "行业动态",
+    "title": "路透：OpenAI 扩大信贷额度遭部分银行抵制",
+    "summary": "OpenAI 为 IPO 前铺垫寻求扩大数十亿美元循环信贷，但部分银行担心其盈利周期太长而拒绝参与；该额度 7 月已增至约 52 亿美元。",
+    "source": "路透社（Reuters）",
+    "url": "https://www.investing.com/news/economy-news/exclusiveopenai-faces-resistance-from-banks-in-bid-for-additional-credit-sources-say-5090475",
+    "tags": [
+      "融资",
+      "OpenAI",
+      "IPO",
+      "AI资本开支"
+    ],
+    "body": [
+      "路透社独家报道，OpenAI 在计划 IPO 之际寻求扩大其数十亿美元规模的循环信贷额度，但遭到部分银行抵制。据两位知情人士称，OpenAI 近几周接触多家银行，希望在 3 月获得的现有循环信贷额度上进一步扩容——该额度到 7 月已增长到约 52 亿美元。",
+      "银行方面的顾虑集中在风险敞口：投资人对那些盈利路径漫长的人工智能公司正变得谨慎，不愿在此时加大对 OpenAI 的暴露。OpenAI 及其数据中心伙伴甲骨文与软银一直是投资者对盈利能力、现金流与债务可持续性担忧的中心，而这些担忧在秋季已重挫 AI 股票与债券价格，抹去纳斯达克 2026 年的全部涨幅。",
+      "银行参与这类循环额度通常动机明确：争夺 IPO 承销团席位。竞争对手 Anthropic 就是在 9 月（11 月 IPO 前）拿到 150 亿美元循环信贷额度，参与银行同时也是那笔创纪录发行的承销商。OpenAI 去年 11 月以 1.25 万亿美元估值募资约 110 亿美元。",
+      "现金消耗数据解释了银行为何谨慎：据 The Information 报道，OpenAI 2026 年预计烧掉 450 亿美元现金，远高于此前 250 亿美元的预测，2027 年还将再烧 400 亿美元。OpenAI、摩根大通、高盛拒绝置评，摩根士丹利与花旗未即时回应。对关注 AI 泡沫的读者来说，这是一条明确信号：基础设施投入仍在加速，但一级市场信贷已经开始挑客户。"
+    ],
+    "highlights": [
+      "现有循环信贷额度 7 月已增至约 52 亿美元",
+      "对照组：Anthropic 9 月拿到 150 亿美元额度用于 IPO",
+      "OpenAI 2026 年预计烧掉 450 亿美元现金"
+    ]
+  },
+  {
+    "id": "2026-12-17-replit-acquires-cline-coding-agent",
+    "date": "2026-12-17",
+    "category": "行业动态",
+    "title": "Replit 收购开源编码智能体 Cline",
+    "summary": "Replit 收购下载量超 1500 万的开源编码智能体 Cline，全队即刻加入；Cline 将于 2027 年 1 月 15 日停止账号注册与积分服务。",
+    "source": "PR Newswire / Replit",
+    "url": "https://www.prnewswire.com/news-releases/replit-acquires-cline-to-accelerate-enterprise-ai-software-development-302968607.html",
+    "tags": [
+      "并购",
+      "编码智能体",
+      "Replit",
+      "开源"
+    ],
+    "body": [
+      "Replit 宣布收购开源 AI 编码智能体 Cline 背后的公司，这是其第四笔、也是规模最大的一笔收购。Cline 由 Saoud Rizwan 于 2024 年创立，是最早一批为开放权重模型开发智能体框架的团队之一，软件累计下载量超过 1500 万，日活用户超 10 万，工程团队客户包括三星、SAP 与甲骨文。",
+      "交易之后，Cline 整个团队将立即加入 Replit，成员来自亚马逊、HashiCorp、Salesforce 与 Snowflake 等公司。Cline 的投资方包括 Emergence Capital 与 Pace Capital。Cline 方面表示将停止新账号注册，并将于 2027 年 1 月 15 日终止其积分与 ClinePass 服务。",
+      "Replit 总裁 Michele Catasta 表示，Cline 的本地化部署技术能与企业自有云平台互补，让企业更能控制智能体在哪里运行、用哪些模型驱动。公司称其已被 86% 的《财富》500 强企业团队使用，另有 Atlassian、Databricks、安永、普华永道与维萨等客户；单一部门开始使用后，业务量平均六个月翻倍、十二个月增长超过 400%。",
+      "对开发者的信号有两层：其一，开源编码智能体正从「个人工具」变成大平台的基础设施资产，开源项目的生存模式越来越依赖被收购或被平台化；其二，Cline 停服的时间线提醒团队注意开源项目的服务连续性风险，尤其是把生产工作流绑定在某个开源智能体上的工程团队，最好提前准备迁移路径。"
+    ],
+    "highlights": [
+      "Replit 史上最大收购，约 1.1 亿美元、人均约 650 万美元",
+      "Cline 下载量超 1500 万，日活超 10 万",
+      "Cline 将于 2027 年 1 月 15 日停掉积分与 ClinePass 服务"
+    ]
+  },
+  {
+    "id": "2026-12-17-cognition-acquires-zellic-v12",
+    "date": "2026-12-17",
+    "category": "行业动态",
+    "title": "Cognition 收购 Zellic 与 V12",
+    "summary": "Cognition 收购安全研究公司 Zellic 及其自主安全系统 V12，能力将并入 Devin Security；Zellic 曾以 250 万美元拿下史上最高 AI 智能体漏洞赏金。",
+    "source": "Cognition 官方博客",
+    "url": "https://cognition.com/blog/zellic-joining-cognition",
+    "tags": [
+      "并购",
+      "网络安全",
+      "智能体安全",
+      "Cognition"
+    ],
+    "body": [
+      "Cognition 宣布收购安全研究公司 Zellic 及其自主安全系统 V12。Zellic 由世界顶尖的竞技黑客创立，两名 Cognition 最早期的工程师就来自 Zellic 团队，其中一人参加过拿下 2020、2021、2023 年世界第一并夺得今年 DEF CON CTF 冠军的 perfect blue 战队。",
+      "Zellic 过去五年主要在加密领域作业——那里有数十亿美元利益与国家级攻击者，仅今年黑客得手金额就超过 50 亿美元。其战果包括：Telegram 上线应用内消息后不到 24 小时就找到远程代码执行并绕过补丁；攻破 Signal 的安全飞地并提取私钥；在微软为 Edge 专门打造的解释器里找到 23 个远程代码执行漏洞；多次发现 Linux 内核本地提权。",
+      "最引人注目的是漏洞赏金纪录：Zellic 以完全自主的方式发现一个危及 1 亿美元以上用户资金的关键漏洞，拿到 250 万美元——这是迄今支付给 AI 智能体的最高赏金。此外他们还在 Sui 与 Aptos 共用的字节码验证器上发现影响数十亿美元资产的漏洞，并在过去六个月内向包括 Linux 内核、Cloudflare、Signal 与 GitHub 在内的 100 多家机构披露漏洞。",
+      "V12 源自 Zellic 的 DARPA AI 网络挑战研究，被定位为当前最强的自主漏洞研究智能体之一，这些能力将注入 Devin Security 与 Devin Red Teaming。Cognition 的判断是：未来 6 到 12 个月每家公司最紧迫的威胁就是网络安全——因为恶意智能体集群正在持续攻击每一个端点与系统。"
+    ],
+    "highlights": [
+      "250 万美元：史上最高 AI 智能体漏洞赏金",
+      "攻破 Signal 安全飞地并提取私钥、23 个 Edge 解释器 RCE",
+      "能力将并入 Devin Security 与 Devin Red Teaming"
+    ]
+  },
+  {
+    "id": "2026-12-17-xingyao-tongxie-human-interaction-funding",
+    "date": "2026-12-17",
+    "category": "行业动态",
+    "title": "清华团队创办星曜同谐完成两轮数亿元融资",
+    "summary": "星曜同谐由清华学者冯瑶、刘淼于 2026 年 6 月创立，专注人本交互基座模型，蓝驰创投与蚂蚁集团领投，顺为资本连续超额加注。",
+    "source": "DoNews",
+    "url": "https://www.donews.com/news/detail/8/6802356.html",
+    "tags": [
+      "融资",
+      "人机交互",
+      "清华",
+      "创业公司"
+    ],
+    "body": [
+      "2026 年 12 月，北京星曜同谐科技有限公司宣布完成天使轮与天使+轮两轮融资，累计金额数亿元人民币。公司由清华学者冯瑶与刘淼于 2026 年 6 月联合创立，专注研发人本交互基座模型。",
+      "该模型的技术路线是实时感知视线、表情、动作与语气，理解用户情绪与意图，让物理世界中的人机交互更自然、分寸更得当。与多数以文本或屏幕为交互载体的模型不同，它把「非语言信号」当作一等输入。",
+      "本轮融资由蓝驰创投与蚂蚁集团领投，顺为资本连续超额加注，国开金融、中关村科学城基金等机构参与。资金将用于模型研发与人本数据引擎的规模化训练。",
+      "值得关注的是团队背景与节奏：从 6 月成立到 12 月完成两轮，迭代速度相当快；顺为资本在天使与天使+轮连续加注，反映的是对「多模态感知加具身交互」方向在 2026 年下半年升温的判断。对关注落地的人机交互团队来说，这类基座模型是否开放、标注数据如何获取，将直接决定它在产品中的可用性。"
+    ],
+    "highlights": [
+      "天使轮 + 天使+轮累计数亿元人民币",
+      "蓝驰创投、蚂蚁集团领投，顺为资本连续超额加注",
+      "以视线、表情、动作、语气为实时输入的人本交互基座"
+    ]
+  },
+  {
     "id": "2026-12-16-deepmind-lyria-4-music-model",
     "date": "2026-12-16",
     "category": "产品发布",
@@ -12906,107 +13166,6 @@
     "highlights": [
       "Claude密码学逆向分析证实：NIST ECDSA种子来自CSPRNG而非NSA后门",
       "AI首次在密码学逆向工程领域产出有价值新发现，AI辅助安全研究范式获验证"
-    ]
-  },
-  {
-    "id": "2026-10-16-google-willow-magic-state-cultivation-40x-error-reduction",
-    "date": "2026-10-16",
-    "category": "技术突破",
-    "title": "谷歌Willow量子芯片突破：魔法态培育技术让错误率降低40倍",
-    "summary": "谷歌量子AI团队10月16日在《科学》发表论文，Willow处理器上验证\"魔法态培育\"技术，将错误率降低约40倍，T态保真度达99.99%，突破量子计算核心资源瓶颈。",
-    "source": "财联社 / Investing.com",
-    "url": "https://www.cls.cn/detail/2506312",
-    "tags": [
-      "谷歌",
-      "量子计算",
-      "Willow",
-      "技术突破"
-    ],
-    "body": [
-      "谷歌量子AI团队于2026年10月16日在《科学》期刊发表论文，公布Willow量子处理器的关键技术突破：成功实证\"魔法态培育\"（magic state cultivation）方案，将错误率降低约40倍，T态（用于通用容错量子计算的关键资源）保真度达99.99%。",
-      "量子计算要实现容错通用计算，必须高质量制备魔法态，但传统方案资源开销巨大，是当前量子计算走向规模化的核心瓶颈之一。Willow团队通过新方案，将魔法态培育的资源消耗大幅降低，且仍需更大规模实验验证。",
-      "谷歌量子AI负责人Hartmut Neven评论称，这项突破是向实用化容错量子计算迈出的关键一步。业界普遍认为，T态保真度99.99%意味着量子纠错在硬件层面已接近工程化门槛，有望在未来3-5年内支撑百万比特级容错量子计算。",
-      "对AI学习者：量子计算与AI的结合正在从概念走向工程化，魔法态是实现大规模量子机器学习的关键资源。建议关注谷歌后续公开的Willow硬件白皮书，以及量子机器学习库（如TensorFlow Quantum）的更新。"
-    ],
-    "highlights": [
-      "Willow处理器魔法态培育技术让错误率降低40倍，T态保真度达99.99%",
-      "突破量子计算核心资源瓶颈，容错量子计算距离工程化再进一步"
-    ]
-  },
-  {
-    "id": "2026-10-16-nvidia-rtx-spark-laptop-launch-dlss5-2x",
-    "date": "2026-10-16",
-    "category": "产品发布",
-    "title": "英伟达RTX Spark笔记本今日正式开售，DLSS 5新模型速度翻倍",
-    "summary": "英伟达RTX Spark笔记本10月16日全球开售，同步推出DLSS 5新模型（速度翻倍）、两款Nemotron 3.5 Bolt端侧模型（74B A9B / E4B），支持130+加速应用。",
-    "source": "NVIDIA Blog / Shattered.io",
-    "url": "https://shattered.io/nvidia-rtx-spark-launch-week-dlss-5-2026/",
-    "tags": [
-      "英伟达",
-      "RTX Spark",
-      "DLSS 5",
-      "Nemotron"
-    ],
-    "body": [
-      "英伟达RTX Spark笔记本于2026年10月16日全球正式开售，作为面向端侧AI工作负载的高显存PC/笔记本新品类，标志英伟达从云端算力向消费级本地AI推理的关键延伸。华硕ProArt等首发合作伙伴已公布具体规格。",
-      "首发周英伟达同步推出四块拼图：DLSS 5新模型（基于3D引导神经渲染，在NBA 2K27中首发，速度较原版DLSS 5翻倍，1440p帧率最高提升1.4倍）；两款Nemotron 3.5 Bolt端侧模型（74B A9B + E4B）；Broadcast 2.3（新增离线处理、Studio Voice配置和MCP server）；以及Adobe/ComfyUI/Blender等130+应用的加速支持。",
-      "DLSS 5采用预测式+生成式混合渲染，英伟达官方称其为\"图形的GPT时刻\"。RTX Spark笔记本强调本地运行大语言模型而非依赖云端，74B A9B MoE模型仅需24GB显存即可在RTX Spark硬件上本地运行，覆盖编程、研究、监控等长时任务。",
-      "对开发者：RTX Spark的端侧AI推理能力意味着开发者可考虑在PC本地运行74B级模型进行代码辅助和研究摘要，延迟和隐私优势明显；关注llama.cpp、Ollama、vLLM、LM Studio对74B A9B的兼容性。"
-    ],
-    "highlights": [
-      "RTX Spark笔记本10月16日全球开售，130+应用加速支持",
-      "DLSS 5新模型速度翻倍，74B Nemotron 3.5 Bolt端侧可本地运行"
-    ]
-  },
-  {
-    "id": "2026-10-16-tsinghua-qiu-chengtong-math-ai-alliance",
-    "date": "2026-10-16",
-    "category": "研究前沿",
-    "title": "丘成桐领衔数学AI实验室联盟在清华成立，直面中外大模型差距",
-    "summary": "2026年10月16日，丘成桐数学与人工智能实验室联盟在清华大学成立，丘成桐、席南华、何旭华、田野等数学家出席并回应AI对数学的冲击。",
-    "source": "清华大学官网 / 搜狐科技",
-    "url": "https://www.tsinghua.edu.cn/info/1182/128741.htm",
-    "tags": [
-      "清华",
-      "丘成桐",
-      "数学AI",
-      "实验室联盟"
-    ],
-    "body": [
-      "2026年10月16日，丘成桐数学与人工智能实验室联盟在清华大学正式成立。丘成桐、席南华、何旭华、田野等顶尖数学家在清华求真书院公开回应外界对AI与数学关系的疑问，指出当前大模型在最前沿科学研究方面的训练远远不够，AI需不停学习、提升能力，\"给它的问题越多，吸收越多，迭代越快\"。",
-      "丘成桐将当前阶段称为\"最兴奋的时代，也是最危险的时代\"——AI在数学证明和探索中展现强大能力，但也存在幻觉与不可靠性。联盟的成立旨在建立数学家与AI研究者的深度协作机制，推动数学AI领域的基础研究和人才培养。",
-      "联盟的成立背景包括：9月OpenAI在第二个千禧年大奖难题上取得重大进展，Meta Muse Spark协作发表6篇数学论文；中国在大模型数学能力上与国际前沿存在差距，亟需数学界主动介入AI研究。",
-      "对AI学习者：数学AI联盟的成立意味着AI for Math正在从科技公司主导走向学术机构深度参与；建议关注清华数学科学研究中心后续公开的研究课题、研讨会和学生招募计划，特别是机器证明、自动推理等方向。"
-    ],
-    "highlights": [
-      "丘成桐、席南华、何旭华、田野等数学家领衔，10月16日清华成立",
-      "直面中外大模型数学能力差距，推动数学家+AI研究者深度协作"
-    ]
-  },
-  {
-    "id": "2026-10-16-anthropic-metr-employee-level-access-third-party-audit",
-    "date": "2026-10-16",
-    "category": "政策法规",
-    "title": "Anthropic向METR开放员工级访问权限，独立评估可公开发布",
-    "summary": "Anthropic 10月15日发文向METR开放员工级内部访问权限（含硬件、办公空间、内部工具），并放弃对评估结果的审查权；马斯克表示SpaceX或将效仿启动外部安全评估。",
-    "source": "Investing.com / 搜狐科技",
-    "url": "https://hk.investing.com/news/stock-market-news/article-93CH-1701580",
-    "tags": [
-      "Anthropic",
-      "METR",
-      "AI安全",
-      "第三方评估"
-    ],
-    "body": [
-      "Anthropic于2026年10月15日发文，宣布向AI安全评估机构METR提供员工级内部访问权限——6名METR员工可获得公司硬件、办公空间和内部工具的访问权，访问级别大致相当于Anthropic自身风险评估团队的资源。METR将独立评估Anthropic的风险、事件和实践，并公开发布报告。",
-      "关键创新：Anthropic放弃了审查评估结果的权利——METR发布的任何报告无需Anthropic事先批准。这是前沿AI公司首次在第三方安全评估上完全放弃编辑权，被视为AI安全透明化的标志性举措。",
-      "马斯克随后在X上发文表示SpaceX或将效仿Anthropic启动类似的外部安全评估。METR同期还提出一项更激进的建议：派小组进驻前沿AI公司数星期至数月，在公司装置上查数据、私下访问员工，公开评估公司对自家AI代理的安全监督能力。",
-      "对AI安全研究者和开发者：这是AI安全评估模式的范式转变——从公司自查走向完全独立第三方评估，Anthropic放弃审查权是关键。建议关注METR后续的评估报告和具体方法论，以及其他前沿AI公司是否跟进。"
-    ],
-    "highlights": [
-      "Anthropic放弃对METR评估结果的审查权，首次完全独立第三方AI安全评估",
-      "METR员工获Anthropic内部员工级访问权限，可独立发布报告",
-      "马斯克表示SpaceX或将效仿启动外部安全评估"
     ]
   }
 ]
