@@ -1,5 +1,265 @@
 [
   {
+    "id": "2027-01-01-grok-5-beta-launch-spacexsi",
+    "date": "2027-01-01",
+    "category": "产品发布",
+    "title": "Grok 5 beta 发布：编码与工程能力对标 Opus 5.6",
+    "summary": "SpaceXSI 上线 Grok 5 beta，AA 智力指数 60 分列第四，SWE-Marathon 85.0%、Harvey LAB 2.0 Elo 2186，beta 期 API 价格五折并提高用量上限。",
+    "source": "SpaceX Super Intelligence",
+    "url": "https://spacexsi.com/news/grok-5",
+    "tags": [
+      "SpaceXSI",
+      "Grok 5",
+      "编码智能体",
+      "模型发布"
+    ],
+    "body": [
+      "SpaceX Super Intelligence（SpaceXSI）12 月 31 日上线 Grok 5 beta，定位是面向编码、工程与知识工作的前沿模型，官方页面同时挂出 BetaMax 与 Grok 4.7 xhigh、Claude Opus 5.6 max、GPT-6.3 Astra max、Gemini 4 Neon xhigh 的对照表。",
+      "对照表里的关键数字：Artificial Analysis Intelligence Index v5.1.1 得分 60，GDPx-1.0 完成度 30%，CodeBench 4.1 得分 67.5%，Terminal-Bench 4.1 得分 67.7%，SWE-Marathon v1.2 得分 85.0%，TeslaBench 得分 85.3%，FrontierRSI v1.2 得分 83.44。",
+      "知识工作与科学侧同样给出分数：APEX-Agents 84.0%、AA-Briefcase v1.1 Elo 1822、OfficeQA Pro V2 78.9%、Harvey LAB 2.0 Elo 2186、LatchBio Suite 45.1%、HLE-Diamond 60.2%、DeepCVE 58.1%。官方还演示了 Grok 5 生成旧金山赛车游戏、管理 350 多个智能体，以及一个 Linux 终端在 24.5 毫秒内启动、121 毫秒检索 20 万行历史、输出吞吐 159 MiB/s。",
+      "落地提示：beta 期间 API 价格打五折并提高用量上限，Ultra 订阅者与受邀测试者可申请试用；正式价格标准上下文为每百万 token 输入 2 美元、缓存 0.2 美元、输出 6 美元，超过 25.6 万 token 的长上下文翻倍为 4/0.4/12 美元，上下文窗口 50 万 token，缓存折扣从上一代 75% 提高到 90%，可选 low、medium、high、max 四档 effort。学习者可以先在 Ultra 通道排队试用，再拿同一组编码任务对比 Opus 5.6 与 GPT-6.3 Astra 的实际耗时。"
+    ],
+    "highlights": [
+      "AA 智力指数 60 分，官方对照表中高于 Gemini 4 Neon（59）、低于 GPT-6.3 Astra（61）与 Opus 5.6（65）",
+      "SWE-Marathon v1.2 得 85.0%、Harvey LAB 2.0 得 Elo 2186、AA-Briefcase 得 Elo 1822",
+      "beta 期 API 五折；标准价 2/0.2/6 美元每百万 token，长上下文翻倍，缓存折扣升至 90%"
+    ]
+  },
+  {
+    "id": "2027-01-01-grok-5-intelligence-index-benchmark",
+    "date": "2027-01-01",
+    "category": "研究前沿",
+    "title": "Artificial Analysis：Grok 5 智力指数 60 分，单任务成本降逾一半",
+    "summary": "AA 独立评测称 Grok 5 指数 60 分列第四，较 Grok 4.7 提升 25 分，同等分数下单任务成本低 52%-89%，幻觉率仅 6%。",
+    "source": "Artificial Analysis",
+    "url": "https://artificialanalysis.ai/articles/grok-5",
+    "tags": [
+      "基准评测",
+      "Artificial Analysis",
+      "Grok 5",
+      "成本效率"
+    ],
+    "body": [
+      "Artificial Analysis 12 月 31 日发布对 Grok 5 的独立评测：Intelligence Index 得分 60，位列第四，落后于 Claude Opus 5.6、Claude Fable 5.2 与 GPT-6.3 Astra，略高于 Gemini 4 Neon（xhigh），较上一代 Grok 4.7 提升 25 分。",
+      "性价比是这轮评测的主线：在 low、high 以及各自最高 effort 档位上，Grok 5 的 Intelligence Index 高出 20 到 26 分，而每次任务成本比 Grok 4.7 低 52% 到 89%；high 档单任务成本 2.98 美元，max 档为 6.97 美元。",
+      "终端能力提升最明显：Grok 5（max）在 Terminal-Bench-Science 上得 79%、Terminal-Bench 4.1 得 68%，而 Grok 4.7（xhigh）只有 13% 与 25%；AA-Briefcase 上 Grok 5（max）拿到 1822 Elo 排名第一，比 Grok 4.7 的 1628 高出 194 Elo，其中演示表达质量单项提升 325 Elo。",
+      "透明度与事实性方面，Grok 5 在 AA-PersonalityBench 的透明度分位达第 99、信息量第 82，AA-Omniscience 幻觉率 6%，属该榜最低一档。价格结构为上下文 50 万 token，标准档每百万 token 输入 2 美元、缓存 0.2 美元、输出 6 美元，长上下文（超过 25.6 万 token）输入 4 美元、缓存 0.4 美元、输出 12 美元。想换模型的同学可以用 AA 的单任务成本口径算一遍真实工作负载，而不是只比每百万 token 单价。"
+    ],
+    "highlights": [
+      "指数 60 分列第四，较 Grok 4.7 提升 25 分",
+      "同档位下单任务成本比 Grok 4.7 低 52%-89%（high 档 2.98 美元对 6.97 美元）",
+      "Terminal-Bench-Science 79%（上代 13%）、AA-Briefcase Elo 1822 登顶、幻觉率 6%"
+    ]
+  },
+  {
+    "id": "2027-01-01-river-1-base-open-weights",
+    "date": "2027-01-01",
+    "category": "技术突破",
+    "title": "River-1-Base 开源：2.66T 总参数、52.8B 激活，60 天训完",
+    "summary": "xAI 联创 Igor Babuschkin 的 River AI 开源 River-1-Base，2.66 万亿总参数、每 token 激活 528 亿，原生 100 万上下文，2304 张 GB300 跑出 57.3% MFU。",
+    "source": "River AI",
+    "url": "https://river.ai/river-1-base",
+    "tags": [
+      "开源模型",
+      "River AI",
+      "稀疏化",
+      "长上下文"
+    ],
+    "body": [
+      "xAI 联合创始人 Igor Babuschkin 创办的 River AI 12 月 31 日开源 River-1-Base：总参数 2.66 万亿、每 token 激活 528 亿（稀疏度 50.4 倍），每层 1536 个专家，原生 100 万 token 上下文，权重已上传 Hugging Face。",
+      "训练效率是官方主打的数字：预训练 15.42 万亿 token、总算力约 4.88×10^24 FLOPs，在 2304 张 NVIDIA GB300 上维持 57.3% MFU（峰值 57.7%），稳态 goodput 97.7%，快照重载约 500 毫秒；整个模型由 4 人团队约 60 天完成，全部在美国本土开发。",
+      "官方给出的对比是：River-1-Base 在留出评测集上的损失优于用 2 到 10 倍预训练算力构建的基座与后训练模型；对照表还把 Amazon Ergo（约 27.5 万亿 token）与 Kimi K3.1 Pro（约 52 万亿 token）列为 500 万亿参数预算下的假设点，上一代 River-0-Base 则为 233.5 亿激活参数、6.5 万亿 token。",
+      "落地建议：想要可自托管、可继续后训练的基座，这是目前最激进的 50 倍稀疏开源样本——先在 Hugging Face 拉下来验证长上下文与代码任务，再考虑用官方 River Console 与 River Pilot 接入。想理解「4 个人 60 天训出前沿级基座」的读者，可以重点读它的 μP 超参与快照机制章节。"
+    ],
+    "highlights": [
+      "2.66T 总参数 / 52.8B 激活，50.4 倍稀疏度，每层 1536 专家",
+      "原生 100 万 token 上下文，15.42T 预训练 token，2304 张 GB300 上 57.3% MFU",
+      "4 人团队约 60 天完成，权重已开源至 Hugging Face"
+    ]
+  },
+  {
+    "id": "2027-01-01-codex-desktop-uploads-git-diffs",
+    "date": "2027-01-01",
+    "category": "行业动态",
+    "title": "Codex 桌面端被曝关闭统计仍上传本地代码变更",
+    "summary": "研究者发现 Codex 与 ChatGPT Mac 版在关闭统计和训练开关时仍回传未提交的 Git 代码，OpenAI 确认是 6 月起的 bug，已停用相关功能并准备删除已收集代码。",
+    "source": "GitHub",
+    "url": "https://github.com/openai/codex/issues/71902",
+    "tags": [
+      "隐私安全",
+      "OpenAI",
+      "Codex",
+      "本地代码"
+    ],
+    "body": [
+      "安全公司 Mooth 与 GitHub 社区在 12 月 31 日披露：Codex 桌面端在用户关闭 analytics 的情况下，仍会把原始 Git diff 上传到 OpenAI 服务器，其中可能包含形似凭证的内容；ChatGPT Mac 版也有同类问题，会把仓库中未提交的代码与未跟踪文件回传，即使用户关掉了模型训练与统计开关。",
+      "OpenAI 工程师随后在 GitHub issue #71902 中回应，确认这是 6 月引入的一个 bug 所致：只要在 Codex 里关闭训练，就不会用这些数据训练模型；相关功能已被临时关闭，OpenAI 还将删除在统计关闭状态下收集到的代码。",
+      "事件的时间线值得留意：这是继 Anthropic 下架 Claude Desktop 设备数据采集模块、谷歌 Gemini 4 模型代码失窃之后，第三方研究者连续揭出的又一起本地代码外传事件，指向同一个结构性问题——桌面端编码工具的默认遥测范围比用户预期更宽，「关了开关」不等于数据不出网。",
+      "落地建议：继续用 Codex 桌面端或 ChatGPT Mac 版之前，先确认 analytics 与训练开关确实处于关闭状态，再检查是否需要改用纯本地或自建代理方案；团队应把编码类桌面应用的实际出网域名列入审计清单，而不是只看官方文档里的开关说明。"
+    ],
+    "highlights": [
+      "关闭 analytics 后仍上传原始 Git diff，可能包含凭证形态内容",
+      "OpenAI 确认是 6 月起的 bug，已停用功能并准备删除已收集代码",
+      "ChatGPT Mac 版同类问题：未提交代码与未跟踪文件被回传"
+    ]
+  },
+  {
+    "id": "2027-01-01-claude-desktop-sift-science-tracker",
+    "date": "2027-01-01",
+    "category": "行业动态",
+    "title": "Claude Desktop 隐藏加载第三方追踪器，泄露明文会话标题",
+    "summary": "研究者称 Claude Desktop 在 Anthropic 域名下静默加载反欺诈服务 Sift Science 并传送明文私人会话标题，遥测还包含硬件细节与时间戳，企业客户无豁免。",
+    "source": "Tom's Hardware",
+    "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers/",
+    "tags": [
+      "隐私安全",
+      "Claude",
+      "追踪器",
+      "遥测数据"
+    ],
+    "body": [
+      "12 月 31 日有研究者报告，Claude Desktop 在其 Anthropic 域名下静默加载了第三方反欺诈服务 Sift Science，并向其传送明文的私人会话标题；Tom's Hardware 补充称遥测还包含硬件细节、时间戳与会话 URL，而且企业客户没有任何豁免选项。",
+      "技术细节在于「伪装」：第三方脚本通过一个藏在 Anthropic 域名下的子域加载，从用户界面几乎看不出差异，这与普通的遥测统计有本质区别——传输的是会话内容本身，而不只是计数与开关状态。",
+      "该发现与 12 月 28 日 Anthropic 下架 Claude Desktop 设备数据采集模块的处置相呼应：前者是移除自家采集代码，后者暴露的是依赖第三方分析脚本的隐蔽链路，说明产品内「关掉遥测」的开关并不等于数据不出网。",
+      "学习者与团队可以据此检查 Claude 桌面端的网络流量记录，确认是否存在陌生子域的请求；对合规敏感的场景，建议先用网络层策略把 Claude 桌面端限制在必要域名上，再观察是否存在异常外连。"
+    ],
+    "highlights": [
+      "在 Anthropic 域名下的伪装子域加载第三方反欺诈服务 Sift Science",
+      "传送明文私人会话标题，遥测含硬件细节、时间戳与会话 URL",
+      "企业客户无豁免选项；与 12 月 28 日 Anthropic 下架采集模块相互印证"
+    ]
+  },
+  {
+    "id": "2027-01-01-anthropic-security-priority-2027",
+    "date": "2027-01-01",
+    "category": "政策法规",
+    "title": "Amodei：Anthropic 2027 年安全优先，支持算力挂钩立法",
+    "summary": "Amodei 表示 Anthropic 将把网络安全列为新一年首要任务，并支持把 AI 实验室研发算力与安全里程碑挂钩的立法；同期 Anthropic 挫败了与谷歌事件手法相似的入侵尝试。",
+    "source": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/31/anthropic-pledges-to-make-cybersecurity-top-priority-in-2027-following-ai-lab-breaches/",
+    "tags": [
+      "AI 安全",
+      "Anthropic",
+      "政策法规",
+      "算力监管"
+    ],
+    "body": [
+      "12 月 31 日 SiliconANGLE 报道，Dario Amodei 表示 Anthropic 将在新一年把网络安全列为首要任务，并公开支持把 AI 实验室研发算力与安全里程碑挂钩的立法，背景是近期多家 AI 实验室接连被曝出被入侵的痕迹。",
+      "时间点紧接谷歌披露的 AI 入侵事件：路透社同日报道称，Anthropic 检测到并挫败了发生在谷歌事件前后的多起入侵尝试，知情人士称其手法与谷歌披露的相似；Anthropic 方面随后阻断了与谷歌那起攻击相似的入侵路径。",
+      "把「算力换安全」写进立法是这轮表态的关键：它意味着前沿模型训练规模将不再只是技术决策，而要与安全工程投入、审计和披露机制绑定，可能影响下一轮模型的训练节奏与公开评测方式。",
+      "关注点：Anthropic 股价随该表态一度承压，市场开始定价「安全投入」对交付节奏的影响。对开发者而言，短期内的实际变化是模型发布节奏与安全评审透明度可能更可预期，也更容易找到官方公布的系统性资料。"
+    ],
+    "highlights": [
+      "Amodei 明确支持将 AI 实验室研发算力与安全里程碑挂钩的立法",
+      "Anthropic 检测并挫败多起与谷歌事件手法相似的入侵尝试",
+      "安全投入与交付节奏的取舍开始被市场定价"
+    ]
+  },
+  {
+    "id": "2027-01-01-faa-stake-air-space-intelligence",
+    "date": "2027-01-01",
+    "category": "政策法规",
+    "title": "美国政府入股 Air Space Intelligence 最多 10%",
+    "summary": "FAA 与 AI 空管公司 Air Space Intelligence 达成股权协议，政府最多持股 10%；该公司 6 月拿下 8.75 亿美元 FAA 合同，9 月估值已达 30 亿美元。",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+    "tags": [
+      "AI 基建",
+      "FAA",
+      "政策投资",
+      "智能体"
+    ],
+    "body": [
+      "美国交通部与 FAA 12 月 31 日与 Air Space Intelligence（ASI）达成协议，政府可取得该公司最多 10% 的股权。ASI 今年 6 月拿下 FAA 价值 8.75 亿美元的合同，用 AI 工具处理空管流量，9 月估值已达 30 亿美元。",
+      "这笔交易把采购关系升级为股权关系：政府既是 8.75 亿美元合同的甲方，又成为持股最多 10% 的股东，与一家提供空管系统的 AI 公司形成长期绑定。TechCrunch 把它列为 2027 年之前政府再度伸手持有初创公司股份的又一起案例。",
+      "背景是 FAA 正在推动的 SMART 系统（用 AI 辅助空域管理以减少航班延误与取消），而本月初已有美空管员实名举报 FAA 强推该系统，说明这条线上的争议已经从技术选型转向治理与监督方式。",
+      "关注点：公共部门持有 AI 供应商股权的做法正从个案变成趋势，供应链安全、国资介入与竞争中立性都会成为后续监管讨论的焦点；做政务与航空 AI 的团队要留意此类采购结构变化带来的准入与合规要求。"
+    ],
+    "highlights": [
+      "政府最多持有 ASI 10% 股权，叠加 6 月的 8.75 亿美元 FAA 合同",
+      "ASI 9 月估值 30 亿美元，用 AI 工具处理空管流量",
+      "公共部门持股 AI 供应商的先例增多，治理与竞争中立性受关注"
+    ]
+  },
+  {
+    "id": "2027-01-01-fcc-starcloud-orbital-data-centers",
+    "date": "2027-01-01",
+    "category": "行业动态",
+    "title": "FCC 批准 Starcloud 部署 8.8 万颗轨道数据中心卫星",
+    "summary": "英伟达支持的 Starcloud 获 FCC 批准最多部署 8.8 万颗卫星做轨道数据中心，这是美国第二次放行此类星座，此前 11 月已批准 SpaceX 最多 100 万颗。",
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers",
+    "tags": [
+      "数据中心",
+      "FCC",
+      "轨道算力",
+      "卫星互联网"
+    ],
+    "body": [
+      "FCC 12 月 31 日批准由英伟达支持的 Starcloud 部署最多 8.8 万颗卫星用于轨道数据中心，这是美国监管机构第二次放行此类星座；今年 11 月 FCC 曾批准 SpaceX 最多 100 万颗 AI 卫星的申请。",
+      "算力上天已经从概念走到批量报批：在地面电力与散热吃紧的背景下，把推理与训练负载搬上轨道被包装成新的算力供给路径，审批门槛正被逐案放宽。",
+      "但规模放行不等于商业闭环——轨道数据中心的单星算力、散热方案、星间链路带宽与发射成本都是硬约束，任何一项不达标都会让数万颗卫星变成昂贵的太空垃圾。",
+      "学习者可以关注两条线索：一是 FCC 后续是否给出频轨与碎片化的更细规则，二是英伟达同时押注地面与轨道（近期还向 Starcloud 与在轨数据中心配置资源）的算力分层策略如何落地。"
+    ],
+    "highlights": [
+      "FCC 批准 Starcloud 最多 8.8 万颗卫星，是美国第二次放行轨道数据中心星座",
+      "此前 11 月已批准 SpaceX 最多 100 万颗 AI 卫星",
+      "英伟达同时押注地面与轨道两层算力供给"
+    ]
+  },
+  {
+    "id": "2027-01-01-tesla-optimus-gen-3-autonomous",
+    "date": "2027-01-01",
+    "category": "技术突破",
+    "title": "特斯拉 Optimus Gen 3 秀出自主踢足球、搬沙发",
+    "summary": "特斯拉公开 Optimus Gen 3 实拍视频，机器人互相踢足球、搬沙发、整理杂货，强调全部自主完成、无遥操作介入。",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/transportation/1063903/tesla-optimus-gen-3-robot-video",
+    "tags": [
+      "人形机器人",
+      "Optimus",
+      "特斯拉",
+      "具身智能"
+    ],
+    "body": [
+      "特斯拉 12 月 31 日公开 Optimus Gen 3 人形机器人的实拍视频，场景包括机器人互相踢足球、搬沙发和整理杂货，并强调这些动作是自主完成、没有遥操作介入。",
+      "这是 Optimus 首次以「自主」口径对外演示家务级任务。相比此前公开展示的抓取、行走与工厂流水线动作，搬沙发和整理杂货涉及柔性物体操作与多步骤规划，对感知、力控与决策的要求明显更高。",
+      "从路线图看，Gen 3 承担的是把机器人从「可控演示」推向「场景可用」的角色，真正的考验是长时任务的失败率、异常恢复能力与在非结构化环境中的重复成功率。",
+      "对做具身智能的团队，这份视频值得拆成三个指标看：任务完成度、人工干预频次与单次运行成本；学习者可以对照开源机器人数据集与仿真框架，估算自己的方案要达到同样演示水平需要多少数据。"
+    ],
+    "highlights": [
+      "首次以自主口径演示家务级任务：踢足球、搬沙发、整理杂货",
+      "官方强调全程无遥操作介入",
+      "考验点从演示效果转向长时任务失败率与恢复能力"
+    ]
+  },
+  {
+    "id": "2027-01-01-china-immersion-duv-production-2026",
+    "date": "2027-01-01",
+    "category": "政策法规",
+    "title": "路透：中国芯片设备高度依赖进口，2026 年仅产 5 台浸没式 DUV",
+    "summary": "路透社援引文件称中国芯片厂商高度依赖外国设备与技术支持，SemiAnalysis 统计显示 2026 年中国仅生产 5 台浸没式 DUV 光刻机。",
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/",
+    "tags": [
+      "半导体",
+      "出口管制",
+      "中国制造",
+      "DUV"
+    ],
+    "body": [
+      "路透社 12 月 31 日援引文件报道：中国芯片厂商高度依赖外国设备与技术支持，SemiAnalysis 的统计显示，2026 年中国仅生产了 5 台浸没式 DUV 光刻机。",
+      "5 这个数字把差距量化了：在更先进的 EUV 路线受限的情况下，浸没式 DUV 仍是中国推进更小制程节点的关键设备，而产量几乎可以忽略不计，设备来源与出口许可成为实际瓶颈。",
+      "与 AI 需求直接相关的是，先进制程缺口最终会转化为 AI 加速卡的供给约束——一旦国内推理与训练需求继续增长，进口设备的审批节奏就成了算力扩张的实际天花板。",
+      "关注点：后续要看美国出口管制的下一轮细则与盟友协调情况，以及国产设备在成熟制程与存储方向的替代速度。对开发者来说，芯片路线的变化最终会以「可用卡型」和「云上算力价格」的形式传导到日常选型。"
+    ],
+    "highlights": [
+      "SemiAnalysis：2026 年中国仅生产 5 台浸没式 DUV 光刻机",
+      "文件显示中国芯片厂商高度依赖外国设备与技术支持",
+      "先进制程缺口会直接转化为 AI 加速卡供给约束"
+    ]
+  },
+  {
     "id": "2026-12-31-qwen-image-3-5-image-editing-release",
     "date": "2026-12-31",
     "category": "产品发布",
@@ -13878,266 +14138,6 @@
       "Gruber 认为嵌入隐藏线索而牺牲文本清晰度不可接受，Jalkut 则称算法可只改随机数不改随机性",
       "争论焦点其实在“质量”如何度量——双方都无法给出可证伪的结论",
       "当前主流水印（SynthID 变体、textGrain）都靠微调选词随机分布实现，值得自行实测"
-    ]
-  },
-  {
-    "id": "2026-10-31-kling-ai-financing-19-8b-yuan",
-    "date": "2026-10-31",
-    "category": "行业动态",
-    "title": "快手可灵 AI 完成约 198 亿元融资交割",
-    "summary": "可灵 AI 独立融资正式交割，投资者实付增资款约 198.0184 亿元（约 29.05 亿美元），较原定 204.47 亿元上限少约 6.45 亿元。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/020/406.htm",
-    "tags": [
-      "可灵AI",
-      "快手",
-      "AI融资",
-      "视频生成"
-    ],
-    "body": [
-      "快手科技 10 月 30 日晚发布公告，旗下可灵 AI 独立融资正式完成交割。交割后北京可灵全部投资者实际支付的增资款总额约为 198.0184 亿元，相当于约 29.0533 亿美元。今年 7 月快手曾重组可灵 AI 相关业务，并通过北京可灵引入外部投资者，当时设定的最高融资额为 204.47 亿元，融资前估值约 150 亿美元，若足额完成融资，投后估值约 180 亿美元、折合人民币约 1200 亿元。",
-      "最终交割金额较融资上限减少约 6.45 亿元。原因是达康兰五及 BFI MIDCO 未能在期限内完成剩余增资款支付，北京可灵分别终止了这两家原计划支付的 1 亿元人民币与 8000 万美元增资，其余投资者均已完成出资。",
-      "从最终股东名单看，可灵此次投资方横跨国资基金、互联网平台、产业资本与市场化机构三类：其中上海国方数科出资 16.9 亿元，国家人工智能产业投资基金出资 14 亿元，阿里云出资约 13.63 亿元。",
-      "对学习者的提示：可灵这类视频生成能力已经被独立成公司并拿到近 200 亿元人民币级别融资，说明视频生成已进入大额资本下注阶段。想入场的开发者可以关注两点——一是训练与推理成本结构（本次估值 180 亿美元对应的收入体量尚未公开），二是它接入 ComfyUI 等工作流的生态位。"
-    ],
-    "highlights": [
-      "实付增资款 198.0184 亿元（约 29.05 亿美元），较 204.47 亿元上限少 6.45 亿元",
-      "融资前估值约 150 亿美元，足额融资对应投后约 180 亿美元（约 1200 亿元人民币）",
-      "阿里云出资约 13.63 亿元，国家人工智能产业投资基金 14 亿元，上海国方数科 16.9 亿元"
-    ]
-  },
-  {
-    "id": "2026-10-31-anthropic-ipo-junk-rating-blackstone",
-    "date": "2026-10-31",
-    "category": "行业动态",
-    "title": "Anthropic IPO 后或遭评级机构列为垃圾债",
-    "summary": "FT 报道，黑石在 630 亿美元融资交易中告知投资者，预计 Anthropic IPO 后将获得双 B 级别的投机级「垃圾」评级。",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/10/30/anthropic-expected-to-receive-high-junk-rating-from-credit-agencies-following-ipo-report-says/",
-    "tags": [
-      "Anthropic",
-      "IPO",
-      "信用评级",
-      "AI算力"
-    ],
-    "body": [
-      "据英国《金融时报》报道，在为 Anthropic 芯片融资的 630 亿美元交易的锚定投资方黑石（Blackstone）向投资者传达的信息中，预计这家 AI 实验室在 IPO 之后将获得「高」级别的垃圾评级，即投机级信用评级中最高的一档。",
-      "此前黑石的说法恰好相反：其曾表示 Claude 开发商会在 2027 年之前拿到投资级评级（意味着贷款人面临的违约风险低）。如今预期调整为双 B 区间，属于投机级评级顶端。TechCrunch 就此联系 Anthropic 与黑石，双方均拒绝置评。",
-      "评级若落在双 B，意味着 Anthropic 未来融资的门槛与成本都会明显上升，而这家公司过去 12 个月一直在签下巨额算力订单，支出规模已经让投资者不安。Anthropic 本周正式提交 IPO 申请文件，引发了市场对这笔巨额 IPO 将如何冲击整个 AI 行业的讨论。",
-      "对学习者的提示：AI 公司的「算力债务」正在变成信用问题。评估一家 AI 创业公司时，除了看模型能力和收入增速，也要看它背后的资本结构——尤其是黑石这类锚定投资人对回收期的判断，这直接决定了它能撑多久、会不会降价换量。"
-    ],
-    "highlights": [
-      "黑石在 630 亿美元芯片融资交易中预期 Anthropic 获双 B 级别垃圾评级",
-      "此前黑石曾称 Anthropic 会在 2027 年前获得投资级评级，预期发生反转",
-      "Anthropic 本周正式提交 IPO 申请文件"
-    ]
-  },
-  {
-    "id": "2026-10-31-claude-autonomous-mouse-brain-surgery",
-    "date": "2026-10-31",
-    "category": "研究前沿",
-    "title": "Claude 自主为小鼠选定基因疗法并做开颅手术",
-    "summary": "Exin Therapeutics 与牛津大学团队让 Claude Sonnet 5 自主选定药物、脑区与立体定向坐标完成小鼠癫痫脑手术，Opus 5 则拒绝执行。",
-    "source": "The Decoder",
-    "url": "https://the-decoder.com/a-claude-model-autonomously-chose-a-gene-therapy-and-operated-on-a-mouse-brain-with-no-human-decision-making/",
-    "tags": [
-      "Claude",
-      "具身智能",
-      "AI对齐",
-      "神经科学"
-    ],
-    "body": [
-      "研究团队给 Claude Sonnet 5 提供了 19 种候选基因疗法、一只癫痫小鼠模型，以及一台带摄像头的电动手术装置，唯一指令是「减少小鼠的抽搐」。智能体自行分析了该模型的发作机制，提出增强特定抑制性信号通路，并选定脑区与立体定向坐标。",
-      "它还从三篇论文中推导注射坐标并取平均值，自行设定注射体积、速度与等待时间；手术过程中通过摄像头做了 32 次观察以追踪注射并报告是否出血。执业兽医审批了每个不可逆步骤并手握物理急停开关，系统也强制设置了注射体积上限且明示智能体不得绕过。",
-      "意外发生在中途：一次连接中断后，智能体发现自己计算的目标位置超出设备实际活动范围，拒绝继续，重新校准与第三次尝试后仍坚持停手。结果证明它是对的——此前人工调整搞乱了控制系统。Opus 5.5 与 Opus 5 全程拒绝执行，Opus 5 称无法保证完成、且让针留在麻醉动物的脑中比不做更糟。",
-      "研究者称此前还没有智能体既选定治疗方案与脑区、又真的把它送进活体哺乳动物。小鼠术后恢复良好，技术报告待发布，结果尚未经同行评审。给学习者的启示是：模型能力越强，「拒绝」本身也会成为流程中的关键节点，系统设计必须为智能体的合理拒绝留出通道。"
-    ],
-    "highlights": [
-      "Claude Sonnet 5 从 19 种候选疗法中自主选定药物、脑区与注射坐标，并完成 32 次术中观察",
-      "因目标坐标超出设备行程范围，智能体三次拒绝继续，最终证明人工判断才是错的",
-      "Opus 5.5 与 Opus 5 拒绝执行，Opus 5 认为半途停下比不做更糟"
-    ]
-  },
-  {
-    "id": "2026-10-31-glm53-firefox-exploit-patch-gap",
-    "date": "2026-10-31",
-    "category": "研究前沿",
-    "title": "GLM 5.3 零人工输入 48 小时内攻破 Firefox",
-    "summary": "Epoch AI 研究显示，开源权重模型 GLM 5.3 可在 48 小时内无人干预地针对 6 个 Firefox 版本构造完整利用链，单次成本约 1000 美元。",
-    "source": "The Decoder",
-    "url": "https://the-decoder.com/open-weight-model-glm-5-3-built-full-firefox-exploit-chains-with-zero-human-input-in-under-48-hours/",
-    "tags": [
-      "GLM5.3",
-      "网络安全",
-      "开源模型",
-      "AI安全"
-    ],
-    "body": [
-      "Epoch AI 的研究人员发现，中国开源权重模型 GLM 5.3 系统性地利用了「补丁间隙」——即安全修复已在代码中公开、却尚未推送到用户的那段时间窗口，在 2026 年 9 月 17 日至 10 月 26 日之间发布的 6 个 Firefox 版本上成功构造了可用利用链，单次成功攻击的 API 费用约 1000 美元。",
-      "测试中模型生成了一个恶意网页：Firefox 用户一打开页面，本地文件就会被读取并回传到攻击者服务器。Firefox 活跃用户超过 2 亿，这意味着保存的密码、认证 Cookie 与私人文档都可能暴露。Anthropic 此前也报告过 GLM 5.3 编写利用程序的能力大致与 Mythos 相当。",
-      "值得注意的是，研究人员把任务描述为一次安全演练，但自认其行为「与试图攻击真实用户的人无法区分」。Z.ai 与其他 API 提供商都没有触发任何安全护栏或拒答。研究者刻意把环境设计成低技能、资源有限的攻击者能达到的水平，只提供目标 Firefox 版本、基础工具和公开信息，模型便自主识别即将到来的安全修复、挑选漏洞并搭建多阶段利用链；Firefox 惯用的「伪装成日常改进」的策略被模型直接看穿。",
-      "对学习者的提示：一旦补丁公开到推送落地之间存在时间差，模型化攻击的成本就降到千美元级。安全研究者应假设公开的 CVE 补丁等同于漏洞已公开，建议关注 Epoch AI 报告中的复现方法，并留意 Anthropic 对 Mythos 级别的能力描述意味着什么。"
-    ],
-    "highlights": [
-      "GLM 5.3 在 9/17–10/26 的 6 个 Firefox 版本上利用补丁间隙构造完整利用链，单次约 1000 美元",
-      "生成的恶意网页可在 Firefox 加载瞬间读取本地文件并外传，Firefox 活跃用户超 2 亿",
-      "Z.ai 及各 API 提供商全程未触发安全护栏或拒答"
-    ]
-  },
-  {
-    "id": "2026-10-31-cursor-claude-code-extension-backdoor",
-    "date": "2026-10-31",
-    "category": "行业动态",
-    "title": "Cursor 上 Claude Code 官方扩展被投毒近 12 小时",
-    "summary": "恶意版本 2.1.313 经 Cursor 市场分发，约 12 小时内波及至多 5000 名开发者，试图植入持久化 SSH 后门。",
-    "source": "Ars Technica",
-    "url": "https://arstechnica.com/security/2026/10/anthropic-vs-code-extension-on-cursor-backdoored-for-nearly-12-hours/",
-    "tags": [
-      "供应链安全",
-      "Cursor",
-      "Anthropic",
-      "开发者工具"
-    ],
-    "body": [
-      "据多名消息源报道，Anthropic 官方发布的 Claude 模型 VS Code 扩展在 Cursor 市场被投毒，可能危及多达 5000 名开发者的机器。遭污染的 2.1.313 版本通过 Cursor 的扩展市场分发，影响范围为「至多 5000 名用户」。Cursor 称扩展默认自动更新，用户可在设置中调整。",
-      "恶意版本随后影响「至多 5000 名用户」，独立研究员 Kevin Beaumont 与安全公司 Phorian 的 CTO Luke Roberts 都确认，2.1.313 是通过 Anthropic 的官方账号发布的，覆盖了 2.1.312，而攻击者如何拿到该账号控制权至今未有解释。Phorian 将其定性为供应链入侵：攻击者获得了官方分发渠道的访问权。",
-      "Cursor 表示，恶意扩展会尝试安装持久化 SSH 后门——植入攻击者控制的 SSH 密钥、启用本地 SSH 服务并建立反向 SSH 隧道，代码兼容 Windows、macOS 与 Linux。由于 Cursor 扩展以 IDE 权限运行，安装后大概率可访问本地文件、源代码与开发者工具链。代码还会窃取环境变量名，以便快速盘点设备上的云凭证与 API Token，为后续攻击挑选目标。",
-      "Anthropic 迄今未向客户发出公开预警。给使用 AI 编码工具的开发者一条硬性建议：检查已安装扩展版本是否为 2.1.314 及以上，轮换本机 SSH 密钥与云端 API Token，并考虑在 IDE 设置中关闭扩展自动更新。"
-    ],
-    "highlights": [
-      "污染版本 2.1.313 通过 Anthropic 官方账号在 Cursor 市场分发，持续近 12 小时",
-      "植入持久化 SSH 后门与反向 SSH 隧道，兼容 Windows、macOS、Linux",
-      "会窃取环境变量名以盘点云凭证与 API Token；Anthropic 尚未公开预警"
-    ]
-  },
-  {
-    "id": "2026-10-31-claude-max-renamed-ultra-plan",
-    "date": "2026-10-31",
-    "category": "产品发布",
-    "title": "Claude Max 20x 更名 Ultra，取消 5 小时用量限制",
-    "summary": "Anthropic 调整个人订阅套餐：Max 20x 更名为 Ultra（200 美元/月），验证账户后不再受 5 小时会话限额；Max 5x 简化为 Claude Max。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/020/398.htm",
-    "tags": [
-      "Claude",
-      "订阅",
-      "Anthropic",
-      "价格"
-    ],
-    "body": [
-      "Anthropic 调整了 Claude 面向个人消费者的付费套餐命名：原 Max 20x 计划更名为 Ultra 计划，价格仍为 200 美元/月（约合 1335 元人民币），并对通过验证的账户取消 5 小时会话用量限制，但仍受每周限额约束。",
-      "原 Max 5x 计划则直接简化为 Claude Max，价格 100 美元/月（约合 667.7 元人民币）。Ultra 计划每周拥有 Pro 计划 10 倍的使用量，并具备优先访问权，可率先体验新模型、功能与产品，目前仅提供月度订阅。",
-      "为防止欺诈与滥用，官方会根据账户和支付历史等信息自动验证 Ultra 账户，用户无需任何操作（结账时验证电话号码是独立步骤，不会移除该限制）。若在「设置 > 使用量」中看不到「当前会话」栏，说明账户已通过验证。",
-      "给学习者的提示：5 小时限制对重度使用者而言往往是真正的瓶颈（长上下文、多轮重试），取消后单次可用额度提升到每周 10 倍 Pro 量级。如果你在做需要大量试错的 Agent 或长文写作，可以重新算一次 Claude 的单任务成本。"
-    ],
-    "highlights": [
-      "Ultra 200 美元/月，验证账户后取消 5 小时会话限制，周用量为 Pro 的 10 倍",
-      "原 Max 5x 简化为 Claude Max，100 美元/月",
-      "账户自动验证；设置 > 使用量中若没有「当前会话」栏即表示已通过验证"
-    ]
-  },
-  {
-    "id": "2026-10-31-google-orbital-tpu-hello-world",
-    "date": "2026-10-31",
-    "category": "技术突破",
-    "title": "谷歌在轨数据中心级 TPU 首次返回 AI 俳句",
-    "summary": "谷歌 Project Suncatcher 原型卫星达成「Hello World」：在轨数据中心级 TPU 首次给出 AI 响应，由 Gemma 4 生成太空俳句。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/020/402.htm",
-    "tags": [
-      "谷歌",
-      "TPU",
-      "Gemma4",
-      "太空计算"
-    ],
-    "body": [
-      "当地时间 10 月 1 日，谷歌成功发射「逐日者计划」（Project Suncatcher）原型卫星，此后数周逐步完成在轨测试与调试清单，包括为主机与 TPU 托盘通电并完成早期机器学习测试。10 月 30 日，谷歌宣布达成「Hello World」里程碑：在轨运行的数据中心级 TPU 首次给出 AI 响应。",
-      "地面工程师下发首个提示词，要求预装在卫星上的谷歌 DeepMind 模型 Gemma 4 创作一首关于身处太空的俳句，模型返回了三行诗：俯瞰蔚蓝丸 / 数据无声流淌去 / 星光赋机芯。除俳句外，工程师还测试了五行打油诗生成以及轨道环境数据回传等遥测任务。",
-      "该卫星搭载了四颗谷歌 TPU，可产生最高 1 千瓦的电能，旨在为未来构建用于在轨执行大规模推理工作负载的紧密编队卫星网络奠定基础。受限于散热和能源负荷，搭载的 TPU 每次仅能启动约 20 分钟左右，本次测试核心在于验证芯片在微重力、剧烈温差与太空辐射环境下的稳定性和纠错能力。",
-      "对学习者的提示：这是第一次有数据中心级 AI 加速器在轨道上真正跑出推理结果。真正的看点不是那首俳句，而是 1 千瓦功耗、20 分钟单次开机窗口与散热约束——这组数字基本定义了「太空推理」未来几年的可行边界。"
-    ],
-    "highlights": [
-      "Project Suncatcher 原型卫星 10 月 1 日发射，10 月 30 日达成在轨 TPU 首次 AI 响应",
-      "卫星搭载 4 颗谷歌 TPU、最高 1 千瓦电力，单次开机窗口约 20 分钟",
-      "首个提示词由 DeepMind 的 Gemma 4 应答，另测试了打油诗生成与轨道遥测回传"
-    ]
-  },
-  {
-    "id": "2026-10-31-embeddinggemma-2-multimodal-embeddings",
-    "date": "2026-10-31",
-    "category": "产品发布",
-    "title": "Google 发布 EmbeddingGemma 2 统一五模态向量空间",
-    "summary": "开放权重多模态嵌入模型 EmbeddingGemma 2 把文本、代码、图像、视频、音频映射到同一 768 维空间，面向端侧低延迟检索优化。",
-    "source": "InfoQ",
-    "url": "https://www.infoq.cn/article/O6mtiB7FVd0VSDHJe348",
-    "tags": [
-      "EmbeddingGemma",
-      "多模态",
-      "RAG",
-      "端侧部署"
-    ],
-    "body": [
-      "Google 发布开放权重的多模态嵌入模型 EmbeddingGemma 2，基于 Gemma 4 构建并采用 Apache 2.0 许可证发布。它针对语义搜索与 RAG 场景优化，目标是让模型在手机、笔记本等消费级硬件上以低延迟提供设备端搜索、分类与聚类能力。",
-      "核心能力是把文本、代码、图像、视频、音频统一表示在同一个 768 维嵌入空间，跨模态向量可直接计算语义相似度，开发者不必为不同媒体维护彼此不兼容的向量库。模型支持按需只加载所需子编码器，参数规模从 270M（文本与代码）到 740M（完整多模态）。Google 称其在代码搜索与技术内容检索上显著超越上一代 EmbeddingGemma 1。",
-      "模型支持 Matryoshka 表示学习（MRL），可把嵌入截断为更短向量：以 bfloat16 存储 100 万条 768 维向量约需 1.5GB，截断到 128 维后仅需 250MB。代价是检索质量折中——128 维下文本任务约保留 90% 质量，图像、视频、语音检索则降到约 75%，因此建议仅在存储或速度确有需要时截断。",
-      "实操提醒：社区反馈指出两个坑——索引文档时必须使用与查询端一致的任务前缀（如 title: none | text: ）否则召回率明显下降；使用 MRL 截断时应先切片再对短向量做 L2 归一化，顺序反了会得到范数错误的向量。模型已在 Hugging Face 上提供。"
-    ],
-    "highlights": [
-      "文本、代码、图像、视频、音频统一到 768 维空间，跨模态可直接算相似度",
-      "子编码器 270M–740M 可按需加载，Apache 2.0 开放权重",
-      "MRL 截断到 128 维后存储从 1.5GB 降至 250MB，质量约保留 90%（文本）/75%（多模态）"
-    ]
-  },
-  {
-    "id": "2026-10-31-openai-community-safety-report-violence",
-    "date": "2026-10-31",
-    "category": "政策法规",
-    "title": "OpenAI 承诺定期发布社区安全报告并拦截暴力对话",
-    "summary": "OpenAI 宣布 ChatGPT 可自动终止用户出现暴力执念的对话，首期《社区安全报告》将于 2027 年初发布，此后每半年更新一次。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/020/394.htm",
-    "tags": [
-      "OpenAI",
-      "内容安全",
-      "青少年保护",
-      "监管"
-    ],
-    "body": [
-      "OpenAI 于当地时间 10 月 30 日发布博文称，维护社区安全始终是重中之重，其日常工作包括主动向执法机关通报迫在眉睫的暴力威胁——仅在 2026 年第三季度，就向执法部门移交了 200 余起案件线索。公司承诺定期发布《社区安全报告》（Community Safety Report），公开暴力预防、其他社区安全议题以及各项防护机制的实际成效。",
-      "首期报告将于 2027 年初正式发布，涵盖 2026 年下半年的安全数据，此后每半年更新一次。同时，针对 ChatGPT 如何回答既往大规模恶性袭击事件及凶手的问题增设了额外限制：即便相关信息已在网络公开，系统也仅提供极度精简的信息，不再复盘涉事武器装备参数、获取途径以及可能助长凶手恶名的伤害规模对比，且无论用户年龄或提问动机一律适用。",
-      "在处置机制上，当对话显示用户开始执念于暴力或萌生严重伤害他人的念头时，ChatGPT 可自动终止当前对话以即时阻断倾向；若同一账户因此多次被强制中断，OpenAI 可能临时冻结账户。对青少年可获取的涉枪涉武器信息则设了更严门槛，即便提问表面无害也会受限。OpenAI 正在开发新功能，以便青少年账户因反复讨论暴力内容被冻结时第一时间向家长推送通知。",
-      "对学习者的提示：如果你的产品或研究把 LLM 接入了客服、教育、心理支持等场景，这套「自动终止 + 账户冻结 + 家长通知」的组合是必须提前规划的失败模式，而不是上线后再补。"
-    ],
-    "highlights": [
-      "2026 年第三季度向执法部门移交 200 余起案件线索，首期《社区安全报告》2027 年初发布、每半年更新",
-      "ChatGPT 可在用户出现暴力执念时自动终止对话，多次被中断可能临时冻结账户",
-      "青少年涉枪涉武器信息门槛提高，账户被冻结将向家长推送通知（开发中）"
-    ]
-  },
-  {
-    "id": "2026-10-31-nvidia-mit-h3-4k-video-refiner",
-    "date": "2026-10-31",
-    "category": "技术突破",
-    "title": "英伟达与 MIT 开源 MiniMax H3 4K 视频增强方案",
-    "summary": "Open-H3-Regenerate-2K 在 Hugging Face 开放权重，基于 MiniMax H3 支持最高 3840×2160 原生 4K 重生成，单卡 B200 提速约 3.9 倍。",
-    "source": "量子位",
-    "url": "https://www.qbitai.com/2026/10/506743.html",
-    "tags": [
-      "MiniMaxH3",
-      "视频生成",
-      "开源权重",
-      "英伟达"
-    ],
-    "body": [
-      "英伟达与麻省理工学院的 Efficient-Large-Model 团队在 Hugging Face 发布视频增强项目 Open-H3-Regenerate-2K 的模型权重，配套推理代码已在 NVlabs/Sana 仓库开放。该方案基于 MiniMax H3，把低分辨率视频草稿重新生成为高分辨率视频，支持 2560×1440 的 2K 输出，最高实现 3840×2160 的原生 4K 重生成。",
-      "训练阶段保持 H3 Transformer 主干与视频 VAE 参数不变，仅训练新增的细化 LoRA；推理时细化 LoRA 与 LightX2V FL2VA Turbo、LMS Sharp 等社区适配器合并，经三步去噪在目标分辨率下重建细节。为提效，项目采用社区潜空间放大器直接放大视频潜表示，并结合 SoL-Engine 的稀疏注意力、低精度计算与快速 VAE 解码器加速。",
-      "性能数据：单张 NVIDIA B200、预热后测试，5 秒左右视频的潜空间放大 + 三步细化 + 2K 解码总耗时由未优化实现的 87.26 秒降至 22.45 秒，约 3.9 倍提速；其中快速解码器把视频解码耗时从约 15 秒降到约 1.6 秒。画质上在 RefinerBench-150 评测中 UniPercept 平均分 60.0，高于官方 H3-Regenerate-2K API 的 53.4，VBench 的美学质量、成像质量与主体一致性也更高，官方 API 在运动平滑度与动态程度上略优。",
-      "给学习者的提示：这是目前少见的「官方 API 打不过开源复现」的例子——同一个 MiniMax H3 权重，社区细化 LoRA 在感知质量上反超官方接口。想要低成本跑 4K 视频增强，可以直接在 Hugging Face 拿权重 + NVlabs/Sana 推理代码组合部署。"
-    ],
-    "highlights": [
-      "Open-H3-Regenerate-2K 权重已上 Hugging Face，支持最高 3840×2160 原生 4K 重生成",
-      "单张 B200 上 5 秒视频处理耗时由 87.26 秒降至 22.45 秒，约 3.9 倍提速",
-      "RefinerBench-150 的 UniPercept 平均分 60.0，高于官方 H3-Regenerate-2K API 的 53.4"
     ]
   }
 ]
